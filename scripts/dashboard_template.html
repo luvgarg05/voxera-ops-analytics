@@ -44,8 +44,12 @@ body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-s
 .funnel .fill{height:100%;background:var(--blue);border-radius:6px;display:flex;align-items:center;padding-left:8px;color:#fff;font-size:12px;font-weight:600;min-width:34px}
 .funnel .drop{font-size:11.5px;color:var(--orange);margin-top:2px}
 .heat{display:grid;gap:2px;font-size:10.5px;color:var(--muted)}
-.heat .c{height:22px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;cursor:default}
-.heat .c.empty{background:#f1f3f6;color:#b9c0ca}
+.heat{overflow:hidden}
+.heat .hh{text-align:center;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.heat .wd{align-self:center;font-size:11px}
+.heat .c{height:26px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:600;color:#fff;cursor:default;min-width:0;overflow:hidden}
+.heat .c.empty{background:#f3f5f8}
+.heat .c.few{background:repeating-linear-gradient(45deg,#f3f5f8,#f3f5f8 4px,#e6e9ee 4px,#e6e9ee 8px);color:#8a93a1;font-weight:500}
 .legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin-top:8px}
 .legend .ramp{width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,#e8eefc,#2F5BD3)}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -78,7 +82,7 @@ footer{padding:8px 28px 26px;font-size:11.5px;color:var(--muted)}
   <div class="card w7"><h2>Alert queue: distinct problems vs repeats</h2><div class="sub">Each bar is the open queue for one kind of issue. Grey is the same patient's problem raised again.</div><div class="chart"><canvas id="cQueue"></canvas></div></div>
   <div class="card w5"><h2>Follow-up funnel</h2><div class="sub">How many scheduled follow-ups actually reached the patient.</div><div class="funnel" id="funnel"></div></div>
   <div class="card w5"><h2>Connection rate by attempt</h2><div class="sub">Share of follow-up calls that became a conversation (10 s+).</div><div class="chart"><canvas id="cAtt"></canvas></div></div>
-  <div class="card w7"><h2>When do patients pick up?</h2><div class="sub">Connection rate by weekday and hour (IST). Darker = more calls connected. Hover for counts.</div><div id="heat" class="heat"></div><div class="legend"><span>0%</span><span class="ramp"></span><span id="heatMax">100%</span><span style="margin-left:10px">□ no calls</span></div></div>
+  <div class="card w7"><h2>When do patients pick up?</h2><div class="sub">Share of calls that connected, by weekday and time of day (IST). Hover a square for the call count.</div><div id="heat" class="heat"></div><div class="legend"><span>0%</span><span class="ramp"></span><span>100% connected</span><span style="margin-left:12px;display:inline-block;width:14px;height:10px;border-radius:2px;background:repeating-linear-gradient(45deg,#f3f5f8,#f3f5f8 3px,#e6e9ee 3px,#e6e9ee 6px)"></span><span>too few calls</span></div><div class="sub" id="heatNote" style="margin-top:4px"></div></div>
   <div class="card w8"><h2>Daily activity</h2><div class="sub">Calls placed per day (top) and the share that connected (bottom).</div><div class="chart sm"><canvas id="cVol"></canvas></div><div class="chart sm"><canvas id="cRate"></canvas></div></div>
   <div class="card w4"><h2>Reach by risk level</h2><div class="sub">Follow-ups that reached the patient, by patient risk.</div><div class="chart"><canvas id="cRisk"></canvas></div><div class="sub" style="margin-top:14px"><b style="color:var(--ink)">Call outcomes</b></div><div class="chart sm"><canvas id="cOut"></canvas></div></div>
   <div class="card w7"><h2>Most-repeated problems</h2><div class="sub">Open problems the care team was alerted about more than once.</div><div id="table"></div></div>
@@ -178,16 +182,24 @@ function render() {
     options: baseOpts({plugins:{legend:{display:false}, tooltip:{backgroundColor:'#121826', callbacks:{label:c => `${c.raw}% connected (${byAtt[c.dataIndex].c} of ${byAtt[c.dataIndex].n} calls)`}}, labels:{on:true, value:i => byAtt[i].n ? pct(byAtt[i].c,byAtt[i].n)+"%" : null}},
       scales:{y:{beginAtZero:true, max:60, ticks:{callback:v => v+'%'}, grid:{color:'#f0f2f5'}}, x:{grid:{display:false}}}})});
 
-  // heatmap
-  const hours = [...new Set(F.calls.map(r => r[1]))].sort((a,b) => a-b);
-  const cell = {}; F.calls.forEach(r => { const k = r[2]+'_'+r[1]; (cell[k] ||= {n:0,c:0}); cell[k].n++; cell[k].c += r[5]; });
-  const minN = d.real ? 1 : 5;
-  let html = `<div></div>` + hours.map(h => `<div style="text-align:center">${h}</div>`).join('');
-  WD.forEach((w, wi) => { html += `<div style="align-self:center">${w}</div>` + hours.map(h => { const v = cell[wi+'_'+h];
-    if (!v || v.n < minN) return `<div class="c empty" data-t="${w} ${h}:00 · ${v ? v.n : 0} calls">·</div>`;
-    const p = v.c / v.n, a = 0.12 + 0.88 * p; return `<div class="c" style="background:rgba(47,91,211,${a.toFixed(2)});color:${p > .45 ? '#fff' : '#1f3f99'}" data-t="${w} ${h}:00 · ${Math.round(100*p)}% of ${v.n} calls connected">${Math.round(100*p)}</div>`; }).join(''); });
-  $('heat').style.gridTemplateColumns = `34px repeat(${hours.length || 1}, minmax(22px,1fr))`;
-  $('heat').innerHTML = hours.length ? html : '<div class="sub">No calls in this filter.</div>';
+  // heatmap: hours grouped into bands so it always fits; cells with too few calls are left blank
+  const hrs = F.calls.map(r => r[1]);
+  const span = hrs.length ? Math.max(...hrs) - Math.min(...hrs) + 1 : 0;
+  const band = span > 12 ? 3 : 1;
+  const bandOf = h => Math.floor(h / band) * band;
+  const hl = h => { const f = x => { const t = x % 24; return (t % 12 || 12) + (t < 12 ? 'am' : 'pm'); }; return band === 1 ? f(h) : f(h) + '–' + f(h + band); };
+  const cols = [...new Set(hrs.map(bandOf))].sort((a,b) => a-b);
+  const cell = {}; F.calls.forEach(r => { const k = r[2] + '_' + bandOf(r[1]); (cell[k] ||= {n:0,c:0}); cell[k].n++; cell[k].c += r[5]; });
+  const minN = d.real ? 3 : 5;
+  let html = '<div></div>' + cols.map(h => `<div class="hh">${hl(h)}</div>`).join('');
+  WD.forEach((w, wi) => { html += `<div class="wd">${w}</div>` + cols.map(h => { const v = cell[wi + '_' + h];
+    if (!v) return `<div class="c empty" data-t="${w} ${hl(h)} · no calls"></div>`;
+    if (v.n < minN) return `<div class="c few" data-t="${w} ${hl(h)} · only ${v.n} call${v.n > 1 ? 's' : ''}, too few to rate">${v.n}</div>`;
+    const p = v.c / v.n, alpha = 0.12 + 0.88 * p;
+    return `<div class="c" style="background:rgba(47,91,211,${alpha.toFixed(2)});color:${p > .45 ? '#fff' : '#1f3f99'}" data-t="${w} ${hl(h)} · ${Math.round(100*p)}% of ${v.n} calls connected">${Math.round(100*p)}%</div>`; }).join(''); });
+  $('heat').style.gridTemplateColumns = `34px repeat(${cols.length || 1}, minmax(0,1fr))`;
+  $('heat').innerHTML = cols.length ? html : '<div class="sub">No calls in this filter.</div>';
+  $('heatNote').textContent = (band > 1 ? 'Hours grouped into 3-hour blocks. ' : '') + `Squares with fewer than ${minN} calls show only the call count.`;
 
   // daily volume and rate (two charts, one axis each)
   const days = []; for (let i = F.f0; i <= F.f1; i++) days.push(i);
