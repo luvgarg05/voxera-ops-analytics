@@ -1,0 +1,401 @@
+patient_key,condition_group,risk_level,source
+S001,Post-surgical,medium,simulated
+S002,Post-surgical,low,simulated
+S003,Mental health,low,simulated
+S004,Maternity,high,simulated
+S005,Cardiac,medium,simulated
+S006,Cardiac,low,simulated
+S007,Orthopaedic,low,simulated
+S008,Diabetes,low,simulated
+S009,Mental health,medium,simulated
+S010,Post-surgical,high,simulated
+S011,Mental health,low,simulated
+S012,Diabetes,low,simulated
+S013,Diabetes,critical,simulated
+S014,Mental health,critical,simulated
+S015,Diabetes,medium,simulated
+S016,Orthopaedic,low,simulated
+S017,Cardiac,high,simulated
+S018,Diabetes,critical,simulated
+S019,Diabetes,low,simulated
+S020,Maternity,medium,simulated
+S021,Maternity,low,simulated
+S022,Maternity,low,simulated
+S023,Mental health,critical,simulated
+S024,Diabetes,medium,simulated
+S025,Post-surgical,critical,simulated
+S026,Cardiac,critical,simulated
+S027,Post-surgical,low,simulated
+S028,Maternity,low,simulated
+S029,Orthopaedic,low,simulated
+S030,Diabetes,critical,simulated
+S031,Maternity,medium,simulated
+S032,Orthopaedic,low,simulated
+S033,Cardiac,low,simulated
+S034,Orthopaedic,low,simulated
+S035,Post-surgical,critical,simulated
+S036,Mental health,medium,simulated
+S037,Orthopaedic,high,simulated
+S038,Orthopaedic,medium,simulated
+S039,Post-surgical,medium,simulated
+S040,Cardiac,low,simulated
+S041,Post-surgical,low,simulated
+S042,Diabetes,medium,simulated
+S043,Mental health,critical,simulated
+S044,Orthopaedic,high,simulated
+S045,Post-surgical,medium,simulated
+S046,Post-surgical,medium,simulated
+S047,Mental health,low,simulated
+S048,Orthopaedic,low,simulated
+S049,Diabetes,medium,simulated
+S050,Post-surgical,low,simulated
+S051,Post-surgical,low,simulated
+S052,Mental health,low,simulated
+S053,Mental health,low,simulated
+S054,Orthopaedic,low,simulated
+S055,Orthopaedic,medium,simulated
+S056,Maternity,medium,simulated
+S057,Cardiac,critical,simulated
+S058,Maternity,medium,simulated
+S059,Cardiac,medium,simulated
+S060,Diabetes,low,simulated
+S061,Orthopaedic,low,simulated
+S062,Maternity,high,simulated
+S063,Diabetes,high,simulated
+S064,Mental health,medium,simulated
+S065,Orthopaedic,low,simulated
+S066,Cardiac,low,simulated
+S067,Mental health,high,simulated
+S068,Mental health,low,simulated
+S069,Post-surgical,critical,simulated
+S070,Post-surgical,low,simulated
+S071,Maternity,medium,simulated
+S072,Cardiac,high,simulated
+S073,Diabetes,medium,simulated
+S074,Mental health,low,simulated
+S075,Diabetes,high,simulated
+S076,Orthopaedic,medium,simulated
+S077,Diabetes,low,simulated
+S078,Cardiac,medium,simulated
+S079,Orthopaedic,medium,simulated
+S080,Mental health,medium,simulated
+S081,Post-surgical,high,simulated
+S082,Cardiac,medium,simulated
+S083,Cardiac,high,simulated
+S084,Diabetes,critical,simulated
+S085,Cardiac,low,simulated
+S086,Maternity,medium,simulated
+S087,Diabetes,low,simulated
+S088,Diabetes,low,simulated
+S089,Orthopaedic,low,simulated
+S090,Orthopaedic,medium,simulated
+S091,Diabetes,high,simulated
+S092,Diabetes,critical,simulated
+S093,Diabetes,low,simulated
+S094,Post-surgical,low,simulated
+S095,Cardiac,low,simulated
+S096,Maternity,low,simulated
+S097,Post-surgical,medium,simulated
+S098,Post-surgical,critical,simulated
+S099,Mental health,low,simulated
+S100,Post-surgical,medium,simulated
+S101,Mental health,medium,simulated
+S102,Cardiac,low,simulated
+S103,Orthopaedic,critical,simulated
+S104,Diabetes,medium,simulated
+S105,Maternity,low,simulated
+S106,Mental health,low,simulated
+S107,Orthopaedic,medium,simulated
+S108,Diabetes,low,simulated
+S109,Cardiac,medium,simulated
+S110,Orthopaedic,medium,simulated
+S111,Diabetes,high,simulated
+S112,Cardiac,low,simulated
+S113,Post-surgical,medium,simulated
+S114,Cardiac,high,simulated
+S115,Diabetes,critical,simulated
+S116,Maternity,medium,simulated
+S117,Mental health,critical,simulated
+S118,Cardiac,high,simulated
+S119,Post-surgical,low,simulated
+S120,Post-surgical,medium,simulated
+S121,Maternity,high,simulated
+S122,Orthopaedic,low,simulated
+S123,Cardiac,low,simulated
+S124,Diabetes,low,simulated
+S125,Cardiac,medium,simulated
+S126,Cardiac,high,simulated
+S127,Cardiac,low,simulated
+S128,Diabetes,low,simulated
+S129,Post-surgical,low,simulated
+S130,Maternity,medium,simulated
+S131,Cardiac,critical,simulated
+S132,Mental health,medium,simulated
+S133,Cardiac,medium,simulated
+S134,Post-surgical,medium,simulated
+S135,Cardiac,critical,simulated
+S136,Orthopaedic,high,simulated
+S137,Orthopaedic,low,simulated
+S138,Maternity,low,simulated
+S139,Cardiac,medium,simulated
+S140,Maternity,low,simulated
+S141,Mental health,low,simulated
+S142,Cardiac,high,simulated
+S143,Orthopaedic,high,simulated
+S144,Diabetes,medium,simulated
+S145,Post-surgical,low,simulated
+S146,Cardiac,medium,simulated
+S147,Mental health,medium,simulated
+S148,Post-surgical,critical,simulated
+S149,Cardiac,medium,simulated
+S150,Mental health,medium,simulated
+S151,Orthopaedic,low,simulated
+S152,Maternity,critical,simulated
+S153,Post-surgical,high,simulated
+S154,Cardiac,medium,simulated
+S155,Mental health,low,simulated
+S156,Orthopaedic,medium,simulated
+S157,Cardiac,low,simulated
+S158,Post-surgical,low,simulated
+S159,Post-surgical,medium,simulated
+S160,Cardiac,critical,simulated
+S161,Orthopaedic,low,simulated
+S162,Diabetes,medium,simulated
+S163,Mental health,medium,simulated
+S164,Diabetes,low,simulated
+S165,Cardiac,low,simulated
+S166,Mental health,high,simulated
+S167,Mental health,low,simulated
+S168,Post-surgical,low,simulated
+S169,Cardiac,high,simulated
+S170,Mental health,medium,simulated
+S171,Orthopaedic,critical,simulated
+S172,Mental health,low,simulated
+S173,Orthopaedic,critical,simulated
+S174,Cardiac,low,simulated
+S175,Maternity,low,simulated
+S176,Mental health,medium,simulated
+S177,Diabetes,high,simulated
+S178,Orthopaedic,low,simulated
+S179,Diabetes,high,simulated
+S180,Mental health,low,simulated
+S181,Diabetes,critical,simulated
+S182,Mental health,high,simulated
+S183,Maternity,low,simulated
+S184,Post-surgical,low,simulated
+S185,Diabetes,low,simulated
+S186,Maternity,medium,simulated
+S187,Maternity,low,simulated
+S188,Diabetes,high,simulated
+S189,Cardiac,medium,simulated
+S190,Orthopaedic,low,simulated
+S191,Orthopaedic,medium,simulated
+S192,Mental health,medium,simulated
+S193,Diabetes,medium,simulated
+S194,Maternity,low,simulated
+S195,Mental health,low,simulated
+S196,Diabetes,medium,simulated
+S197,Post-surgical,high,simulated
+S198,Post-surgical,low,simulated
+S199,Post-surgical,low,simulated
+S200,Maternity,critical,simulated
+S201,Maternity,low,simulated
+S202,Mental health,medium,simulated
+S203,Cardiac,medium,simulated
+S204,Maternity,high,simulated
+S205,Post-surgical,low,simulated
+S206,Orthopaedic,low,simulated
+S207,Diabetes,medium,simulated
+S208,Mental health,critical,simulated
+S209,Diabetes,medium,simulated
+S210,Diabetes,low,simulated
+S211,Maternity,low,simulated
+S212,Diabetes,medium,simulated
+S213,Orthopaedic,critical,simulated
+S214,Maternity,low,simulated
+S215,Maternity,critical,simulated
+S216,Maternity,high,simulated
+S217,Diabetes,low,simulated
+S218,Cardiac,medium,simulated
+S219,Diabetes,high,simulated
+S220,Orthopaedic,low,simulated
+S221,Diabetes,medium,simulated
+S222,Orthopaedic,low,simulated
+S223,Orthopaedic,high,simulated
+S224,Maternity,low,simulated
+S225,Post-surgical,low,simulated
+S226,Mental health,low,simulated
+S227,Orthopaedic,medium,simulated
+S228,Cardiac,low,simulated
+S229,Orthopaedic,low,simulated
+S230,Maternity,high,simulated
+S231,Mental health,low,simulated
+S232,Maternity,medium,simulated
+S233,Post-surgical,low,simulated
+S234,Orthopaedic,low,simulated
+S235,Maternity,medium,simulated
+S236,Mental health,low,simulated
+S237,Mental health,medium,simulated
+S238,Cardiac,critical,simulated
+S239,Diabetes,high,simulated
+S240,Mental health,critical,simulated
+S241,Maternity,low,simulated
+S242,Cardiac,medium,simulated
+S243,Orthopaedic,medium,simulated
+S244,Cardiac,medium,simulated
+S245,Cardiac,medium,simulated
+S246,Orthopaedic,medium,simulated
+S247,Mental health,low,simulated
+S248,Post-surgical,medium,simulated
+S249,Mental health,medium,simulated
+S250,Maternity,high,simulated
+S251,Mental health,high,simulated
+S252,Mental health,medium,simulated
+S253,Mental health,low,simulated
+S254,Orthopaedic,critical,simulated
+S255,Maternity,medium,simulated
+S256,Maternity,medium,simulated
+S257,Maternity,low,simulated
+S258,Diabetes,low,simulated
+S259,Orthopaedic,low,simulated
+S260,Cardiac,low,simulated
+S261,Mental health,critical,simulated
+S262,Orthopaedic,medium,simulated
+S263,Mental health,low,simulated
+S264,Cardiac,medium,simulated
+S265,Post-surgical,medium,simulated
+S266,Mental health,medium,simulated
+S267,Maternity,medium,simulated
+S268,Mental health,medium,simulated
+S269,Maternity,low,simulated
+S270,Orthopaedic,high,simulated
+S271,Orthopaedic,medium,simulated
+S272,Post-surgical,critical,simulated
+S273,Maternity,critical,simulated
+S274,Orthopaedic,medium,simulated
+S275,Cardiac,medium,simulated
+S276,Post-surgical,medium,simulated
+S277,Post-surgical,medium,simulated
+S278,Orthopaedic,low,simulated
+S279,Orthopaedic,critical,simulated
+S280,Post-surgical,low,simulated
+S281,Orthopaedic,low,simulated
+S282,Diabetes,low,simulated
+S283,Diabetes,low,simulated
+S284,Cardiac,medium,simulated
+S285,Diabetes,medium,simulated
+S286,Post-surgical,low,simulated
+S287,Diabetes,low,simulated
+S288,Post-surgical,low,simulated
+S289,Diabetes,low,simulated
+S290,Maternity,medium,simulated
+S291,Diabetes,low,simulated
+S292,Maternity,medium,simulated
+S293,Diabetes,low,simulated
+S294,Mental health,medium,simulated
+S295,Orthopaedic,low,simulated
+S296,Mental health,high,simulated
+S297,Mental health,medium,simulated
+S298,Mental health,high,simulated
+S299,Diabetes,medium,simulated
+S300,Maternity,medium,simulated
+S301,Diabetes,low,simulated
+S302,Maternity,high,simulated
+S303,Mental health,high,simulated
+S304,Maternity,low,simulated
+S305,Maternity,high,simulated
+S306,Cardiac,low,simulated
+S307,Diabetes,low,simulated
+S308,Cardiac,low,simulated
+S309,Orthopaedic,low,simulated
+S310,Cardiac,high,simulated
+S311,Post-surgical,low,simulated
+S312,Orthopaedic,low,simulated
+S313,Post-surgical,low,simulated
+S314,Cardiac,high,simulated
+S315,Orthopaedic,low,simulated
+S316,Diabetes,high,simulated
+S317,Post-surgical,low,simulated
+S318,Maternity,low,simulated
+S319,Post-surgical,high,simulated
+S320,Orthopaedic,low,simulated
+S321,Maternity,medium,simulated
+S322,Diabetes,low,simulated
+S323,Diabetes,medium,simulated
+S324,Orthopaedic,medium,simulated
+S325,Diabetes,critical,simulated
+S326,Maternity,medium,simulated
+S327,Post-surgical,low,simulated
+S328,Post-surgical,low,simulated
+S329,Maternity,medium,simulated
+S330,Cardiac,high,simulated
+S331,Maternity,medium,simulated
+S332,Diabetes,low,simulated
+S333,Diabetes,critical,simulated
+S334,Orthopaedic,medium,simulated
+S335,Mental health,medium,simulated
+S336,Cardiac,low,simulated
+S337,Maternity,low,simulated
+S338,Mental health,medium,simulated
+S339,Orthopaedic,medium,simulated
+S340,Post-surgical,medium,simulated
+S341,Cardiac,medium,simulated
+S342,Orthopaedic,high,simulated
+S343,Mental health,medium,simulated
+S344,Maternity,low,simulated
+S345,Mental health,low,simulated
+S346,Diabetes,low,simulated
+S347,Post-surgical,low,simulated
+S348,Post-surgical,high,simulated
+S349,Cardiac,low,simulated
+S350,Maternity,high,simulated
+S351,Orthopaedic,low,simulated
+S352,Mental health,medium,simulated
+S353,Post-surgical,low,simulated
+S354,Maternity,medium,simulated
+S355,Mental health,low,simulated
+S356,Post-surgical,low,simulated
+S357,Diabetes,low,simulated
+S358,Mental health,medium,simulated
+S359,Post-surgical,low,simulated
+S360,Maternity,medium,simulated
+S361,Diabetes,low,simulated
+S362,Diabetes,high,simulated
+S363,Diabetes,critical,simulated
+S364,Diabetes,critical,simulated
+S365,Maternity,high,simulated
+S366,Diabetes,medium,simulated
+S367,Post-surgical,low,simulated
+S368,Cardiac,critical,simulated
+S369,Orthopaedic,low,simulated
+S370,Cardiac,high,simulated
+S371,Cardiac,high,simulated
+S372,Maternity,medium,simulated
+S373,Diabetes,high,simulated
+S374,Cardiac,medium,simulated
+S375,Mental health,critical,simulated
+S376,Mental health,low,simulated
+S377,Cardiac,low,simulated
+S378,Diabetes,high,simulated
+S379,Cardiac,critical,simulated
+S380,Maternity,low,simulated
+S381,Cardiac,high,simulated
+S382,Mental health,critical,simulated
+S383,Post-surgical,low,simulated
+S384,Maternity,low,simulated
+S385,Orthopaedic,high,simulated
+S386,Cardiac,low,simulated
+S387,Post-surgical,medium,simulated
+S388,Mental health,low,simulated
+S389,Post-surgical,high,simulated
+S390,Mental health,medium,simulated
+S391,Maternity,critical,simulated
+S392,Orthopaedic,low,simulated
+S393,Mental health,medium,simulated
+S394,Diabetes,high,simulated
+S395,Maternity,medium,simulated
+S396,Orthopaedic,critical,simulated
+S397,Orthopaedic,high,simulated
+S398,Diabetes,critical,simulated
+S399,Maternity,medium,simulated
+S400,Orthopaedic,high,simulated

@@ -1,0 +1,13 @@
+appointment_key,patient_key,doctor_key,starts_at,visit_date,visit_type,status,booked_by,reminder_calls,reminders_reached,created_at
+A01,P03,D1,2026-11-25 09:00,2026-11-25,follow_up,scheduled,AI call,1,0,2026-11-24 17:59:19
+A02,P15,D2,2026-11-26 09:30,2026-11-26,consultation,scheduled,AI call,2,0,2026-11-24 19:57:15
+A03,P03,D2,2026-11-26 10:00,2026-11-26,follow_up,scheduled,AI call,2,0,2026-11-24 18:59:50
+A04,P15,D2,2026-11-26 11:00,2026-11-26,consultation,scheduled,AI call,1,0,2026-11-25 17:23:45
+A05,P15,D2,2026-11-26 11:30,2026-11-26,consultation,scheduled,AI call,1,0,2026-11-25 18:06:45
+A06,P03,D1,2026-11-27 12:00,2026-11-27,follow_up,scheduled,AI call,1,0,2026-11-26 10:35:35
+A07,P16,D1,2026-12-05 10:00,2026-12-05,follow_up,scheduled,AI call,1,0,2026-12-04 06:37:11
+A08,P16,D1,2026-12-05 10:20,2026-12-05,follow_up,scheduled,AI call,1,0,2026-12-04 10:50:11
+A09,P16,D1,2026-12-06 09:00,2026-12-06,follow_up,scheduled,AI call,2,0,2026-12-05 00:05:10
+A10,P16,D1,2026-12-06 11:20,2026-12-06,follow_up,scheduled,AI call,2,0,2026-12-04 23:49:08
+A11,P16,D1,2026-12-07 09:00,2026-12-07,follow_up,scheduled,AI call,1,0,2026-12-06 11:10:46
+A12,P16,D1,2026-12-07 10:00,2026-12-07,follow_up,scheduled,AI call,2,0,2026-12-04 21:42:43

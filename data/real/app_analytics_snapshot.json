@@ -1,0 +1,67 @@
+{
+ "window": {
+  "range": "90d",
+  "truncated": true
+ },
+ "metrics": {
+  "totalCalls": 24,
+  "totalToolInvocations": 14,
+  "escalations": 9,
+  "avgCai": 52,
+  "totalPhoneCalls": 517,
+  "avgCallDurationMs": 60927,
+  "avgSessionDurationMs": 61798
+ },
+ "hourlyHeatmap": [
+  5,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  3,
+  0,
+  0,
+  1,
+  2,
+  3,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  3,
+  4
+ ],
+ "confidenceDistribution": {
+  "high": 46,
+  "medium": 54,
+  "low": 0
+ },
+ "emotions": {
+  "neutral": 59,
+  "gratitude": 5,
+  "pain": 15,
+  "calm": 3,
+  "confusion": 2,
+  "frustration": 2,
+  "joy": 5,
+  "worry": 3,
+  "fear": 2,
+  "relief": 1
+ },
+ "followUpPerformance": {
+  "totalCalls": 84,
+  "pickupRate": 37,
+  "firstAttemptPickupRate": 54,
+  "laterAttemptPickupRate": 21,
+  "avgAttemptsUntilReached": 1.1,
+  "patientsNeverReached": 16,
+  "patientsReached": 25
+ }
+}

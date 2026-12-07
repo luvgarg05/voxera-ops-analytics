@@ -1,0 +1,186 @@
+call_key,patient_key,started_at,date,hour,weekday,channel,is_followup_call,followup_task_key,attempt_number,status,outcome,connected,duration_s
+C01,Unknown,2026-10-14 04:12:57,2026-10-14,4,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,8.6
+C02,P17,2026-10-14 04:23:32,2026-10-14,4,Wed,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C03,P17,2026-10-14 04:33:01,2026-10-14,4,Wed,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C04,P17,2026-10-14 04:39:16,2026-10-14,4,Wed,Phone (inbound/test),0,,,completed,Conversation,1,201.0
+C05,P17,2026-10-14 04:45:25,2026-10-14,4,Wed,Phone (follow-up),1,T01,1,failed,Failed to connect,0,0.0
+C06,P17,2026-10-14 04:47:37,2026-10-14,4,Wed,Phone (follow-up),1,T01,2,completed,Conversation,1,62.0
+C07,P17,2026-10-14 04:49:55,2026-10-14,4,Wed,Phone (follow-up),1,T01,3,failed,Failed to connect,0,0.0
+C08,P17,2026-10-14 06:03:25,2026-10-14,6,Wed,Phone (follow-up),1,T02,1,failed,Failed to connect,0,0.0
+C09,P18,2026-10-14 06:15:45,2026-10-14,6,Wed,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,4.0
+C10,Unknown,2026-10-14 06:21:04,2026-10-14,6,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,3.1
+C11,P17,2026-10-14 06:33:55,2026-10-14,6,Wed,Phone (follow-up),1,T02,2,failed,Failed to connect,0,0.0
+C12,P17,2026-10-14 07:04:55,2026-10-14,7,Wed,Phone (follow-up),1,T02,3,failed,Failed to connect,0,0.0
+C13,Unknown,2026-10-14 07:43:32,2026-10-14,7,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,8.7
+C14,P17,2026-10-14 07:45:41,2026-10-14,7,Wed,Phone (inbound/test),0,,,completed,Conversation,1,40.0
+C15,P18,2026-10-14 07:45:52,2026-10-14,7,Wed,Phone (inbound/test),0,,,completed,Conversation,1,212.0
+C16,P17,2026-10-14 08:11:18,2026-10-14,8,Wed,Phone (inbound/test),0,,,completed,Conversation,1,85.0
+C17,P18,2026-10-14 08:11:18,2026-10-14,8,Wed,Phone (inbound/test),0,,,completed,Conversation,1,86.0
+C18,P17,2026-10-14 08:13:06,2026-10-14,8,Wed,Phone (inbound/test),0,,,completed,Conversation,1,157.0
+C19,P18,2026-10-14 08:13:06,2026-10-14,8,Wed,Phone (inbound/test),0,,,completed,Conversation,1,172.0
+C20,P18,2026-10-14 08:33:06,2026-10-14,8,Wed,Phone (follow-up),1,T03,1,completed,Conversation,1,14.0
+C21,P17,2026-10-14 08:34:06,2026-10-14,8,Wed,Phone (follow-up),1,T04,1,failed,Failed to connect,0,0.0
+C22,P17,2026-10-14 08:36:05,2026-10-14,8,Wed,Phone (follow-up),1,T04,2,failed,Failed to connect,0,0.0
+C23,P17,2026-10-14 08:37:36,2026-10-14,8,Wed,Phone (follow-up),1,T04,3,failed,Failed to connect,0,0.0
+C24,P17,2026-10-14 11:06:22,2026-10-14,11,Wed,Phone (follow-up),1,T05,1,failed,Failed to connect,0,0.0
+C25,P17,2026-10-14 11:15:09,2026-10-14,11,Wed,Phone (follow-up),1,T05,2,failed,Failed to connect,0,0.0
+C26,P17,2026-10-14 11:18:08,2026-10-14,11,Wed,Phone (follow-up),1,T05,3,outbound_initiated,Never completed,0,0.0
+C27,P18,2026-10-14 16:53:00,2026-10-14,16,Wed,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C28,P18,2026-10-14 17:01:10,2026-10-14,17,Wed,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C29,P18,2026-10-14 17:03:40,2026-10-14,17,Wed,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C30,P18,2026-10-16 15:08:41,2026-10-16,15,Fri,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C31,P18,2026-10-16 15:09:23,2026-10-16,15,Fri,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C32,P18,2026-10-16 15:17:26,2026-10-16,15,Fri,Phone (inbound/test),0,,,completed,Conversation,1,16.0
+C33,P18,2026-10-16 15:55:01,2026-10-16,15,Fri,Phone (inbound/test),0,,,completed,Conversation,1,20.0
+C34,P18,2026-10-16 16:08:16,2026-10-16,16,Fri,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,4.0
+C35,P18,2026-10-16 17:01:13,2026-10-16,17,Fri,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,4.0
+C36,Unknown,2026-10-19 03:10:26,2026-10-19,3,Mon,Phone (test),0,,,completed,Conversation,1,38.3
+C37,Unknown,2026-10-19 17:21:13,2026-10-19,17,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,4.8
+C38,Unknown,2026-10-19 17:25:32,2026-10-19,17,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,1.8
+C39,Unknown,2026-10-19 17:36:52,2026-10-19,17,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,3.9
+C40,Unknown,2026-10-19 17:38:17,2026-10-19,17,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,5.2
+C41,Unknown,2026-10-19 17:38:22,2026-10-19,17,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,3.6
+C42,Unknown,2026-10-19 18:15:16,2026-10-19,18,Mon,Phone (test),0,,,completed,Conversation,1,14.7
+C43,Unknown,2026-10-19 18:15:28,2026-10-19,18,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,2.8
+C44,Unknown,2026-10-19 18:15:29,2026-10-19,18,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,9.3
+C45,Unknown,2026-10-19 18:15:37,2026-10-19,18,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,5.5
+C46,Unknown,2026-10-19 18:17:45,2026-10-19,18,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,5.7
+C47,Unknown,2026-10-19 18:39:05,2026-10-19,18,Mon,Phone (test),0,,,completed,Picked up < 10 s,0,3.5
+C48,Unknown,2026-10-20 15:33:35,2026-10-20,15,Tue,Phone (test),0,,,completed,Picked up < 10 s,0,2.4
+C49,Unknown,2026-10-21 13:32:42,2026-10-21,13,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,2.3
+C50,Unknown,2026-10-21 13:32:46,2026-10-21,13,Wed,Phone (test),0,,,completed,Conversation,1,21.0
+C51,Unknown,2026-10-21 13:43:13,2026-10-21,13,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,6.5
+C52,Unknown,2026-10-21 13:43:20,2026-10-21,13,Wed,Phone (test),0,,,completed,Conversation,1,140.4
+C53,Unknown,2026-10-21 13:45:29,2026-10-21,13,Wed,Phone (test),0,,,completed,Conversation,1,16.4
+C54,Unknown,2026-10-21 13:45:42,2026-10-21,13,Wed,Phone (test),0,,,completed,Conversation,1,33.7
+C55,Unknown,2026-10-21 13:47:58,2026-10-21,13,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,3.6
+C56,Unknown,2026-10-21 13:49:52,2026-10-21,13,Wed,Phone (test),0,,,completed,Conversation,1,11.6
+C57,Unknown,2026-10-21 14:07:03,2026-10-21,14,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,2.3
+C58,Unknown,2026-10-21 14:46:55,2026-10-21,14,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,2.1
+C59,Unknown,2026-10-21 14:46:57,2026-10-21,14,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,5.4
+C60,P18,2026-10-21 14:57:30,2026-10-21,14,Wed,Phone (follow-up),1,T06,1,outbound_initiated,Never completed,0,0.0
+C61,Unknown,2026-10-22 16:32:42,2026-10-22,16,Thu,Phone (test),0,,,completed,Picked up < 10 s,0,3.1
+C62,Unknown,2026-10-22 16:36:35,2026-10-22,16,Thu,Phone (test),0,,,completed,Picked up < 10 s,0,2.5
+C63,Unknown,2026-10-22 16:36:38,2026-10-22,16,Thu,Phone (test),0,,,completed,Picked up < 10 s,0,2.1
+C64,P17,2026-10-26 15:34:08,2026-10-26,15,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C65,P18,2026-10-26 15:50:02,2026-10-26,15,Mon,Phone (follow-up),1,T07,1,outbound_initiated,Never completed,0,0.0
+C66,P18,2026-10-26 15:50:59,2026-10-26,15,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C67,P18,2026-10-26 15:56:00,2026-10-26,15,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C68,P17,2026-10-26 16:01:46,2026-10-26,16,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C69,P18,2026-10-26 16:04:10,2026-10-26,16,Mon,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,7.0
+C70,P18,2026-10-26 16:11:54,2026-10-26,16,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C71,P18,2026-10-26 16:13:09,2026-10-26,16,Mon,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,3.0
+C72,P18,2026-10-26 17:23:42,2026-10-26,17,Mon,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C73,P18,2026-10-26 17:24:15,2026-10-26,17,Mon,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,6.0
+C74,P18,2026-10-26 17:29:22,2026-10-26,17,Mon,Phone (inbound/test),0,,,completed,Conversation,1,71.0
+C75,P18,2026-10-26 17:33:59,2026-10-26,17,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C76,P18,2026-10-26 17:34:45,2026-10-26,17,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C77,P17,2026-10-26 17:34:48,2026-10-26,17,Mon,Phone (inbound/test),0,,,outbound_initiated,Never completed,0,0.0
+C78,P17,2026-10-26 17:35:29,2026-10-26,17,Mon,Phone (inbound/test),0,,,completed,Conversation,1,31.0
+C79,P18,2026-10-26 21:42:17,2026-10-26,21,Mon,Phone (inbound/test),0,,,completed,Conversation,1,97.0
+C80,P17,2026-10-26 22:01:28,2026-10-26,22,Mon,Phone (follow-up),1,T08,1,completed,Conversation,1,113.0
+C81,P18,2026-10-26 22:07:13,2026-10-26,22,Mon,Phone (follow-up),1,T09,1,completed,Picked up < 10 s,0,2.0
+C82,P18,2026-10-26 22:09:12,2026-10-26,22,Mon,Phone (follow-up),1,T10,1,completed,Conversation,1,14.0
+C83,P18,2026-10-26 22:42:12,2026-10-26,22,Mon,Phone (follow-up),1,T11,1,completed,Conversation,1,13.0
+C84,P18,2026-10-27 00:21:10,2026-10-27,0,Tue,Phone (follow-up),1,T12,1,completed,Conversation,1,13.0
+C85,P18,2026-10-27 00:28:10,2026-10-27,0,Tue,Phone (follow-up),1,T13,1,completed,Picked up < 10 s,0,2.0
+C86,P17,2026-10-27 01:13:43,2026-10-27,1,Tue,Phone (follow-up),1,T14,1,completed,Conversation,1,15.0
+C87,P17,2026-10-27 01:14:50,2026-10-27,1,Tue,Phone (follow-up),1,T14,2,failed,Failed to connect,0,0.0
+C88,P17,2026-10-27 01:16:12,2026-10-27,1,Tue,Phone (follow-up),1,T14,3,failed,Failed to connect,0,0.0
+C89,P18,2026-10-27 01:32:11,2026-10-27,1,Tue,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,7.0
+C90,P18,2026-10-27 01:35:53,2026-10-27,1,Tue,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,6.0
+C91,P01,2026-10-27 01:42:27,2026-10-27,1,Tue,Phone (follow-up),1,T15,1,completed,Conversation,1,12.0
+C92,P01,2026-10-27 01:43:49,2026-10-27,1,Tue,Phone (follow-up),1,T15,2,completed,Conversation,1,11.0
+C93,P01,2026-10-27 01:44:54,2026-10-27,1,Tue,Phone (follow-up),1,T15,3,completed,Conversation,1,13.0
+C94,P01,2026-10-27 01:49:21,2026-10-27,1,Tue,Phone (follow-up),1,T16,1,completed,Conversation,1,12.0
+C95,P01,2026-10-27 01:50:26,2026-10-27,1,Tue,Phone (follow-up),1,T16,2,failed,Failed to connect,0,0.0
+C96,P01,2026-10-27 01:51:50,2026-10-27,1,Tue,Phone (follow-up),1,T16,3,failed,Failed to connect,0,0.0
+C97,P01,2026-10-27 02:18:21,2026-10-27,2,Tue,Phone (follow-up),1,T17,1,completed,Conversation,1,68.0
+C98,P17,2026-10-27 02:27:10,2026-10-27,2,Tue,Phone (follow-up),1,T18,1,completed,Conversation,1,21.0
+C99,P17,2026-10-27 02:28:28,2026-10-27,2,Tue,Phone (follow-up),1,T18,2,failed,Failed to connect,0,0.0
+C100,P17,2026-10-27 02:29:50,2026-10-27,2,Tue,Phone (follow-up),1,T18,3,failed,Failed to connect,0,0.0
+C101,P01,2026-10-27 02:47:20,2026-10-27,2,Tue,Phone (follow-up),1,T19,1,completed,Conversation,1,32.0
+C102,P01,2026-10-27 02:49:05,2026-10-27,2,Tue,Phone (follow-up),1,T19,2,completed,Conversation,1,53.0
+C103,P01,2026-10-27 02:50:49,2026-10-27,2,Tue,Phone (follow-up),1,T19,3,failed,Failed to connect,0,0.0
+C104,P01,2026-10-27 02:57:18,2026-10-27,2,Tue,Phone (follow-up),1,T20,1,completed,Conversation,1,82.0
+C105,P19,2026-10-27 03:10:36,2026-10-27,3,Tue,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C106,P17,2026-10-27 12:09:03,2026-10-27,12,Tue,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C107,P17,2026-10-27 12:11:04,2026-10-27,12,Tue,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C108,P17,2026-10-27 12:12:04,2026-10-27,12,Tue,Phone (inbound/test),0,,,completed,Conversation,1,116.0
+C109,P01,2026-10-27 19:45:22,2026-10-27,19,Tue,Phone (follow-up),1,T21,1,completed,Conversation,1,161.0
+C110,P01,2026-10-27 19:48:56,2026-10-27,19,Tue,Phone (follow-up),1,T21,2,failed,Failed to connect,0,0.0
+C111,P01,2026-10-27 19:50:18,2026-10-27,19,Tue,Phone (follow-up),1,T21,3,failed,Failed to connect,0,0.0
+C112,P01,2026-10-27 20:09:18,2026-10-27,20,Tue,Phone (follow-up),1,T22,1,completed,Conversation,1,210.0
+C113,P01,2026-10-27 20:13:41,2026-10-27,20,Tue,Phone (follow-up),1,T22,2,failed,Failed to connect,0,0.0
+C114,P01,2026-10-27 20:15:03,2026-10-27,20,Tue,Phone (follow-up),1,T22,3,failed,Failed to connect,0,0.0
+C115,P01,2026-10-27 21:55:18,2026-10-27,21,Tue,Phone (follow-up),1,T23,1,completed,Conversation,1,308.0
+C116,P01,2026-10-27 22:01:19,2026-10-27,22,Tue,Phone (follow-up),1,T23,2,failed,Failed to connect,0,0.0
+C117,P01,2026-10-27 22:02:41,2026-10-27,22,Tue,Phone (follow-up),1,T23,3,failed,Failed to connect,0,0.0
+C118,P17,2026-10-27 22:56:10,2026-10-27,22,Tue,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C119,P17,2026-10-27 23:23:10,2026-10-27,23,Tue,Phone (inbound/test),0,,,failed,Failed to connect,0,0.0
+C120,P17,2026-10-27 23:24:26,2026-10-27,23,Tue,Phone (inbound/test),0,,,completed,Conversation,1,120.0
+C121,P19,2026-10-28 00:52:30,2026-10-28,0,Wed,Phone (inbound/test),0,,,completed,Conversation,1,319.0
+C122,P01,2026-11-01 10:07:01,2026-11-01,10,Sun,Phone (follow-up),1,T24,1,completed,Conversation,1,12.0
+C123,P01,2026-11-01 10:10:54,2026-11-01,10,Sun,Phone (follow-up),1,T24,2,completed,Conversation,1,15.0
+C124,P01,2026-11-01 10:28:21,2026-11-01,10,Sun,Phone (follow-up),1,T25,1,completed,Conversation,1,151.0
+C125,P01,2026-11-01 10:32:48,2026-11-01,10,Sun,Phone (follow-up),1,T25,2,failed,Failed to connect,0,0.0
+C126,Unknown,2026-11-05 01:59:49,2026-11-05,1,Thu,Phone (test),0,,,completed,Conversation,1,55.2
+C127,Unknown,2026-11-05 02:08:57,2026-11-05,2,Thu,Phone (test),0,,,completed,Picked up < 10 s,0,3.6
+C128,P18,2026-11-05 21:48:11,2026-11-05,21,Thu,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,6.0
+C129,Unknown,2026-11-09 22:27:00,2026-11-09,22,Mon,Phone (test),0,,,completed,Conversation,1,13.1
+C130,P19,2026-11-11 17:20:28,2026-11-11,17,Wed,Phone (follow-up),1,T26,1,completed,Picked up < 10 s,0,7.0
+C131,P19,2026-11-11 18:05:29,2026-11-11,18,Wed,Phone (follow-up),1,T26,2,completed,Picked up < 10 s,0,9.0
+C132,P19,2026-11-12 15:20:13,2026-11-12,15,Thu,Phone (follow-up),1,T27,1,failed,Failed to connect,0,0.0
+C133,P19,2026-11-12 16:05:13,2026-11-12,16,Thu,Phone (follow-up),1,T27,2,failed,Failed to connect,0,0.0
+C134,P02,2026-11-13 01:28:07,2026-11-13,1,Fri,Phone (inbound/test),0,,,completed,Conversation,1,10.0
+C135,P02,2026-11-13 01:49:12,2026-11-13,1,Fri,Phone (inbound/test),0,,,completed,Picked up < 10 s,0,9.0
+C136,P03,2026-11-15 02:26:40,2026-11-15,2,Sun,Phone (inbound/test),0,,,completed,Conversation,1,10.0
+C137,P02,2026-11-15 04:12:52,2026-11-15,4,Sun,Phone (inbound/test),0,,,completed,Conversation,1,123.5
+C138,P02,2026-11-16 18:35:26,2026-11-16,18,Mon,Phone (inbound/test),0,,,completed,Conversation,1,104.0
+C139,P02,2026-11-16 18:55:46,2026-11-16,18,Mon,Phone (inbound/test),0,,,completed,Conversation,1,91.0
+C140,P02,2026-11-20 12:02:40,2026-11-20,12,Fri,Phone (inbound/test),0,,,completed,Conversation,1,55.0
+C141,Unknown,2026-11-20 19:01:17,2026-11-20,19,Fri,Phone (test),0,,,completed,Conversation,1,14.7
+C142,Unknown,2026-11-24 22:36:36,2026-11-24,22,Tue,Phone (test),0,,,completed,Picked up < 10 s,0,3.7
+C143,Unknown,2026-11-24 22:36:38,2026-11-24,22,Tue,Phone (test),0,,,completed,Conversation,1,219.4
+C144,P03,2026-11-25 01:45:11,2026-11-25,1,Wed,Phone (inbound/test),0,,,completed,Conversation,1,216.0
+C145,Unknown,2026-11-25 01:55:26,2026-11-25,1,Wed,Phone (test),0,,,completed,Conversation,1,37.9
+C146,Unknown,2026-11-25 01:56:36,2026-11-25,1,Wed,Phone (test),0,,,completed,Conversation,1,687.3
+C147,P03,2026-11-25 02:50:24,2026-11-25,2,Wed,Phone (follow-up),1,T28,1,completed,Conversation,1,202.2
+C148,P03,2026-11-25 03:35:12,2026-11-25,3,Wed,Phone (follow-up),1,T28,2,completed,Picked up < 10 s,0,4.0
+C149,P03,2026-11-25 04:20:12,2026-11-25,4,Wed,Phone (follow-up),1,T28,3,failed,Failed to connect,0,0.0
+C150,P03,2026-11-25 07:05:13,2026-11-25,7,Wed,Phone (follow-up),1,T29,1,failed,Failed to connect,0,0.0
+C151,P03,2026-11-25 07:50:13,2026-11-25,7,Wed,Phone (follow-up),1,T29,2,failed,Failed to connect,0,0.0
+C152,Unknown,2026-11-25 08:54:35,2026-11-25,8,Wed,Phone (test),0,,,completed,Conversation,1,654.5
+C153,P03,2026-11-25 10:05:12,2026-11-25,10,Wed,Phone (follow-up),1,T30,1,failed,Failed to connect,0,0.0
+C154,P03,2026-11-25 10:50:13,2026-11-25,10,Wed,Phone (follow-up),1,T30,2,completed,Picked up < 10 s,0,2.0
+C155,Unknown,2026-11-25 23:34:01,2026-11-25,23,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,3.7
+C156,P03,2026-11-26 08:20:13,2026-11-26,8,Thu,Phone (follow-up),1,T31,1,failed,Failed to connect,0,0.0
+C157,P03,2026-11-26 09:05:12,2026-11-26,9,Thu,Phone (follow-up),1,T31,2,failed,Failed to connect,0,0.0
+C158,P03,2026-11-26 16:02:36,2026-11-26,16,Thu,Phone (inbound/test),0,,,completed,Conversation,1,165.0
+C159,P03,2026-11-27 10:05:31,2026-11-27,10,Fri,Phone (follow-up),1,T32,1,completed,Conversation,1,64.0
+C160,P03,2026-11-27 10:50:16,2026-11-27,10,Fri,Phone (follow-up),1,T32,2,failed,Failed to connect,0,0.0
+C161,Unknown,2026-12-02 02:16:50,2026-12-02,2,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,3.0
+C162,Unknown,2026-12-02 02:19:49,2026-12-02,2,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,0.7
+C163,Unknown,2026-12-02 11:17:47,2026-12-02,11,Wed,Phone (test),0,,,completed,Picked up < 10 s,0,6.6
+C164,Unknown,2026-12-03 13:38:55,2026-12-03,13,Thu,Phone (test),0,,,completed,Conversation,1,27.1
+C165,P03,2026-12-04 12:11:17,2026-12-04,12,Fri,Phone (inbound/test),0,,,completed,Conversation,1,184.0
+C166,P16,2026-12-05 13:05:14,2026-12-05,13,Sat,Phone (follow-up),1,T33,1,failed,Failed to connect,0,0.0
+C167,P16,2026-12-05 13:05:16,2026-12-05,13,Sat,Phone (follow-up),1,T34,1,failed,Failed to connect,0,0.0
+C168,P16,2026-12-05 13:05:17,2026-12-05,13,Sat,Phone (follow-up),1,T35,1,failed,Failed to connect,0,0.0
+C169,P16,2026-12-05 13:05:20,2026-12-05,13,Sat,Phone (follow-up),1,T36,1,failed,Failed to connect,0,0.0
+C170,P16,2026-12-05 13:09:46,2026-12-05,13,Sat,Phone (inbound/test),0,,,completed,Conversation,1,98.0
+C171,P16,2026-12-05 13:50:13,2026-12-05,13,Sat,Phone (follow-up),1,T33,2,completed,Picked up < 10 s,0,3.0
+C172,P16,2026-12-05 13:50:18,2026-12-05,13,Sat,Phone (follow-up),1,T34,2,failed,Failed to connect,0,0.0
+C173,P16,2026-12-05 13:50:20,2026-12-05,13,Sat,Phone (follow-up),1,T35,2,failed,Failed to connect,0,0.0
+C174,P16,2026-12-05 13:50:23,2026-12-05,13,Sat,Phone (follow-up),1,T36,2,failed,Failed to connect,0,0.0
+C175,P16,2026-12-06 07:05:15,2026-12-06,7,Sun,Phone (follow-up),1,T37,1,failed,Failed to connect,0,0.0
+C176,P16,2026-12-06 07:50:15,2026-12-06,7,Sun,Phone (follow-up),1,T37,2,failed,Failed to connect,0,0.0
+C177,P16,2026-12-06 09:20:15,2026-12-06,9,Sun,Phone (follow-up),1,T38,1,failed,Failed to connect,0,0.0
+C178,P16,2026-12-06 10:05:16,2026-12-06,10,Sun,Phone (follow-up),1,T39,1,failed,Failed to connect,0,0.0
+C179,P16,2026-12-06 10:05:19,2026-12-06,10,Sun,Phone (follow-up),1,T38,2,failed,Failed to connect,0,0.0
+C180,P16,2026-12-06 10:50:16,2026-12-06,10,Sun,Phone (follow-up),1,T39,2,failed,Failed to connect,0,0.0
+C181,P16,2026-12-06 19:12:09,2026-12-06,19,Sun,Phone (inbound/test),0,,,completed,Conversation,1,102.0
+C182,P16,2026-12-07 07:05:16,2026-12-07,7,Mon,Phone (follow-up),1,T40,1,failed,Failed to connect,0,0.0
+C183,P16,2026-12-07 07:50:13,2026-12-07,7,Mon,Phone (follow-up),1,T40,2,failed,Failed to connect,0,0.0
+C184,P16,2026-12-07 08:05:16,2026-12-07,8,Mon,Phone (follow-up),1,T41,1,failed,Failed to connect,0,0.0
+C185,P16,2026-12-07 08:50:16,2026-12-07,8,Mon,Phone (follow-up),1,T41,2,failed,Failed to connect,0,0.0

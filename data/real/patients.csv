@@ -1,0 +1,17 @@
+patient_key,created_at,condition_group,risk_level,has_primary_doctor,is_demo_record
+P16,2026-12-03 10:41:26,Post-surgical,medium,1,0
+P15,2026-11-25 01:14:02,Not recorded,low,1,1
+P14,2026-11-25 01:13:49,Not recorded,low,0,1
+P13,2026-11-25 01:13:37,Not recorded,low,0,1
+P12,2026-11-25 01:12:45,Not recorded,low,0,1
+P11,2026-11-25 01:12:26,Not recorded,low,0,1
+P10,2026-11-25 01:12:07,Not recorded,low,0,1
+P09,2026-11-25 01:11:56,Not recorded,low,0,1
+P08,2026-11-25 01:11:35,Not recorded,low,0,1
+P07,2026-11-25 01:11:18,Not recorded,low,0,1
+P06,2026-11-25 01:10:52,Not recorded,low,0,1
+P05,2026-11-25 01:10:42,Not recorded,low,0,1
+P04,2026-11-25 01:10:30,Not recorded,low,0,1
+P03,2026-11-15 02:25:48,Mental health,critical,0,0
+P02,2026-11-13 01:27:37,Not recorded,low,0,0
+P01,2026-10-27 01:37:29,Not recorded,low,0,0

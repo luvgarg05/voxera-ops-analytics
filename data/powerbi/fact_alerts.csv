@@ -1,0 +1,2200 @@
+alert_key,patient_key,date,category,priority,status,problem_group,Source
+AL001,P18,2026-10-14,Setup issue,normal,open,G001,Real
+AL002,P17,2026-10-14,Frustration,high,open,G002,Real
+AL003,P18,2026-10-14,Setup issue,normal,open,G001,Real
+AL004,P17,2026-10-14,Frustration,high,resolved,G002,Real
+AL005,P17,2026-10-14,Missed follow-up,normal,resolved,G003,Real
+AL006,P18,2026-10-14,Setup issue,normal,resolved,G001,Real
+AL007,P18,2026-10-14,Setup issue,normal,resolved,G001,Real
+AL008,P18,2026-10-14,Setup issue,normal,resolved,G001,Real
+AL009,P17,2026-10-14,Missed follow-up,normal,resolved,G003,Real
+AL010,P18,2026-10-14,Frustration,high,resolved,G004,Real
+AL011,P18,2026-10-14,Other,normal,resolved,G005,Real
+AL012,P17,2026-10-14,Missed follow-up,normal,open,G003,Real
+AL013,P17,2026-10-26,Other,normal,open,G006,Real
+AL014,P18,2026-10-26,Other,normal,open,G007,Real
+AL015,P18,2026-10-26,Other,normal,open,G007,Real
+AL016,P17,2026-10-26,Other,normal,resolved,G008,Real
+AL017,P18,2026-10-26,Other,normal,resolved,G005,Real
+AL018,P18,2026-10-26,Other,normal,resolved,G005,Real
+AL019,P18,2026-10-26,Other,normal,resolved,G005,Real
+AL020,P18,2026-10-27,Other,normal,resolved,G005,Real
+AL021,P18,2026-10-27,Other,normal,resolved,G005,Real
+AL022,P17,2026-10-27,Missed follow-up,normal,open,G009,Real
+AL023,P01,2026-10-27,Missed follow-up,normal,resolved,G010,Real
+AL024,P01,2026-10-27,Missed follow-up,normal,open,G010,Real
+AL025,P17,2026-10-27,Missed follow-up,normal,open,G009,Real
+AL026,P01,2026-10-27,Missed follow-up,normal,open,G010,Real
+AL027,P01,2026-10-27,Missed follow-up,normal,open,G010,Real
+AL028,P01,2026-10-27,Distress / escalation,high,open,G011,Real
+AL029,P01,2026-10-27,Distress / escalation,high,open,G011,Real
+AL030,P01,2026-10-27,Frustration,high,open,G012,Real
+AL031,P01,2026-10-27,Missed follow-up,normal,open,G010,Real
+AL032,P01,2026-10-27,Distress / escalation,high,open,G011,Real
+AL033,P01,2026-10-27,Frustration,high,open,G012,Real
+AL034,P01,2026-10-27,Frustration,high,open,G012,Real
+AL035,P01,2026-10-27,Frustration,high,open,G012,Real
+AL036,P01,2026-10-27,Missed follow-up,normal,open,G010,Real
+AL037,P17,2026-10-27,Frustration,high,open,G002,Real
+AL038,P01,2026-11-01,Missed follow-up,normal,open,G010,Real
+AL039,P01,2026-11-01,Frustration,high,open,G012,Real
+AL040,P01,2026-11-01,Distress / escalation,high,open,G011,Real
+AL041,P01,2026-11-01,Distress / escalation,high,open,G011,Real
+AL042,P01,2026-11-01,Frustration,high,open,G012,Real
+AL043,P01,2026-11-01,Missed follow-up,normal,open,G010,Real
+AL051,P19,2026-11-11,Missed follow-up,normal,open,G015,Real
+AL052,P19,2026-11-12,Missed follow-up,normal,open,G015,Real
+AL102,P03,2026-11-25,Distress / escalation,high,resolved,G016,Real
+AL103,P03,2026-11-25,Distress / escalation,high,resolved,G016,Real
+AL120,P03,2026-11-25,Distress / escalation,high,resolved,G016,Real
+AL126,P03,2026-11-25,Missed follow-up,normal,open,G038,Real
+AL127,P03,2026-11-25,Missed follow-up,normal,open,G038,Real
+AL130,P03,2026-11-25,Missed follow-up,normal,open,G038,Real
+AL133,P03,2026-11-26,Missed follow-up,normal,open,G038,Real
+AL134,P03,2026-11-26,Pain reported,low,open,G036,Real
+AL135,P03,2026-11-27,Missed follow-up,normal,open,G038,Real
+AL147,Unknown,2026-12-04,Pain reported,low,open,G043,Real
+AL148,Unknown,2026-12-04,Pain reported,low,open,G043,Real
+AL149,Unknown,2026-12-04,Pain reported,low,open,G043,Real
+AL150,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL151,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL152,Unknown,2026-12-04,Pain reported,normal,open,G043,Real
+AL153,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL154,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL156,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL158,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL160,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL162,Unknown,2026-12-04,Pain reported,normal,open,G013,Real
+AL167,P03,2026-12-04,Pain reported,normal,open,G036,Real
+AL174,Unknown,2026-12-06,Pain reported,high,open,G043,Real
+AL176,P16,2026-12-06,Distress / escalation,high,open,G047,Real
+AL177,P16,2026-12-06,Distress / escalation,high,resolved,G042,Real
+AL178,P16,2026-12-06,Frustration,high,resolved,G044,Real
+AL179,P16,2026-12-06,Pain reported,high,resolved,G041,Real
+AL180,P16,2026-12-07,Pain reported,normal,open,G041,Real
+AL181,P16,2026-12-07,Pain reported,normal,open,G042,Real
+AL182,P16,2026-12-07,Missed follow-up,normal,open,G048,Real
+SA0001,S001,2027-01-01,Missed follow-up,normal,open,SG0001,Simulated
+SA0002,S001,2027-01-04,Missed follow-up,normal,open,SG0001,Simulated
+SA0003,S001,2027-01-09,Missed follow-up,normal,open,SG0001,Simulated
+SA0004,S001,2027-01-15,Missed follow-up,normal,open,SG0001,Simulated
+SA0005,S001,2027-01-18,Missed follow-up,normal,open,SG0001,Simulated
+SA0006,S001,2027-01-22,Missed follow-up,normal,open,SG0001,Simulated
+SA0007,S001,2027-01-27,Pain reported,high,open,SG0002,Simulated
+SA0008,S001,2027-01-31,Missed follow-up,normal,open,SG0001,Simulated
+SA0009,S002,2027-01-01,Missed follow-up,normal,open,SG0003,Simulated
+SA0010,S002,2027-01-06,Missed follow-up,normal,open,SG0003,Simulated
+SA0011,S002,2027-01-10,Frustration,normal,open,SG0004,Simulated
+SA0012,S002,2027-01-14,Missed follow-up,normal,open,SG0003,Simulated
+SA0013,S002,2027-01-19,Missed follow-up,normal,open,SG0003,Simulated
+SA0014,S003,2027-01-03,Missed follow-up,normal,open,SG0005,Simulated
+SA0015,S003,2027-01-06,Missed follow-up,normal,open,SG0005,Simulated
+SA0016,S003,2027-01-10,Missed follow-up,normal,open,SG0005,Simulated
+SA0017,S003,2027-01-14,Pain reported,high,open,SG0006,Simulated
+SA0018,S003,2027-01-18,Pain reported,high,open,SG0006,Simulated
+SA0019,S003,2027-01-22,Distress / escalation,high,open,SG0007,Simulated
+SA0020,S003,2027-01-27,Missed follow-up,normal,open,SG0005,Simulated
+SA0021,S004,2027-01-03,Distress / escalation,high,open,SG0008,Simulated
+SA0022,S004,2027-01-10,Missed follow-up,normal,open,SG0009,Simulated
+SA0023,S004,2027-01-14,Missed follow-up,normal,open,SG0009,Simulated
+SA0024,S004,2027-01-19,Pain reported,high,open,SG0010,Simulated
+SA0025,S004,2027-01-24,Frustration,normal,open,SG0011,Simulated
+SA0026,S004,2027-01-27,Pain reported,high,open,SG0010,Simulated
+SA0027,S004,2027-01-31,Missed follow-up,normal,open,SG0009,Simulated
+SA0028,S005,2027-01-07,Frustration,normal,open,SG0012,Simulated
+SA0029,S005,2027-01-10,Distress / escalation,high,open,SG0013,Simulated
+SA0030,S005,2027-01-16,Missed follow-up,normal,open,SG0014,Simulated
+SA0031,S005,2027-01-23,Missed follow-up,normal,open,SG0014,Simulated
+SA0032,S005,2027-01-28,Distress / escalation,high,open,SG0013,Simulated
+SA0033,S006,2027-01-11,Distress / escalation,high,open,SG0015,Simulated
+SA0034,S006,2027-01-14,Distress / escalation,high,open,SG0015,Simulated
+SA0035,S006,2027-01-25,Missed follow-up,normal,open,SG0016,Simulated
+SA0036,S006,2027-01-28,Missed follow-up,normal,open,SG0016,Simulated
+SA0037,S007,2027-01-08,Missed follow-up,normal,open,SG0017,Simulated
+SA0038,S007,2027-01-17,Missed follow-up,normal,open,SG0017,Simulated
+SA0039,S007,2027-01-24,Missed follow-up,normal,open,SG0017,Simulated
+SA0040,S007,2027-01-27,Missed follow-up,normal,open,SG0017,Simulated
+SA0041,S007,2027-01-30,Missed follow-up,normal,open,SG0017,Simulated
+SA0042,S008,2027-01-03,Missed follow-up,normal,open,SG0018,Simulated
+SA0043,S008,2027-01-07,Missed follow-up,normal,open,SG0018,Simulated
+SA0044,S008,2027-01-14,Distress / escalation,high,open,SG0019,Simulated
+SA0045,S008,2027-01-19,Missed follow-up,normal,open,SG0018,Simulated
+SA0046,S009,2027-01-07,Missed follow-up,normal,open,SG0020,Simulated
+SA0047,S009,2027-01-10,Missed follow-up,normal,open,SG0020,Simulated
+SA0048,S009,2027-01-15,Pain reported,high,open,SG0021,Simulated
+SA0049,S009,2027-01-15,Frustration,normal,open,SG0022,Simulated
+SA0050,S009,2027-01-19,Frustration,normal,open,SG0022,Simulated
+SA0051,S010,2027-01-02,Missed follow-up,normal,open,SG0023,Simulated
+SA0052,S010,2027-01-05,Missed follow-up,normal,open,SG0023,Simulated
+SA0053,S010,2027-01-10,Pain reported,high,open,SG0024,Simulated
+SA0054,S010,2027-01-14,Pain reported,high,open,SG0024,Simulated
+SA0055,S010,2027-01-18,Pain reported,high,open,SG0024,Simulated
+SA0056,S010,2027-01-18,Frustration,normal,open,SG0025,Simulated
+SA0057,S010,2027-01-31,Missed follow-up,normal,open,SG0023,Simulated
+SA0058,S011,2027-01-07,Frustration,normal,open,SG0026,Simulated
+SA0059,S011,2027-01-17,Missed follow-up,normal,open,SG0027,Simulated
+SA0060,S011,2027-01-21,Missed follow-up,normal,open,SG0027,Simulated
+SA0061,S011,2027-01-24,Missed follow-up,normal,open,SG0027,Simulated
+SA0062,S011,2027-01-30,Missed follow-up,normal,open,SG0027,Simulated
+SA0063,S012,2027-01-02,Missed follow-up,normal,open,SG0028,Simulated
+SA0064,S012,2027-01-07,Missed follow-up,normal,open,SG0028,Simulated
+SA0065,S012,2027-01-10,Missed follow-up,normal,open,SG0028,Simulated
+SA0066,S012,2027-01-13,Missed follow-up,normal,open,SG0028,Simulated
+SA0067,S012,2027-01-17,Missed follow-up,normal,open,SG0028,Simulated
+SA0068,S012,2027-01-22,Missed follow-up,normal,open,SG0028,Simulated
+SA0069,S012,2027-01-30,Missed follow-up,normal,open,SG0028,Simulated
+SA0070,S013,2027-01-02,Missed follow-up,normal,open,SG0029,Simulated
+SA0071,S013,2027-01-09,Distress / escalation,high,open,SG0030,Simulated
+SA0072,S013,2027-01-18,Pain reported,high,open,SG0031,Simulated
+SA0073,S013,2027-01-26,Missed follow-up,normal,open,SG0029,Simulated
+SA0074,S013,2027-01-31,Missed follow-up,normal,open,SG0029,Simulated
+SA0075,S014,2027-01-20,Frustration,normal,open,SG0032,Simulated
+SA0076,S014,2027-01-23,Missed follow-up,normal,open,SG0033,Simulated
+SA0077,S014,2027-01-27,Pain reported,high,open,SG0034,Simulated
+SA0078,S015,2027-01-07,Missed follow-up,normal,open,SG0035,Simulated
+SA0079,S015,2027-01-10,Pain reported,high,open,SG0036,Simulated
+SA0080,S015,2027-01-20,Missed follow-up,normal,open,SG0035,Simulated
+SA0081,S015,2027-01-23,Missed follow-up,normal,open,SG0035,Simulated
+SA0082,S015,2027-01-28,Distress / escalation,high,open,SG0037,Simulated
+SA0083,S016,2027-01-05,Missed follow-up,normal,open,SG0038,Simulated
+SA0084,S016,2027-01-15,Missed follow-up,normal,open,SG0038,Simulated
+SA0085,S016,2027-01-18,Frustration,normal,open,SG0039,Simulated
+SA0086,S016,2027-01-23,Frustration,normal,open,SG0040,Simulated
+SA0087,S016,2027-01-28,Missed follow-up,normal,open,SG0038,Simulated
+SA0088,S016,2027-01-31,Pain reported,high,open,SG0040,Simulated
+SA0089,S017,2027-01-03,Missed follow-up,normal,open,SG0041,Simulated
+SA0090,S017,2027-01-06,Missed follow-up,normal,open,SG0041,Simulated
+SA0091,S017,2027-01-11,Missed follow-up,normal,open,SG0041,Simulated
+SA0092,S017,2027-01-14,Pain reported,high,open,SG0042,Simulated
+SA0093,S017,2027-01-19,Missed follow-up,normal,open,SG0041,Simulated
+SA0094,S017,2027-01-24,Missed follow-up,normal,open,SG0041,Simulated
+SA0095,S017,2027-01-29,Pain reported,high,open,SG0042,Simulated
+SA0096,S018,2027-01-03,Missed follow-up,normal,open,SG0043,Simulated
+SA0097,S018,2027-01-06,Missed follow-up,normal,open,SG0043,Simulated
+SA0098,S018,2027-01-09,Missed follow-up,normal,open,SG0043,Simulated
+SA0099,S018,2027-01-17,Missed follow-up,normal,open,SG0043,Simulated
+SA0100,S018,2027-01-20,Distress / escalation,high,open,SG0044,Simulated
+SA0101,S018,2027-01-29,Pain reported,high,open,SG0045,Simulated
+SA0102,S019,2027-01-01,Missed follow-up,normal,open,SG0046,Simulated
+SA0103,S019,2027-01-12,Missed follow-up,normal,open,SG0046,Simulated
+SA0104,S019,2027-01-15,Pain reported,high,open,SG0047,Simulated
+SA0105,S019,2027-01-18,Missed follow-up,normal,open,SG0046,Simulated
+SA0106,S019,2027-01-25,Missed follow-up,normal,open,SG0046,Simulated
+SA0107,S019,2027-01-30,Missed follow-up,normal,open,SG0046,Simulated
+SA0108,S020,2027-01-13,Missed follow-up,normal,open,SG0048,Simulated
+SA0109,S020,2027-01-21,Missed follow-up,normal,open,SG0048,Simulated
+SA0110,S020,2027-01-29,Missed follow-up,normal,open,SG0048,Simulated
+SA0111,S021,2027-01-07,Missed follow-up,normal,open,SG0049,Simulated
+SA0112,S021,2027-01-12,Missed follow-up,normal,open,SG0049,Simulated
+SA0113,S021,2027-01-15,Missed follow-up,normal,open,SG0049,Simulated
+SA0114,S021,2027-01-19,Frustration,normal,open,SG0050,Simulated
+SA0115,S021,2027-01-23,Missed follow-up,normal,open,SG0049,Simulated
+SA0116,S021,2027-01-26,Missed follow-up,normal,open,SG0049,Simulated
+SA0117,S021,2027-01-30,Missed follow-up,normal,open,SG0049,Simulated
+SA0118,S022,2027-01-03,Missed follow-up,normal,open,SG0051,Simulated
+SA0119,S022,2027-01-11,Missed follow-up,normal,open,SG0051,Simulated
+SA0120,S022,2027-01-28,Missed follow-up,normal,open,SG0051,Simulated
+SA0121,S023,2027-01-01,Frustration,normal,open,SG0052,Simulated
+SA0122,S023,2027-01-07,Missed follow-up,normal,open,SG0053,Simulated
+SA0123,S023,2027-01-10,Pain reported,high,open,SG0054,Simulated
+SA0124,S023,2027-01-10,Frustration,normal,open,SG0055,Simulated
+SA0125,S023,2027-01-14,Missed follow-up,normal,open,SG0053,Simulated
+SA0126,S023,2027-01-23,Missed follow-up,normal,open,SG0053,Simulated
+SA0127,S023,2027-01-26,Distress / escalation,high,open,SG0055,Simulated
+SA0128,S024,2027-01-09,Missed follow-up,normal,open,SG0056,Simulated
+SA0129,S024,2027-01-25,Missed follow-up,normal,open,SG0056,Simulated
+SA0130,S024,2027-01-30,Frustration,normal,open,SG0057,Simulated
+SA0131,S025,2027-01-01,Missed follow-up,normal,open,SG0058,Simulated
+SA0132,S025,2027-01-04,Missed follow-up,normal,open,SG0058,Simulated
+SA0133,S025,2027-01-07,Distress / escalation,high,open,SG0059,Simulated
+SA0134,S025,2027-01-10,Missed follow-up,normal,open,SG0058,Simulated
+SA0135,S025,2027-01-22,Missed follow-up,normal,open,SG0058,Simulated
+SA0136,S026,2027-01-04,Missed follow-up,normal,open,SG0060,Simulated
+SA0137,S026,2027-01-07,Pain reported,high,open,SG0061,Simulated
+SA0138,S026,2027-01-20,Missed follow-up,normal,open,SG0060,Simulated
+SA0139,S027,2027-01-10,Missed follow-up,normal,open,SG0062,Simulated
+SA0140,S027,2027-01-20,Missed follow-up,normal,open,SG0062,Simulated
+SA0141,S027,2027-01-31,Distress / escalation,high,open,SG0063,Simulated
+SA0142,S028,2027-01-06,Missed follow-up,normal,open,SG0064,Simulated
+SA0143,S028,2027-01-11,Missed follow-up,normal,open,SG0064,Simulated
+SA0144,S028,2027-01-14,Missed follow-up,normal,open,SG0064,Simulated
+SA0145,S028,2027-01-17,Pain reported,high,open,SG0065,Simulated
+SA0146,S028,2027-01-20,Missed follow-up,normal,open,SG0064,Simulated
+SA0147,S028,2027-01-24,Pain reported,high,open,SG0065,Simulated
+SA0148,S028,2027-01-29,Pain reported,high,open,SG0065,Simulated
+SA0149,S029,2027-01-07,Pain reported,high,open,SG0066,Simulated
+SA0150,S029,2027-01-11,Missed follow-up,normal,open,SG0067,Simulated
+SA0151,S029,2027-01-16,Missed follow-up,normal,open,SG0067,Simulated
+SA0152,S029,2027-01-24,Missed follow-up,normal,open,SG0067,Simulated
+SA0153,S029,2027-01-28,Frustration,normal,open,SG0068,Simulated
+SA0154,S029,2027-01-31,Missed follow-up,normal,open,SG0067,Simulated
+SA0155,S030,2027-01-07,Missed follow-up,normal,open,SG0069,Simulated
+SA0156,S030,2027-01-20,Distress / escalation,high,open,SG0070,Simulated
+SA0157,S030,2027-01-23,Pain reported,high,open,SG0071,Simulated
+SA0158,S030,2027-01-28,Missed follow-up,normal,open,SG0069,Simulated
+SA0159,S031,2027-01-02,Missed follow-up,normal,open,SG0072,Simulated
+SA0160,S031,2027-01-07,Pain reported,high,open,SG0073,Simulated
+SA0161,S031,2027-01-15,Missed follow-up,normal,open,SG0072,Simulated
+SA0162,S031,2027-01-23,Missed follow-up,normal,open,SG0072,Simulated
+SA0163,S032,2027-01-03,Missed follow-up,normal,open,SG0074,Simulated
+SA0164,S032,2027-01-12,Missed follow-up,normal,open,SG0074,Simulated
+SA0165,S032,2027-01-19,Missed follow-up,normal,open,SG0074,Simulated
+SA0166,S032,2027-01-25,Missed follow-up,normal,open,SG0074,Simulated
+SA0167,S032,2027-01-29,Missed follow-up,normal,open,SG0074,Simulated
+SA0168,S033,2027-01-03,Missed follow-up,normal,open,SG0075,Simulated
+SA0169,S033,2027-01-06,Missed follow-up,normal,open,SG0075,Simulated
+SA0170,S033,2027-01-09,Missed follow-up,normal,open,SG0075,Simulated
+SA0171,S033,2027-01-21,Missed follow-up,normal,open,SG0075,Simulated
+SA0172,S033,2027-01-31,Pain reported,high,open,SG0076,Simulated
+SA0173,S034,2027-01-02,Missed follow-up,normal,open,SG0077,Simulated
+SA0174,S034,2027-01-05,Missed follow-up,normal,open,SG0077,Simulated
+SA0175,S034,2027-01-14,Missed follow-up,normal,open,SG0077,Simulated
+SA0176,S034,2027-01-18,Missed follow-up,normal,open,SG0077,Simulated
+SA0177,S034,2027-01-30,Missed follow-up,normal,open,SG0077,Simulated
+SA0178,S035,2027-01-02,Missed follow-up,normal,open,SG0078,Simulated
+SA0179,S035,2027-01-09,Distress / escalation,high,open,SG0079,Simulated
+SA0180,S035,2027-01-14,Missed follow-up,normal,open,SG0078,Simulated
+SA0181,S035,2027-01-22,Missed follow-up,normal,open,SG0078,Simulated
+SA0182,S036,2027-01-04,Missed follow-up,normal,open,SG0080,Simulated
+SA0183,S036,2027-01-08,Missed follow-up,normal,open,SG0080,Simulated
+SA0184,S036,2027-01-12,Missed follow-up,normal,open,SG0080,Simulated
+SA0185,S036,2027-01-16,Missed follow-up,normal,open,SG0080,Simulated
+SA0186,S036,2027-01-19,Missed follow-up,normal,open,SG0080,Simulated
+SA0187,S037,2027-01-03,Missed follow-up,normal,open,SG0081,Simulated
+SA0188,S037,2027-01-07,Missed follow-up,normal,open,SG0081,Simulated
+SA0189,S037,2027-01-12,Missed follow-up,normal,open,SG0081,Simulated
+SA0190,S037,2027-01-17,Pain reported,high,open,SG0082,Simulated
+SA0191,S037,2027-01-17,Frustration,normal,open,SG0083,Simulated
+SA0192,S037,2027-01-20,Missed follow-up,normal,open,SG0081,Simulated
+SA0193,S037,2027-01-24,Pain reported,high,open,SG0084,Simulated
+SA0194,S038,2027-01-02,Missed follow-up,normal,open,SG0084,Simulated
+SA0195,S038,2027-01-07,Pain reported,high,open,SG0085,Simulated
+SA0196,S038,2027-01-12,Missed follow-up,normal,open,SG0084,Simulated
+SA0197,S038,2027-01-16,Missed follow-up,normal,open,SG0084,Simulated
+SA0198,S038,2027-01-19,Frustration,normal,open,SG0086,Simulated
+SA0199,S038,2027-01-22,Frustration,normal,open,SG0087,Simulated
+SA0200,S038,2027-01-25,Missed follow-up,normal,open,SG0084,Simulated
+SA0201,S038,2027-01-28,Pain reported,high,open,SG0087,Simulated
+SA0202,S039,2027-01-07,Pain reported,high,open,SG0087,Simulated
+SA0203,S039,2027-01-11,Missed follow-up,normal,open,SG0088,Simulated
+SA0204,S039,2027-01-27,Pain reported,high,open,SG0087,Simulated
+SA0205,S040,2027-01-03,Missed follow-up,normal,open,SG0089,Simulated
+SA0206,S040,2027-01-19,Frustration,normal,open,SG0090,Simulated
+SA0207,S040,2027-01-22,Missed follow-up,normal,open,SG0089,Simulated
+SA0208,S040,2027-01-27,Pain reported,high,open,SG0091,Simulated
+SA0209,S041,2027-01-05,Missed follow-up,normal,open,SG0092,Simulated
+SA0210,S041,2027-01-10,Missed follow-up,normal,open,SG0092,Simulated
+SA0211,S041,2027-01-13,Missed follow-up,normal,open,SG0092,Simulated
+SA0212,S041,2027-01-18,Missed follow-up,normal,open,SG0092,Simulated
+SA0213,S041,2027-01-25,Missed follow-up,normal,open,SG0092,Simulated
+SA0214,S041,2027-01-28,Missed follow-up,normal,open,SG0092,Simulated
+SA0215,S041,2027-01-31,Pain reported,high,open,SG0093,Simulated
+SA0216,S042,2027-01-01,Missed follow-up,normal,open,SG0094,Simulated
+SA0217,S042,2027-01-24,Pain reported,high,open,SG0095,Simulated
+SA0218,S042,2027-01-24,Frustration,normal,open,SG0096,Simulated
+SA0219,S042,2027-01-29,Missed follow-up,normal,open,SG0094,Simulated
+SA0220,S043,2027-01-02,Missed follow-up,normal,open,SG0097,Simulated
+SA0221,S043,2027-01-09,Missed follow-up,normal,open,SG0097,Simulated
+SA0222,S043,2027-01-13,Missed follow-up,normal,open,SG0097,Simulated
+SA0223,S043,2027-01-17,Pain reported,high,open,SG0098,Simulated
+SA0224,S043,2027-01-26,Distress / escalation,high,open,SG0099,Simulated
+SA0225,S043,2027-01-31,Missed follow-up,normal,open,SG0097,Simulated
+SA0226,S044,2027-01-07,Missed follow-up,normal,open,SG0100,Simulated
+SA0227,S044,2027-01-11,Pain reported,high,open,SG0101,Simulated
+SA0228,S044,2027-01-14,Frustration,normal,open,SG0102,Simulated
+SA0229,S044,2027-01-19,Missed follow-up,normal,open,SG0100,Simulated
+SA0230,S044,2027-01-24,Missed follow-up,normal,open,SG0100,Simulated
+SA0231,S045,2027-01-04,Distress / escalation,high,open,SG0103,Simulated
+SA0232,S045,2027-01-09,Missed follow-up,normal,open,SG0104,Simulated
+SA0233,S045,2027-01-12,Missed follow-up,normal,open,SG0104,Simulated
+SA0234,S045,2027-01-23,Missed follow-up,normal,open,SG0104,Simulated
+SA0235,S045,2027-01-28,Missed follow-up,normal,open,SG0104,Simulated
+SA0236,S045,2027-01-31,Pain reported,high,open,SG0105,Simulated
+SA0237,S045,2027-01-31,Frustration,normal,open,SG0106,Simulated
+SA0238,S046,2027-01-04,Missed follow-up,normal,open,SG0107,Simulated
+SA0239,S046,2027-01-08,Missed follow-up,normal,open,SG0107,Simulated
+SA0240,S046,2027-01-12,Missed follow-up,normal,open,SG0107,Simulated
+SA0241,S046,2027-01-16,Pain reported,high,open,SG0108,Simulated
+SA0242,S046,2027-01-19,Missed follow-up,normal,open,SG0107,Simulated
+SA0243,S047,2027-01-10,Missed follow-up,normal,open,SG0109,Simulated
+SA0244,S047,2027-01-13,Missed follow-up,normal,open,SG0109,Simulated
+SA0245,S047,2027-01-16,Missed follow-up,normal,open,SG0109,Simulated
+SA0246,S047,2027-01-20,Pain reported,high,open,SG0110,Simulated
+SA0247,S047,2027-01-23,Missed follow-up,normal,open,SG0109,Simulated
+SA0248,S047,2027-01-26,Missed follow-up,normal,open,SG0109,Simulated
+SA0249,S047,2027-01-31,Missed follow-up,normal,open,SG0109,Simulated
+SA0250,S048,2027-01-04,Pain reported,high,open,SG0111,Simulated
+SA0251,S048,2027-01-14,Missed follow-up,normal,open,SG0112,Simulated
+SA0252,S048,2027-01-22,Missed follow-up,normal,open,SG0112,Simulated
+SA0253,S048,2027-01-27,Pain reported,high,open,SG0111,Simulated
+SA0254,S049,2027-01-02,Pain reported,high,open,SG0113,Simulated
+SA0255,S049,2027-01-02,Frustration,normal,open,SG0114,Simulated
+SA0256,S049,2027-01-05,Missed follow-up,normal,open,SG0115,Simulated
+SA0257,S049,2027-01-09,Frustration,normal,open,SG0114,Simulated
+SA0258,S049,2027-01-12,Missed follow-up,normal,open,SG0115,Simulated
+SA0259,S049,2027-01-15,Missed follow-up,normal,open,SG0115,Simulated
+SA0260,S049,2027-01-18,Missed follow-up,normal,open,SG0115,Simulated
+SA0261,S049,2027-01-23,Missed follow-up,normal,open,SG0115,Simulated
+SA0262,S049,2027-01-26,Missed follow-up,normal,open,SG0115,Simulated
+SA0263,S049,2027-01-31,Missed follow-up,normal,open,SG0115,Simulated
+SA0264,S050,2027-01-13,Missed follow-up,normal,open,SG0116,Simulated
+SA0265,S050,2027-01-20,Pain reported,high,open,SG0117,Simulated
+SA0266,S050,2027-01-20,Frustration,normal,open,SG0118,Simulated
+SA0267,S050,2027-01-27,Pain reported,high,open,SG0117,Simulated
+SA0268,S051,2027-01-03,Missed follow-up,normal,open,SG0119,Simulated
+SA0269,S051,2027-01-08,Missed follow-up,normal,open,SG0119,Simulated
+SA0270,S051,2027-01-13,Missed follow-up,normal,open,SG0119,Simulated
+SA0271,S051,2027-01-23,Missed follow-up,normal,open,SG0119,Simulated
+SA0272,S051,2027-01-28,Pain reported,high,open,SG0120,Simulated
+SA0273,S052,2027-01-01,Missed follow-up,normal,open,SG0121,Simulated
+SA0274,S052,2027-01-04,Missed follow-up,normal,open,SG0121,Simulated
+SA0275,S052,2027-01-10,Missed follow-up,normal,open,SG0121,Simulated
+SA0276,S052,2027-01-13,Missed follow-up,normal,open,SG0121,Simulated
+SA0277,S052,2027-01-17,Pain reported,high,open,SG0122,Simulated
+SA0278,S052,2027-01-17,Distress / escalation,high,open,SG0123,Simulated
+SA0279,S052,2027-01-20,Missed follow-up,normal,open,SG0121,Simulated
+SA0280,S052,2027-01-25,Missed follow-up,normal,open,SG0121,Simulated
+SA0281,S052,2027-01-31,Missed follow-up,normal,open,SG0121,Simulated
+SA0282,S053,2027-01-07,Missed follow-up,normal,open,SG0124,Simulated
+SA0283,S053,2027-01-12,Missed follow-up,normal,open,SG0124,Simulated
+SA0284,S053,2027-01-17,Missed follow-up,normal,open,SG0124,Simulated
+SA0285,S053,2027-01-21,Missed follow-up,normal,open,SG0124,Simulated
+SA0286,S054,2027-01-01,Missed follow-up,normal,open,SG0125,Simulated
+SA0287,S054,2027-01-11,Missed follow-up,normal,open,SG0125,Simulated
+SA0288,S054,2027-01-15,Missed follow-up,normal,open,SG0125,Simulated
+SA0289,S054,2027-01-28,Missed follow-up,normal,open,SG0125,Simulated
+SA0290,S055,2027-01-09,Missed follow-up,normal,open,SG0126,Simulated
+SA0291,S055,2027-01-13,Missed follow-up,normal,open,SG0126,Simulated
+SA0292,S055,2027-01-18,Missed follow-up,normal,open,SG0126,Simulated
+SA0293,S055,2027-01-21,Missed follow-up,normal,open,SG0126,Simulated
+SA0294,S055,2027-01-27,Missed follow-up,normal,open,SG0126,Simulated
+SA0295,S055,2027-01-31,Missed follow-up,normal,open,SG0126,Simulated
+SA0296,S056,2027-01-09,Missed follow-up,normal,open,SG0127,Simulated
+SA0297,S056,2027-01-14,Pain reported,high,open,SG0128,Simulated
+SA0298,S056,2027-01-28,Missed follow-up,normal,open,SG0127,Simulated
+SA0299,S057,2027-01-12,Frustration,normal,open,SG0129,Simulated
+SA0300,S057,2027-01-12,Distress / escalation,high,open,SG0130,Simulated
+SA0301,S057,2027-01-16,Missed follow-up,normal,open,SG0131,Simulated
+SA0302,S057,2027-01-20,Missed follow-up,normal,open,SG0131,Simulated
+SA0303,S057,2027-01-27,Missed follow-up,normal,open,SG0131,Simulated
+SA0304,S057,2027-01-30,Missed follow-up,normal,open,SG0131,Simulated
+SA0305,S058,2027-01-04,Missed follow-up,normal,open,SG0132,Simulated
+SA0306,S058,2027-01-07,Distress / escalation,high,open,SG0133,Simulated
+SA0307,S058,2027-01-12,Missed follow-up,normal,open,SG0132,Simulated
+SA0308,S058,2027-01-25,Missed follow-up,normal,open,SG0132,Simulated
+SA0309,S059,2027-01-01,Pain reported,high,open,SG0134,Simulated
+SA0310,S059,2027-01-05,Pain reported,high,open,SG0135,Simulated
+SA0311,S059,2027-01-05,Frustration,normal,open,SG0135,Simulated
+SA0312,S059,2027-01-09,Missed follow-up,normal,open,SG0136,Simulated
+SA0313,S059,2027-01-12,Missed follow-up,normal,open,SG0136,Simulated
+SA0314,S059,2027-01-17,Missed follow-up,normal,open,SG0136,Simulated
+SA0315,S059,2027-01-20,Missed follow-up,normal,open,SG0136,Simulated
+SA0316,S059,2027-01-23,Pain reported,high,open,SG0135,Simulated
+SA0317,S059,2027-01-27,Missed follow-up,normal,open,SG0136,Simulated
+SA0318,S059,2027-01-30,Missed follow-up,normal,open,SG0136,Simulated
+SA0319,S060,2027-01-02,Missed follow-up,normal,open,SG0137,Simulated
+SA0320,S060,2027-01-07,Distress / escalation,high,open,SG0138,Simulated
+SA0321,S060,2027-01-12,Missed follow-up,normal,open,SG0137,Simulated
+SA0322,S060,2027-01-17,Missed follow-up,normal,open,SG0137,Simulated
+SA0323,S060,2027-01-21,Missed follow-up,normal,open,SG0137,Simulated
+SA0324,S060,2027-01-28,Missed follow-up,normal,open,SG0137,Simulated
+SA0325,S061,2027-01-10,Missed follow-up,normal,open,SG0139,Simulated
+SA0326,S061,2027-01-14,Missed follow-up,normal,open,SG0139,Simulated
+SA0327,S061,2027-01-23,Missed follow-up,normal,open,SG0139,Simulated
+SA0328,S061,2027-01-26,Missed follow-up,normal,open,SG0139,Simulated
+SA0329,S061,2027-01-30,Missed follow-up,normal,open,SG0139,Simulated
+SA0330,S062,2027-01-03,Missed follow-up,normal,open,SG0140,Simulated
+SA0331,S062,2027-01-07,Missed follow-up,normal,open,SG0140,Simulated
+SA0332,S062,2027-01-14,Missed follow-up,normal,open,SG0140,Simulated
+SA0333,S062,2027-01-19,Missed follow-up,normal,open,SG0140,Simulated
+SA0334,S062,2027-01-26,Missed follow-up,normal,open,SG0140,Simulated
+SA0335,S062,2027-01-30,Missed follow-up,normal,open,SG0140,Simulated
+SA0336,S063,2027-01-02,Missed follow-up,normal,open,SG0141,Simulated
+SA0337,S063,2027-01-05,Missed follow-up,normal,open,SG0141,Simulated
+SA0338,S063,2027-01-08,Missed follow-up,normal,open,SG0141,Simulated
+SA0339,S063,2027-01-11,Frustration,normal,open,SG0142,Simulated
+SA0340,S063,2027-01-15,Missed follow-up,normal,open,SG0141,Simulated
+SA0341,S063,2027-01-18,Pain reported,high,open,SG0143,Simulated
+SA0342,S063,2027-01-22,Missed follow-up,normal,open,SG0141,Simulated
+SA0343,S063,2027-01-26,Frustration,normal,open,SG0142,Simulated
+SA0344,S064,2027-01-04,Missed follow-up,normal,open,SG0144,Simulated
+SA0345,S064,2027-01-09,Missed follow-up,normal,open,SG0144,Simulated
+SA0346,S064,2027-01-13,Missed follow-up,normal,open,SG0144,Simulated
+SA0347,S064,2027-01-17,Frustration,normal,open,SG0145,Simulated
+SA0348,S064,2027-01-28,Missed follow-up,normal,open,SG0144,Simulated
+SA0349,S065,2027-01-02,Missed follow-up,normal,open,SG0146,Simulated
+SA0350,S065,2027-01-18,Missed follow-up,normal,open,SG0146,Simulated
+SA0351,S065,2027-01-28,Missed follow-up,normal,open,SG0146,Simulated
+SA0352,S066,2027-01-04,Missed follow-up,normal,open,SG0147,Simulated
+SA0353,S066,2027-01-16,Missed follow-up,normal,open,SG0147,Simulated
+SA0354,S066,2027-01-19,Pain reported,high,open,SG0148,Simulated
+SA0355,S066,2027-01-27,Pain reported,high,open,SG0148,Simulated
+SA0356,S067,2027-01-03,Pain reported,high,open,SG0149,Simulated
+SA0357,S067,2027-01-07,Pain reported,high,open,SG0149,Simulated
+SA0358,S067,2027-01-07,Frustration,normal,open,SG0150,Simulated
+SA0359,S067,2027-01-10,Missed follow-up,normal,open,SG0151,Simulated
+SA0360,S067,2027-01-19,Pain reported,high,open,SG0149,Simulated
+SA0361,S067,2027-01-24,Missed follow-up,normal,open,SG0151,Simulated
+SA0362,S067,2027-01-29,Missed follow-up,normal,open,SG0151,Simulated
+SA0363,S068,2027-01-03,Missed follow-up,normal,open,SG0152,Simulated
+SA0364,S068,2027-01-11,Pain reported,high,open,SG0153,Simulated
+SA0365,S068,2027-01-14,Pain reported,high,open,SG0153,Simulated
+SA0366,S068,2027-01-19,Missed follow-up,normal,open,SG0152,Simulated
+SA0367,S068,2027-01-27,Pain reported,high,open,SG0154,Simulated
+SA0368,S068,2027-01-31,Missed follow-up,normal,open,SG0152,Simulated
+SA0369,S069,2027-01-03,Missed follow-up,normal,open,SG0154,Simulated
+SA0370,S069,2027-01-13,Pain reported,high,open,SG0155,Simulated
+SA0371,S069,2027-01-20,Missed follow-up,normal,open,SG0154,Simulated
+SA0372,S069,2027-01-23,Missed follow-up,normal,open,SG0154,Simulated
+SA0373,S069,2027-01-27,Missed follow-up,normal,open,SG0154,Simulated
+SA0374,S069,2027-01-30,Frustration,normal,open,SG0156,Simulated
+SA0375,S070,2027-01-01,Missed follow-up,normal,open,SG0157,Simulated
+SA0376,S070,2027-01-08,Missed follow-up,normal,open,SG0157,Simulated
+SA0377,S070,2027-01-12,Missed follow-up,normal,open,SG0157,Simulated
+SA0378,S070,2027-01-21,Pain reported,high,open,SG0158,Simulated
+SA0379,S070,2027-01-24,Missed follow-up,normal,open,SG0157,Simulated
+SA0380,S071,2027-01-16,Missed follow-up,normal,open,SG0159,Simulated
+SA0381,S071,2027-01-21,Missed follow-up,normal,open,SG0159,Simulated
+SA0382,S071,2027-01-27,Missed follow-up,normal,open,SG0159,Simulated
+SA0383,S071,2027-01-30,Pain reported,high,open,SG0160,Simulated
+SA0384,S071,2027-01-30,Frustration,normal,open,SG0161,Simulated
+SA0385,S072,2027-01-09,Missed follow-up,normal,open,SG0162,Simulated
+SA0386,S072,2027-01-12,Missed follow-up,normal,open,SG0162,Simulated
+SA0387,S072,2027-01-16,Distress / escalation,high,open,SG0163,Simulated
+SA0388,S072,2027-01-19,Frustration,normal,open,SG0164,Simulated
+SA0389,S072,2027-01-28,Pain reported,high,open,SG0165,Simulated
+SA0390,S073,2027-01-02,Missed follow-up,normal,open,SG0166,Simulated
+SA0391,S073,2027-01-06,Missed follow-up,normal,open,SG0166,Simulated
+SA0392,S073,2027-01-13,Missed follow-up,normal,open,SG0166,Simulated
+SA0393,S073,2027-01-24,Missed follow-up,normal,open,SG0166,Simulated
+SA0394,S073,2027-01-29,Missed follow-up,normal,open,SG0166,Simulated
+SA0395,S074,2027-01-08,Missed follow-up,normal,open,SG0167,Simulated
+SA0396,S074,2027-01-15,Pain reported,high,open,SG0168,Simulated
+SA0397,S074,2027-01-15,Frustration,normal,open,SG0169,Simulated
+SA0398,S074,2027-01-23,Missed follow-up,normal,open,SG0167,Simulated
+SA0399,S075,2027-01-12,Missed follow-up,normal,open,SG0170,Simulated
+SA0400,S075,2027-01-15,Missed follow-up,normal,open,SG0170,Simulated
+SA0401,S075,2027-01-22,Missed follow-up,normal,open,SG0170,Simulated
+SA0402,S076,2027-01-03,Missed follow-up,normal,open,SG0171,Simulated
+SA0403,S076,2027-01-12,Missed follow-up,normal,open,SG0171,Simulated
+SA0404,S077,2027-01-01,Distress / escalation,high,open,SG0172,Simulated
+SA0405,S077,2027-01-10,Missed follow-up,normal,open,SG0173,Simulated
+SA0406,S077,2027-01-13,Pain reported,high,open,SG0174,Simulated
+SA0407,S077,2027-01-16,Missed follow-up,normal,open,SG0173,Simulated
+SA0408,S077,2027-01-26,Missed follow-up,normal,open,SG0173,Simulated
+SA0409,S078,2027-01-02,Missed follow-up,normal,open,SG0175,Simulated
+SA0410,S078,2027-01-06,Missed follow-up,normal,open,SG0175,Simulated
+SA0411,S078,2027-01-12,Pain reported,high,open,SG0176,Simulated
+SA0412,S078,2027-01-25,Missed follow-up,normal,open,SG0175,Simulated
+SA0413,S078,2027-01-31,Pain reported,high,open,SG0177,Simulated
+SA0414,S079,2027-01-07,Missed follow-up,normal,open,SG0177,Simulated
+SA0415,S079,2027-01-10,Frustration,normal,open,SG0178,Simulated
+SA0416,S079,2027-01-14,Pain reported,high,open,SG0179,Simulated
+SA0417,S079,2027-01-14,Frustration,normal,open,SG0178,Simulated
+SA0418,S079,2027-01-21,Missed follow-up,normal,open,SG0177,Simulated
+SA0419,S080,2027-01-01,Missed follow-up,normal,open,SG0180,Simulated
+SA0420,S080,2027-01-05,Missed follow-up,normal,open,SG0180,Simulated
+SA0421,S080,2027-01-20,Missed follow-up,normal,open,SG0180,Simulated
+SA0422,S080,2027-01-25,Pain reported,high,open,SG0181,Simulated
+SA0423,S081,2027-01-03,Missed follow-up,normal,open,SG0182,Simulated
+SA0424,S081,2027-01-12,Missed follow-up,normal,open,SG0182,Simulated
+SA0425,S081,2027-01-16,Missed follow-up,normal,open,SG0182,Simulated
+SA0426,S081,2027-01-21,Pain reported,high,open,SG0183,Simulated
+SA0427,S082,2027-01-04,Missed follow-up,normal,open,SG0184,Simulated
+SA0428,S082,2027-01-07,Missed follow-up,normal,open,SG0184,Simulated
+SA0429,S082,2027-01-12,Missed follow-up,normal,open,SG0184,Simulated
+SA0430,S082,2027-01-15,Pain reported,high,open,SG0185,Simulated
+SA0431,S082,2027-01-19,Missed follow-up,normal,open,SG0184,Simulated
+SA0432,S082,2027-01-24,Pain reported,high,open,SG0186,Simulated
+SA0433,S083,2027-01-05,Missed follow-up,normal,open,SG0186,Simulated
+SA0434,S083,2027-01-10,Missed follow-up,normal,open,SG0186,Simulated
+SA0435,S083,2027-01-13,Missed follow-up,normal,open,SG0186,Simulated
+SA0436,S083,2027-01-20,Missed follow-up,normal,open,SG0186,Simulated
+SA0437,S083,2027-01-23,Missed follow-up,normal,open,SG0186,Simulated
+SA0438,S084,2027-01-10,Frustration,normal,open,SG0187,Simulated
+SA0439,S084,2027-01-16,Missed follow-up,normal,open,SG0188,Simulated
+SA0440,S085,2027-01-16,Missed follow-up,normal,open,SG0189,Simulated
+SA0441,S085,2027-01-26,Missed follow-up,normal,open,SG0189,Simulated
+SA0442,S085,2027-01-29,Missed follow-up,normal,open,SG0189,Simulated
+SA0443,S086,2027-01-01,Missed follow-up,normal,open,SG0190,Simulated
+SA0444,S086,2027-01-16,Missed follow-up,normal,open,SG0190,Simulated
+SA0445,S086,2027-01-19,Missed follow-up,normal,open,SG0190,Simulated
+SA0446,S086,2027-01-23,Missed follow-up,normal,open,SG0190,Simulated
+SA0447,S086,2027-01-26,Missed follow-up,normal,open,SG0190,Simulated
+SA0448,S086,2027-01-31,Missed follow-up,normal,open,SG0190,Simulated
+SA0449,S087,2027-01-05,Frustration,normal,open,SG0191,Simulated
+SA0450,S087,2027-01-10,Missed follow-up,normal,open,SG0192,Simulated
+SA0451,S087,2027-01-18,Missed follow-up,normal,open,SG0192,Simulated
+SA0452,S087,2027-01-21,Missed follow-up,normal,open,SG0192,Simulated
+SA0453,S087,2027-01-25,Pain reported,high,open,SG0193,Simulated
+SA0454,S087,2027-01-29,Missed follow-up,normal,open,SG0192,Simulated
+SA0455,S088,2027-01-02,Missed follow-up,normal,open,SG0194,Simulated
+SA0456,S088,2027-01-15,Missed follow-up,normal,open,SG0194,Simulated
+SA0457,S088,2027-01-28,Missed follow-up,normal,open,SG0194,Simulated
+SA0458,S089,2027-01-14,Missed follow-up,normal,open,SG0195,Simulated
+SA0459,S089,2027-01-27,Missed follow-up,normal,open,SG0195,Simulated
+SA0460,S090,2027-01-12,Missed follow-up,normal,open,SG0196,Simulated
+SA0461,S090,2027-01-17,Missed follow-up,normal,open,SG0196,Simulated
+SA0462,S090,2027-01-20,Missed follow-up,normal,open,SG0196,Simulated
+SA0463,S090,2027-01-25,Missed follow-up,normal,open,SG0196,Simulated
+SA0464,S090,2027-01-28,Missed follow-up,normal,open,SG0196,Simulated
+SA0465,S091,2027-01-06,Pain reported,high,open,SG0197,Simulated
+SA0466,S091,2027-01-18,Missed follow-up,normal,open,SG0198,Simulated
+SA0467,S091,2027-01-21,Missed follow-up,normal,open,SG0198,Simulated
+SA0468,S091,2027-01-24,Pain reported,high,open,SG0199,Simulated
+SA0469,S091,2027-01-27,Pain reported,high,open,SG0199,Simulated
+SA0470,S091,2027-01-30,Pain reported,high,open,SG0199,Simulated
+SA0471,S091,2027-01-30,Distress / escalation,high,open,SG0199,Simulated
+SA0472,S092,2027-01-01,Missed follow-up,normal,open,SG0200,Simulated
+SA0473,S092,2027-01-04,Missed follow-up,normal,open,SG0200,Simulated
+SA0474,S092,2027-01-07,Distress / escalation,high,open,SG0201,Simulated
+SA0475,S092,2027-01-11,Missed follow-up,normal,open,SG0200,Simulated
+SA0476,S092,2027-01-18,Missed follow-up,normal,open,SG0200,Simulated
+SA0477,S092,2027-01-22,Missed follow-up,normal,open,SG0200,Simulated
+SA0478,S092,2027-01-30,Missed follow-up,normal,open,SG0200,Simulated
+SA0479,S093,2027-01-03,Missed follow-up,normal,open,SG0202,Simulated
+SA0480,S093,2027-01-17,Missed follow-up,normal,open,SG0202,Simulated
+SA0481,S093,2027-01-28,Missed follow-up,normal,open,SG0202,Simulated
+SA0482,S094,2027-01-02,Distress / escalation,high,open,SG0203,Simulated
+SA0483,S094,2027-01-05,Missed follow-up,normal,open,SG0204,Simulated
+SA0484,S094,2027-01-08,Missed follow-up,normal,open,SG0204,Simulated
+SA0485,S094,2027-01-24,Missed follow-up,normal,open,SG0204,Simulated
+SA0486,S095,2027-01-12,Missed follow-up,normal,open,SG0205,Simulated
+SA0487,S095,2027-01-15,Missed follow-up,normal,open,SG0205,Simulated
+SA0488,S095,2027-01-20,Missed follow-up,normal,open,SG0205,Simulated
+SA0489,S095,2027-01-24,Missed follow-up,normal,open,SG0205,Simulated
+SA0490,S096,2027-01-05,Missed follow-up,normal,open,SG0206,Simulated
+SA0491,S096,2027-01-10,Missed follow-up,normal,open,SG0206,Simulated
+SA0492,S096,2027-01-18,Missed follow-up,normal,open,SG0206,Simulated
+SA0493,S096,2027-01-21,Missed follow-up,normal,open,SG0206,Simulated
+SA0494,S096,2027-01-26,Missed follow-up,normal,open,SG0206,Simulated
+SA0495,S096,2027-01-30,Missed follow-up,normal,open,SG0206,Simulated
+SA0496,S097,2027-01-02,Pain reported,high,open,SG0207,Simulated
+SA0497,S098,2027-01-08,Missed follow-up,normal,open,SG0208,Simulated
+SA0498,S098,2027-01-11,Missed follow-up,normal,open,SG0208,Simulated
+SA0499,S098,2027-01-19,Missed follow-up,normal,open,SG0208,Simulated
+SA0500,S099,2027-01-12,Missed follow-up,normal,open,SG0209,Simulated
+SA0501,S099,2027-01-15,Missed follow-up,normal,open,SG0209,Simulated
+SA0502,S099,2027-01-19,Missed follow-up,normal,open,SG0209,Simulated
+SA0503,S099,2027-01-23,Pain reported,high,open,SG0210,Simulated
+SA0504,S099,2027-01-31,Missed follow-up,normal,open,SG0209,Simulated
+SA0505,S100,2027-01-04,Missed follow-up,normal,open,SG0211,Simulated
+SA0506,S100,2027-01-09,Missed follow-up,normal,open,SG0211,Simulated
+SA0507,S100,2027-01-14,Missed follow-up,normal,open,SG0211,Simulated
+SA0508,S100,2027-01-25,Missed follow-up,normal,open,SG0211,Simulated
+SA0509,S101,2027-01-07,Missed follow-up,normal,open,SG0212,Simulated
+SA0510,S101,2027-01-21,Missed follow-up,normal,open,SG0212,Simulated
+SA0511,S101,2027-01-31,Missed follow-up,normal,open,SG0212,Simulated
+SA0512,S102,2027-01-06,Missed follow-up,normal,open,SG0213,Simulated
+SA0513,S102,2027-01-15,Missed follow-up,normal,open,SG0213,Simulated
+SA0514,S102,2027-01-30,Missed follow-up,normal,open,SG0213,Simulated
+SA0515,S103,2027-01-05,Distress / escalation,high,open,SG0214,Simulated
+SA0516,S103,2027-01-10,Distress / escalation,high,open,SG0214,Simulated
+SA0517,S103,2027-01-15,Missed follow-up,normal,open,SG0215,Simulated
+SA0518,S103,2027-01-23,Pain reported,high,open,SG0216,Simulated
+SA0519,S103,2027-01-30,Missed follow-up,normal,open,SG0215,Simulated
+SA0520,S104,2027-01-01,Missed follow-up,normal,open,SG0217,Simulated
+SA0521,S104,2027-01-05,Missed follow-up,normal,open,SG0217,Simulated
+SA0522,S104,2027-01-10,Pain reported,high,open,SG0218,Simulated
+SA0523,S104,2027-01-19,Missed follow-up,normal,open,SG0217,Simulated
+SA0524,S104,2027-01-24,Missed follow-up,normal,open,SG0217,Simulated
+SA0525,S104,2027-01-27,Missed follow-up,normal,open,SG0217,Simulated
+SA0526,S105,2027-01-06,Missed follow-up,normal,open,SG0219,Simulated
+SA0527,S105,2027-01-12,Missed follow-up,normal,open,SG0219,Simulated
+SA0528,S105,2027-01-16,Missed follow-up,normal,open,SG0219,Simulated
+SA0529,S105,2027-01-20,Missed follow-up,normal,open,SG0219,Simulated
+SA0530,S105,2027-01-23,Missed follow-up,normal,open,SG0219,Simulated
+SA0531,S105,2027-01-26,Missed follow-up,normal,open,SG0219,Simulated
+SA0532,S105,2027-01-30,Pain reported,high,open,SG0220,Simulated
+SA0533,S106,2027-01-06,Missed follow-up,normal,open,SG0221,Simulated
+SA0534,S106,2027-01-29,Missed follow-up,normal,open,SG0221,Simulated
+SA0535,S107,2027-01-06,Missed follow-up,normal,open,SG0222,Simulated
+SA0536,S107,2027-01-17,Missed follow-up,normal,open,SG0222,Simulated
+SA0537,S107,2027-01-27,Distress / escalation,high,open,SG0223,Simulated
+SA0538,S107,2027-01-31,Missed follow-up,normal,open,SG0222,Simulated
+SA0539,S108,2027-01-03,Missed follow-up,normal,open,SG0224,Simulated
+SA0540,S108,2027-01-07,Missed follow-up,normal,open,SG0224,Simulated
+SA0541,S108,2027-01-14,Missed follow-up,normal,open,SG0224,Simulated
+SA0542,S108,2027-01-19,Missed follow-up,normal,open,SG0224,Simulated
+SA0543,S109,2027-01-14,Distress / escalation,high,open,SG0225,Simulated
+SA0544,S109,2027-01-24,Missed follow-up,normal,open,SG0226,Simulated
+SA0545,S110,2027-01-07,Missed follow-up,normal,open,SG0227,Simulated
+SA0546,S110,2027-01-10,Missed follow-up,normal,open,SG0227,Simulated
+SA0547,S110,2027-01-15,Pain reported,high,open,SG0228,Simulated
+SA0548,S110,2027-01-20,Pain reported,high,open,SG0228,Simulated
+SA0549,S110,2027-01-25,Frustration,normal,open,SG0229,Simulated
+SA0550,S110,2027-01-29,Missed follow-up,normal,open,SG0227,Simulated
+SA0551,S111,2027-01-01,Missed follow-up,normal,open,SG0230,Simulated
+SA0552,S111,2027-01-04,Missed follow-up,normal,open,SG0230,Simulated
+SA0553,S111,2027-01-08,Distress / escalation,high,open,SG0231,Simulated
+SA0554,S111,2027-01-13,Pain reported,high,open,SG0232,Simulated
+SA0555,S111,2027-01-18,Pain reported,high,open,SG0232,Simulated
+SA0556,S111,2027-01-23,Missed follow-up,normal,open,SG0230,Simulated
+SA0557,S111,2027-01-28,Missed follow-up,normal,open,SG0230,Simulated
+SA0558,S112,2027-01-06,Missed follow-up,normal,open,SG0233,Simulated
+SA0559,S112,2027-01-26,Missed follow-up,normal,open,SG0233,Simulated
+SA0560,S112,2027-01-29,Missed follow-up,normal,open,SG0233,Simulated
+SA0561,S113,2027-01-01,Missed follow-up,normal,open,SG0234,Simulated
+SA0562,S113,2027-01-05,Missed follow-up,normal,open,SG0234,Simulated
+SA0563,S113,2027-01-15,Pain reported,high,open,SG0235,Simulated
+SA0564,S113,2027-01-15,Frustration,normal,open,SG0236,Simulated
+SA0565,S113,2027-01-15,Distress / escalation,high,open,SG0237,Simulated
+SA0566,S113,2027-01-19,Missed follow-up,normal,open,SG0234,Simulated
+SA0567,S113,2027-01-22,Frustration,normal,open,SG0238,Simulated
+SA0568,S113,2027-01-25,Missed follow-up,normal,open,SG0234,Simulated
+SA0569,S114,2027-01-08,Missed follow-up,normal,open,SG0238,Simulated
+SA0570,S114,2027-01-13,Missed follow-up,normal,open,SG0238,Simulated
+SA0571,S114,2027-01-27,Missed follow-up,normal,open,SG0238,Simulated
+SA0572,S114,2027-01-31,Pain reported,high,open,SG0239,Simulated
+SA0573,S115,2027-01-04,Missed follow-up,normal,open,SG0240,Simulated
+SA0574,S115,2027-01-09,Missed follow-up,normal,open,SG0240,Simulated
+SA0575,S115,2027-01-14,Missed follow-up,normal,open,SG0240,Simulated
+SA0576,S115,2027-01-17,Pain reported,high,open,SG0241,Simulated
+SA0577,S115,2027-01-21,Missed follow-up,normal,open,SG0240,Simulated
+SA0578,S115,2027-01-26,Missed follow-up,normal,open,SG0240,Simulated
+SA0579,S115,2027-01-31,Missed follow-up,normal,open,SG0240,Simulated
+SA0580,S116,2027-01-08,Missed follow-up,normal,open,SG0242,Simulated
+SA0581,S116,2027-01-12,Missed follow-up,normal,open,SG0242,Simulated
+SA0582,S116,2027-01-15,Missed follow-up,normal,open,SG0242,Simulated
+SA0583,S116,2027-01-18,Missed follow-up,normal,open,SG0242,Simulated
+SA0584,S116,2027-01-26,Pain reported,high,open,SG0243,Simulated
+SA0585,S116,2027-01-29,Missed follow-up,normal,open,SG0242,Simulated
+SA0586,S117,2027-01-01,Missed follow-up,normal,open,SG0244,Simulated
+SA0587,S117,2027-01-10,Missed follow-up,normal,open,SG0244,Simulated
+SA0588,S117,2027-01-15,Missed follow-up,normal,open,SG0244,Simulated
+SA0589,S117,2027-01-18,Missed follow-up,normal,open,SG0244,Simulated
+SA0590,S117,2027-01-22,Missed follow-up,normal,open,SG0244,Simulated
+SA0591,S117,2027-01-25,Pain reported,high,open,SG0245,Simulated
+SA0592,S117,2027-01-25,Frustration,normal,open,SG0246,Simulated
+SA0593,S117,2027-01-25,Distress / escalation,high,open,SG0247,Simulated
+SA0594,S118,2027-01-03,Missed follow-up,normal,open,SG0248,Simulated
+SA0595,S118,2027-01-07,Missed follow-up,normal,open,SG0248,Simulated
+SA0596,S118,2027-01-29,Frustration,normal,open,SG0249,Simulated
+SA0597,S118,2027-01-29,Distress / escalation,high,open,SG0250,Simulated
+SA0598,S119,2027-01-03,Missed follow-up,normal,open,SG0251,Simulated
+SA0599,S119,2027-01-07,Missed follow-up,normal,open,SG0251,Simulated
+SA0600,S119,2027-01-11,Pain reported,high,open,SG0252,Simulated
+SA0601,S119,2027-01-11,Frustration,normal,open,SG0253,Simulated
+SA0602,S119,2027-01-14,Missed follow-up,normal,open,SG0251,Simulated
+SA0603,S119,2027-01-19,Frustration,normal,open,SG0253,Simulated
+SA0604,S119,2027-01-23,Missed follow-up,normal,open,SG0251,Simulated
+SA0605,S119,2027-01-26,Missed follow-up,normal,open,SG0251,Simulated
+SA0606,S119,2027-01-29,Missed follow-up,normal,open,SG0251,Simulated
+SA0607,S120,2027-01-01,Missed follow-up,normal,open,SG0254,Simulated
+SA0608,S120,2027-01-05,Frustration,normal,open,SG0255,Simulated
+SA0609,S120,2027-01-13,Missed follow-up,normal,open,SG0254,Simulated
+SA0610,S120,2027-01-18,Missed follow-up,normal,open,SG0254,Simulated
+SA0611,S120,2027-01-23,Missed follow-up,normal,open,SG0254,Simulated
+SA0612,S120,2027-01-27,Distress / escalation,high,open,SG0256,Simulated
+SA0613,S121,2027-01-02,Missed follow-up,normal,open,SG0257,Simulated
+SA0614,S121,2027-01-05,Missed follow-up,normal,open,SG0257,Simulated
+SA0615,S121,2027-01-08,Missed follow-up,normal,open,SG0257,Simulated
+SA0616,S121,2027-01-13,Missed follow-up,normal,open,SG0257,Simulated
+SA0617,S121,2027-01-16,Pain reported,high,open,SG0258,Simulated
+SA0618,S121,2027-01-20,Missed follow-up,normal,open,SG0257,Simulated
+SA0619,S121,2027-01-24,Missed follow-up,normal,open,SG0257,Simulated
+SA0620,S121,2027-01-28,Missed follow-up,normal,open,SG0257,Simulated
+SA0621,S122,2027-01-03,Missed follow-up,normal,open,SG0259,Simulated
+SA0622,S122,2027-01-11,Missed follow-up,normal,open,SG0259,Simulated
+SA0623,S122,2027-01-16,Missed follow-up,normal,open,SG0259,Simulated
+SA0624,S122,2027-01-19,Missed follow-up,normal,open,SG0259,Simulated
+SA0625,S122,2027-01-23,Missed follow-up,normal,open,SG0259,Simulated
+SA0626,S122,2027-01-28,Missed follow-up,normal,open,SG0259,Simulated
+SA0627,S122,2027-01-31,Pain reported,high,open,SG0260,Simulated
+SA0628,S122,2027-01-31,Frustration,normal,open,SG0261,Simulated
+SA0629,S123,2027-01-02,Missed follow-up,normal,open,SG0262,Simulated
+SA0630,S123,2027-01-06,Missed follow-up,normal,open,SG0262,Simulated
+SA0631,S123,2027-01-11,Pain reported,high,open,SG0263,Simulated
+SA0632,S123,2027-01-23,Missed follow-up,normal,open,SG0262,Simulated
+SA0633,S123,2027-01-27,Missed follow-up,normal,open,SG0262,Simulated
+SA0634,S123,2027-01-30,Missed follow-up,normal,open,SG0262,Simulated
+SA0635,S124,2027-01-04,Pain reported,high,open,SG0264,Simulated
+SA0636,S124,2027-01-20,Pain reported,high,open,SG0264,Simulated
+SA0637,S124,2027-01-28,Missed follow-up,normal,open,SG0265,Simulated
+SA0638,S124,2027-01-31,Missed follow-up,normal,open,SG0265,Simulated
+SA0639,S125,2027-01-04,Missed follow-up,normal,open,SG0266,Simulated
+SA0640,S125,2027-01-16,Missed follow-up,normal,open,SG0266,Simulated
+SA0641,S125,2027-01-21,Missed follow-up,normal,open,SG0266,Simulated
+SA0642,S125,2027-01-26,Missed follow-up,normal,open,SG0266,Simulated
+SA0643,S126,2027-01-02,Pain reported,high,open,SG0267,Simulated
+SA0644,S126,2027-01-05,Missed follow-up,normal,open,SG0268,Simulated
+SA0645,S126,2027-01-09,Missed follow-up,normal,open,SG0268,Simulated
+SA0646,S126,2027-01-16,Missed follow-up,normal,open,SG0268,Simulated
+SA0647,S126,2027-01-19,Pain reported,high,open,SG0267,Simulated
+SA0648,S126,2027-01-22,Missed follow-up,normal,open,SG0268,Simulated
+SA0649,S126,2027-01-31,Frustration,normal,open,SG0269,Simulated
+SA0650,S126,2027-01-31,Distress / escalation,high,open,SG0270,Simulated
+SA0651,S127,2027-01-01,Missed follow-up,normal,open,SG0271,Simulated
+SA0652,S127,2027-01-04,Distress / escalation,high,open,SG0272,Simulated
+SA0653,S127,2027-01-08,Frustration,normal,open,SG0273,Simulated
+SA0654,S127,2027-01-12,Missed follow-up,normal,open,SG0271,Simulated
+SA0655,S127,2027-01-16,Missed follow-up,normal,open,SG0271,Simulated
+SA0656,S127,2027-01-19,Missed follow-up,normal,open,SG0271,Simulated
+SA0657,S127,2027-01-27,Missed follow-up,normal,open,SG0271,Simulated
+SA0658,S128,2027-01-04,Missed follow-up,normal,open,SG0274,Simulated
+SA0659,S128,2027-01-16,Missed follow-up,normal,open,SG0274,Simulated
+SA0660,S128,2027-01-19,Missed follow-up,normal,open,SG0274,Simulated
+SA0661,S128,2027-01-23,Missed follow-up,normal,open,SG0274,Simulated
+SA0662,S128,2027-01-28,Missed follow-up,normal,open,SG0274,Simulated
+SA0663,S129,2027-01-04,Missed follow-up,normal,open,SG0275,Simulated
+SA0664,S129,2027-01-09,Missed follow-up,normal,open,SG0275,Simulated
+SA0665,S129,2027-01-18,Missed follow-up,normal,open,SG0275,Simulated
+SA0666,S129,2027-01-23,Pain reported,high,open,SG0276,Simulated
+SA0667,S129,2027-01-28,Missed follow-up,normal,open,SG0275,Simulated
+SA0668,S130,2027-01-06,Missed follow-up,normal,open,SG0277,Simulated
+SA0669,S130,2027-01-11,Missed follow-up,normal,open,SG0277,Simulated
+SA0670,S130,2027-01-24,Frustration,normal,open,SG0278,Simulated
+SA0671,S130,2027-01-27,Missed follow-up,normal,open,SG0277,Simulated
+SA0672,S131,2027-01-01,Missed follow-up,normal,open,SG0279,Simulated
+SA0673,S131,2027-01-06,Pain reported,high,open,SG0280,Simulated
+SA0674,S131,2027-01-10,Pain reported,high,open,SG0280,Simulated
+SA0675,S131,2027-01-20,Distress / escalation,high,open,SG0281,Simulated
+SA0676,S132,2027-01-05,Pain reported,high,open,SG0282,Simulated
+SA0677,S132,2027-01-10,Missed follow-up,normal,open,SG0283,Simulated
+SA0678,S132,2027-01-14,Missed follow-up,normal,open,SG0283,Simulated
+SA0679,S132,2027-01-20,Missed follow-up,normal,open,SG0283,Simulated
+SA0680,S132,2027-01-24,Missed follow-up,normal,open,SG0283,Simulated
+SA0681,S132,2027-01-27,Pain reported,high,open,SG0284,Simulated
+SA0682,S133,2027-01-10,Missed follow-up,normal,open,SG0284,Simulated
+SA0683,S133,2027-01-21,Missed follow-up,normal,open,SG0284,Simulated
+SA0684,S133,2027-01-24,Missed follow-up,normal,open,SG0284,Simulated
+SA0685,S133,2027-01-28,Missed follow-up,normal,open,SG0284,Simulated
+SA0686,S134,2027-01-05,Missed follow-up,normal,open,SG0285,Simulated
+SA0687,S134,2027-01-13,Missed follow-up,normal,open,SG0285,Simulated
+SA0688,S134,2027-01-19,Missed follow-up,normal,open,SG0285,Simulated
+SA0689,S134,2027-01-23,Missed follow-up,normal,open,SG0285,Simulated
+SA0690,S134,2027-01-28,Distress / escalation,high,open,SG0286,Simulated
+SA0691,S135,2027-01-04,Distress / escalation,high,open,SG0287,Simulated
+SA0692,S135,2027-01-09,Missed follow-up,normal,open,SG0288,Simulated
+SA0693,S135,2027-01-15,Missed follow-up,normal,open,SG0288,Simulated
+SA0694,S135,2027-01-22,Missed follow-up,normal,open,SG0288,Simulated
+SA0695,S135,2027-01-26,Missed follow-up,normal,open,SG0288,Simulated
+SA0696,S135,2027-01-29,Missed follow-up,normal,open,SG0288,Simulated
+SA0697,S136,2027-01-03,Missed follow-up,normal,open,SG0289,Simulated
+SA0698,S136,2027-01-07,Pain reported,high,open,SG0290,Simulated
+SA0699,S136,2027-01-11,Missed follow-up,normal,open,SG0289,Simulated
+SA0700,S136,2027-01-15,Missed follow-up,normal,open,SG0289,Simulated
+SA0701,S136,2027-01-19,Missed follow-up,normal,open,SG0289,Simulated
+SA0702,S136,2027-01-23,Missed follow-up,normal,open,SG0289,Simulated
+SA0703,S136,2027-01-31,Missed follow-up,normal,open,SG0289,Simulated
+SA0704,S137,2027-01-13,Missed follow-up,normal,open,SG0291,Simulated
+SA0705,S137,2027-01-17,Missed follow-up,normal,open,SG0291,Simulated
+SA0706,S137,2027-01-21,Frustration,normal,open,SG0292,Simulated
+SA0707,S137,2027-01-24,Missed follow-up,normal,open,SG0291,Simulated
+SA0708,S137,2027-01-29,Missed follow-up,normal,open,SG0291,Simulated
+SA0709,S138,2027-01-04,Missed follow-up,normal,open,SG0293,Simulated
+SA0710,S138,2027-01-09,Missed follow-up,normal,open,SG0293,Simulated
+SA0711,S138,2027-01-12,Missed follow-up,normal,open,SG0293,Simulated
+SA0712,S138,2027-01-15,Missed follow-up,normal,open,SG0293,Simulated
+SA0713,S138,2027-01-28,Missed follow-up,normal,open,SG0293,Simulated
+SA0714,S139,2027-01-03,Missed follow-up,normal,open,SG0294,Simulated
+SA0715,S139,2027-01-08,Pain reported,high,open,SG0295,Simulated
+SA0716,S139,2027-01-13,Missed follow-up,normal,open,SG0294,Simulated
+SA0717,S139,2027-01-27,Missed follow-up,normal,open,SG0294,Simulated
+SA0718,S139,2027-01-31,Missed follow-up,normal,open,SG0294,Simulated
+SA0719,S140,2027-01-04,Missed follow-up,normal,open,SG0296,Simulated
+SA0720,S140,2027-01-08,Frustration,normal,open,SG0297,Simulated
+SA0721,S140,2027-01-12,Missed follow-up,normal,open,SG0296,Simulated
+SA0722,S140,2027-01-17,Missed follow-up,normal,open,SG0296,Simulated
+SA0723,S140,2027-01-20,Missed follow-up,normal,open,SG0296,Simulated
+SA0724,S140,2027-01-29,Pain reported,high,open,SG0298,Simulated
+SA0725,S141,2027-01-04,Pain reported,high,open,SG0299,Simulated
+SA0726,S141,2027-01-04,Frustration,normal,open,SG0300,Simulated
+SA0727,S141,2027-01-07,Missed follow-up,normal,open,SG0301,Simulated
+SA0728,S142,2027-01-03,Missed follow-up,normal,open,SG0302,Simulated
+SA0729,S142,2027-01-11,Missed follow-up,normal,open,SG0302,Simulated
+SA0730,S142,2027-01-19,Missed follow-up,normal,open,SG0302,Simulated
+SA0731,S142,2027-01-22,Missed follow-up,normal,open,SG0302,Simulated
+SA0732,S142,2027-01-29,Missed follow-up,normal,open,SG0302,Simulated
+SA0733,S143,2027-01-04,Missed follow-up,normal,open,SG0303,Simulated
+SA0734,S143,2027-01-09,Missed follow-up,normal,open,SG0303,Simulated
+SA0735,S143,2027-01-15,Missed follow-up,normal,open,SG0303,Simulated
+SA0736,S143,2027-01-23,Missed follow-up,normal,open,SG0303,Simulated
+SA0737,S143,2027-01-31,Missed follow-up,normal,open,SG0303,Simulated
+SA0738,S144,2027-01-04,Missed follow-up,normal,open,SG0304,Simulated
+SA0739,S144,2027-01-08,Missed follow-up,normal,open,SG0304,Simulated
+SA0740,S144,2027-01-11,Missed follow-up,normal,open,SG0304,Simulated
+SA0741,S144,2027-01-15,Missed follow-up,normal,open,SG0304,Simulated
+SA0742,S144,2027-01-20,Missed follow-up,normal,open,SG0304,Simulated
+SA0743,S144,2027-01-25,Pain reported,high,open,SG0305,Simulated
+SA0744,S144,2027-01-30,Missed follow-up,normal,open,SG0304,Simulated
+SA0745,S145,2027-01-04,Missed follow-up,normal,open,SG0306,Simulated
+SA0746,S145,2027-01-08,Missed follow-up,normal,open,SG0306,Simulated
+SA0747,S145,2027-01-30,Missed follow-up,normal,open,SG0306,Simulated
+SA0748,S146,2027-01-01,Missed follow-up,normal,open,SG0307,Simulated
+SA0749,S146,2027-01-08,Missed follow-up,normal,open,SG0307,Simulated
+SA0750,S146,2027-01-12,Missed follow-up,normal,open,SG0307,Simulated
+SA0751,S146,2027-01-26,Missed follow-up,normal,open,SG0307,Simulated
+SA0752,S147,2027-01-03,Missed follow-up,normal,open,SG0308,Simulated
+SA0753,S147,2027-01-08,Missed follow-up,normal,open,SG0308,Simulated
+SA0754,S147,2027-01-22,Missed follow-up,normal,open,SG0308,Simulated
+SA0755,S147,2027-01-26,Missed follow-up,normal,open,SG0308,Simulated
+SA0756,S147,2027-01-29,Missed follow-up,normal,open,SG0308,Simulated
+SA0757,S148,2027-01-01,Frustration,normal,open,SG0309,Simulated
+SA0758,S148,2027-01-07,Missed follow-up,normal,open,SG0310,Simulated
+SA0759,S148,2027-01-10,Missed follow-up,normal,open,SG0310,Simulated
+SA0760,S148,2027-01-14,Missed follow-up,normal,open,SG0310,Simulated
+SA0761,S148,2027-01-17,Missed follow-up,normal,open,SG0310,Simulated
+SA0762,S148,2027-01-24,Missed follow-up,normal,open,SG0310,Simulated
+SA0763,S148,2027-01-29,Missed follow-up,normal,open,SG0310,Simulated
+SA0764,S149,2027-01-02,Missed follow-up,normal,open,SG0311,Simulated
+SA0765,S149,2027-01-07,Pain reported,high,open,SG0312,Simulated
+SA0766,S149,2027-01-15,Missed follow-up,normal,open,SG0311,Simulated
+SA0767,S149,2027-01-20,Missed follow-up,normal,open,SG0311,Simulated
+SA0768,S149,2027-01-23,Pain reported,high,open,SG0313,Simulated
+SA0769,S149,2027-01-27,Missed follow-up,normal,open,SG0311,Simulated
+SA0770,S149,2027-01-30,Frustration,normal,open,SG0313,Simulated
+SA0771,S150,2027-01-01,Distress / escalation,high,open,SG0314,Simulated
+SA0772,S150,2027-01-05,Missed follow-up,normal,open,SG0315,Simulated
+SA0773,S150,2027-01-09,Pain reported,high,open,SG0316,Simulated
+SA0774,S150,2027-01-18,Missed follow-up,normal,open,SG0315,Simulated
+SA0775,S150,2027-01-30,Missed follow-up,normal,open,SG0315,Simulated
+SA0776,S151,2027-01-04,Missed follow-up,normal,open,SG0317,Simulated
+SA0777,S151,2027-01-20,Missed follow-up,normal,open,SG0317,Simulated
+SA0778,S151,2027-01-25,Missed follow-up,normal,open,SG0317,Simulated
+SA0779,S151,2027-01-30,Missed follow-up,normal,open,SG0317,Simulated
+SA0780,S152,2027-01-09,Pain reported,high,open,SG0318,Simulated
+SA0781,S152,2027-01-12,Distress / escalation,high,open,SG0319,Simulated
+SA0782,S152,2027-01-21,Missed follow-up,normal,open,SG0320,Simulated
+SA0783,S152,2027-01-26,Missed follow-up,normal,open,SG0320,Simulated
+SA0784,S153,2027-01-03,Missed follow-up,normal,open,SG0321,Simulated
+SA0785,S153,2027-01-06,Missed follow-up,normal,open,SG0321,Simulated
+SA0786,S153,2027-01-09,Missed follow-up,normal,open,SG0321,Simulated
+SA0787,S153,2027-01-12,Missed follow-up,normal,open,SG0321,Simulated
+SA0788,S153,2027-01-30,Missed follow-up,normal,open,SG0321,Simulated
+SA0789,S154,2027-01-02,Missed follow-up,normal,open,SG0322,Simulated
+SA0790,S154,2027-01-06,Missed follow-up,normal,open,SG0322,Simulated
+SA0791,S154,2027-01-11,Missed follow-up,normal,open,SG0322,Simulated
+SA0792,S154,2027-01-15,Missed follow-up,normal,open,SG0322,Simulated
+SA0793,S154,2027-01-19,Missed follow-up,normal,open,SG0322,Simulated
+SA0794,S154,2027-01-22,Missed follow-up,normal,open,SG0322,Simulated
+SA0795,S154,2027-01-30,Missed follow-up,normal,open,SG0322,Simulated
+SA0796,S155,2027-01-06,Pain reported,high,open,SG0323,Simulated
+SA0797,S155,2027-01-09,Missed follow-up,normal,open,SG0324,Simulated
+SA0798,S155,2027-01-17,Missed follow-up,normal,open,SG0324,Simulated
+SA0799,S155,2027-01-20,Missed follow-up,normal,open,SG0324,Simulated
+SA0800,S155,2027-01-24,Pain reported,high,open,SG0323,Simulated
+SA0801,S155,2027-01-28,Pain reported,high,open,SG0323,Simulated
+SA0802,S156,2027-01-03,Missed follow-up,normal,open,SG0325,Simulated
+SA0803,S156,2027-01-14,Missed follow-up,normal,open,SG0325,Simulated
+SA0804,S156,2027-01-19,Missed follow-up,normal,open,SG0325,Simulated
+SA0805,S156,2027-01-23,Missed follow-up,normal,open,SG0325,Simulated
+SA0806,S156,2027-01-26,Missed follow-up,normal,open,SG0325,Simulated
+SA0807,S156,2027-01-31,Missed follow-up,normal,open,SG0325,Simulated
+SA0808,S157,2027-01-05,Missed follow-up,normal,open,SG0326,Simulated
+SA0809,S157,2027-01-12,Missed follow-up,normal,open,SG0326,Simulated
+SA0810,S157,2027-01-17,Missed follow-up,normal,open,SG0326,Simulated
+SA0811,S157,2027-01-22,Distress / escalation,high,open,SG0327,Simulated
+SA0812,S157,2027-01-25,Missed follow-up,normal,open,SG0326,Simulated
+SA0813,S157,2027-01-31,Missed follow-up,normal,open,SG0326,Simulated
+SA0814,S158,2027-01-03,Distress / escalation,high,open,SG0328,Simulated
+SA0815,S158,2027-01-26,Missed follow-up,normal,open,SG0329,Simulated
+SA0816,S158,2027-01-29,Distress / escalation,high,open,SG0330,Simulated
+SA0817,S159,2027-01-06,Distress / escalation,high,open,SG0330,Simulated
+SA0818,S159,2027-01-10,Missed follow-up,normal,open,SG0331,Simulated
+SA0819,S159,2027-01-15,Missed follow-up,normal,open,SG0331,Simulated
+SA0820,S159,2027-01-18,Missed follow-up,normal,open,SG0331,Simulated
+SA0821,S159,2027-01-21,Missed follow-up,normal,open,SG0331,Simulated
+SA0822,S159,2027-01-24,Missed follow-up,normal,open,SG0331,Simulated
+SA0823,S159,2027-01-28,Missed follow-up,normal,open,SG0331,Simulated
+SA0824,S160,2027-01-06,Missed follow-up,normal,open,SG0332,Simulated
+SA0825,S160,2027-01-09,Frustration,normal,open,SG0333,Simulated
+SA0826,S160,2027-01-16,Missed follow-up,normal,open,SG0332,Simulated
+SA0827,S160,2027-01-20,Missed follow-up,normal,open,SG0332,Simulated
+SA0828,S160,2027-01-23,Missed follow-up,normal,open,SG0332,Simulated
+SA0829,S160,2027-01-27,Missed follow-up,normal,open,SG0332,Simulated
+SA0830,S161,2027-01-03,Missed follow-up,normal,open,SG0334,Simulated
+SA0831,S161,2027-01-21,Missed follow-up,normal,open,SG0334,Simulated
+SA0832,S161,2027-01-26,Pain reported,high,open,SG0335,Simulated
+SA0833,S161,2027-01-30,Missed follow-up,normal,open,SG0334,Simulated
+SA0834,S162,2027-01-02,Missed follow-up,normal,open,SG0336,Simulated
+SA0835,S162,2027-01-07,Missed follow-up,normal,open,SG0336,Simulated
+SA0836,S162,2027-01-13,Missed follow-up,normal,open,SG0336,Simulated
+SA0837,S162,2027-01-23,Frustration,normal,open,SG0337,Simulated
+SA0838,S162,2027-01-28,Missed follow-up,normal,open,SG0336,Simulated
+SA0839,S163,2027-01-03,Missed follow-up,normal,open,SG0338,Simulated
+SA0840,S163,2027-01-06,Pain reported,high,open,SG0339,Simulated
+SA0841,S163,2027-01-06,Frustration,normal,open,SG0340,Simulated
+SA0842,S163,2027-01-09,Missed follow-up,normal,open,SG0338,Simulated
+SA0843,S163,2027-01-13,Missed follow-up,normal,open,SG0338,Simulated
+SA0844,S163,2027-01-22,Pain reported,high,open,SG0339,Simulated
+SA0845,S164,2027-01-02,Missed follow-up,normal,open,SG0341,Simulated
+SA0846,S164,2027-01-09,Missed follow-up,normal,open,SG0341,Simulated
+SA0847,S164,2027-01-23,Missed follow-up,normal,open,SG0341,Simulated
+SA0848,S164,2027-01-26,Missed follow-up,normal,open,SG0341,Simulated
+SA0849,S165,2027-01-02,Missed follow-up,normal,open,SG0342,Simulated
+SA0850,S165,2027-01-05,Missed follow-up,normal,open,SG0342,Simulated
+SA0851,S165,2027-01-13,Missed follow-up,normal,open,SG0342,Simulated
+SA0852,S165,2027-01-18,Missed follow-up,normal,open,SG0342,Simulated
+SA0853,S165,2027-01-25,Pain reported,high,open,SG0343,Simulated
+SA0854,S165,2027-01-25,Frustration,normal,open,SG0344,Simulated
+SA0855,S166,2027-01-06,Frustration,normal,open,SG0345,Simulated
+SA0856,S166,2027-01-11,Missed follow-up,normal,open,SG0346,Simulated
+SA0857,S166,2027-01-14,Frustration,normal,open,SG0345,Simulated
+SA0858,S166,2027-01-18,Pain reported,high,open,SG0347,Simulated
+SA0859,S166,2027-01-18,Distress / escalation,high,open,SG0348,Simulated
+SA0860,S166,2027-01-27,Missed follow-up,normal,open,SG0346,Simulated
+SA0861,S166,2027-01-31,Missed follow-up,normal,open,SG0346,Simulated
+SA0862,S167,2027-01-01,Missed follow-up,normal,open,SG0349,Simulated
+SA0863,S167,2027-01-05,Missed follow-up,normal,open,SG0349,Simulated
+SA0864,S167,2027-01-08,Missed follow-up,normal,open,SG0349,Simulated
+SA0865,S167,2027-01-12,Missed follow-up,normal,open,SG0349,Simulated
+SA0866,S167,2027-01-17,Distress / escalation,high,open,SG0350,Simulated
+SA0867,S167,2027-01-31,Missed follow-up,normal,open,SG0349,Simulated
+SA0868,S168,2027-01-10,Missed follow-up,normal,open,SG0351,Simulated
+SA0869,S168,2027-01-14,Missed follow-up,normal,open,SG0351,Simulated
+SA0870,S168,2027-01-19,Missed follow-up,normal,open,SG0351,Simulated
+SA0871,S168,2027-01-26,Missed follow-up,normal,open,SG0351,Simulated
+SA0872,S168,2027-01-30,Distress / escalation,high,open,SG0352,Simulated
+SA0873,S169,2027-01-01,Missed follow-up,normal,open,SG0353,Simulated
+SA0874,S169,2027-01-04,Missed follow-up,normal,open,SG0353,Simulated
+SA0875,S169,2027-01-10,Missed follow-up,normal,open,SG0353,Simulated
+SA0876,S169,2027-01-14,Missed follow-up,normal,open,SG0353,Simulated
+SA0877,S169,2027-01-25,Pain reported,high,open,SG0354,Simulated
+SA0878,S169,2027-01-29,Missed follow-up,normal,open,SG0353,Simulated
+SA0879,S170,2027-01-07,Missed follow-up,normal,open,SG0355,Simulated
+SA0880,S170,2027-01-21,Missed follow-up,normal,open,SG0355,Simulated
+SA0881,S170,2027-01-26,Missed follow-up,normal,open,SG0355,Simulated
+SA0882,S170,2027-01-30,Missed follow-up,normal,open,SG0355,Simulated
+SA0883,S171,2027-01-02,Missed follow-up,normal,open,SG0356,Simulated
+SA0884,S171,2027-01-05,Pain reported,high,open,SG0357,Simulated
+SA0885,S171,2027-01-09,Frustration,normal,open,SG0358,Simulated
+SA0886,S171,2027-01-09,Distress / escalation,high,open,SG0359,Simulated
+SA0887,S171,2027-01-13,Missed follow-up,normal,open,SG0356,Simulated
+SA0888,S171,2027-01-18,Pain reported,high,open,SG0360,Simulated
+SA0889,S171,2027-01-21,Missed follow-up,normal,open,SG0356,Simulated
+SA0890,S171,2027-01-26,Frustration,normal,open,SG0358,Simulated
+SA0891,S172,2027-01-02,Missed follow-up,normal,open,SG0360,Simulated
+SA0892,S172,2027-01-08,Distress / escalation,high,open,SG0361,Simulated
+SA0893,S172,2027-01-12,Missed follow-up,normal,open,SG0360,Simulated
+SA0894,S172,2027-01-17,Missed follow-up,normal,open,SG0360,Simulated
+SA0895,S172,2027-01-24,Missed follow-up,normal,open,SG0360,Simulated
+SA0896,S172,2027-01-29,Pain reported,high,open,SG0362,Simulated
+SA0897,S172,2027-01-29,Distress / escalation,high,open,SG0363,Simulated
+SA0898,S173,2027-01-04,Frustration,normal,open,SG0363,Simulated
+SA0899,S173,2027-01-10,Missed follow-up,normal,open,SG0364,Simulated
+SA0900,S173,2027-01-20,Missed follow-up,normal,open,SG0364,Simulated
+SA0901,S173,2027-01-25,Missed follow-up,normal,open,SG0364,Simulated
+SA0902,S174,2027-01-07,Missed follow-up,normal,open,SG0365,Simulated
+SA0903,S174,2027-01-12,Missed follow-up,normal,open,SG0365,Simulated
+SA0904,S174,2027-01-16,Missed follow-up,normal,open,SG0365,Simulated
+SA0905,S174,2027-01-20,Pain reported,high,open,SG0366,Simulated
+SA0906,S174,2027-01-25,Missed follow-up,normal,open,SG0365,Simulated
+SA0907,S174,2027-01-30,Missed follow-up,normal,open,SG0365,Simulated
+SA0908,S175,2027-01-09,Missed follow-up,normal,open,SG0367,Simulated
+SA0909,S175,2027-01-20,Missed follow-up,normal,open,SG0367,Simulated
+SA0910,S175,2027-01-25,Missed follow-up,normal,open,SG0367,Simulated
+SA0911,S175,2027-01-29,Missed follow-up,normal,open,SG0367,Simulated
+SA0912,S176,2027-01-03,Pain reported,high,open,SG0368,Simulated
+SA0913,S176,2027-01-08,Missed follow-up,normal,open,SG0369,Simulated
+SA0914,S176,2027-01-15,Missed follow-up,normal,open,SG0369,Simulated
+SA0915,S176,2027-01-18,Pain reported,high,open,SG0370,Simulated
+SA0916,S176,2027-01-22,Missed follow-up,normal,open,SG0369,Simulated
+SA0917,S177,2027-01-03,Pain reported,high,open,SG0370,Simulated
+SA0918,S177,2027-01-06,Pain reported,high,open,SG0370,Simulated
+SA0919,S177,2027-01-09,Pain reported,high,open,SG0370,Simulated
+SA0920,S177,2027-01-14,Pain reported,high,open,SG0371,Simulated
+SA0921,S177,2027-01-14,Frustration,normal,open,SG0371,Simulated
+SA0922,S177,2027-01-14,Distress / escalation,high,open,SG0372,Simulated
+SA0923,S177,2027-01-28,Pain reported,high,open,SG0373,Simulated
+SA0924,S177,2027-01-31,Pain reported,high,open,SG0373,Simulated
+SA0925,S177,2027-01-31,Frustration,normal,open,SG0371,Simulated
+SA0926,S178,2027-01-06,Missed follow-up,normal,open,SG0373,Simulated
+SA0927,S178,2027-01-20,Missed follow-up,normal,open,SG0373,Simulated
+SA0928,S178,2027-01-24,Missed follow-up,normal,open,SG0373,Simulated
+SA0929,S178,2027-01-27,Missed follow-up,normal,open,SG0373,Simulated
+SA0930,S179,2027-01-04,Frustration,normal,open,SG0374,Simulated
+SA0931,S179,2027-01-07,Pain reported,high,open,SG0375,Simulated
+SA0932,S179,2027-01-07,Frustration,normal,open,SG0374,Simulated
+SA0933,S179,2027-01-10,Pain reported,high,open,SG0376,Simulated
+SA0934,S179,2027-01-17,Missed follow-up,normal,open,SG0376,Simulated
+SA0935,S179,2027-01-21,Frustration,normal,open,SG0377,Simulated
+SA0936,S179,2027-01-25,Missed follow-up,normal,open,SG0376,Simulated
+SA0937,S179,2027-01-30,Missed follow-up,normal,open,SG0376,Simulated
+SA0938,S180,2027-01-04,Missed follow-up,normal,open,SG0377,Simulated
+SA0939,S180,2027-01-09,Frustration,normal,open,SG0378,Simulated
+SA0940,S180,2027-01-14,Missed follow-up,normal,open,SG0377,Simulated
+SA0941,S180,2027-01-27,Distress / escalation,high,open,SG0379,Simulated
+SA0942,S181,2027-01-06,Missed follow-up,normal,open,SG0380,Simulated
+SA0943,S181,2027-01-10,Pain reported,high,open,SG0381,Simulated
+SA0944,S181,2027-01-14,Missed follow-up,normal,open,SG0380,Simulated
+SA0945,S181,2027-01-18,Distress / escalation,high,open,SG0382,Simulated
+SA0946,S181,2027-01-21,Missed follow-up,normal,open,SG0380,Simulated
+SA0947,S182,2027-01-14,Frustration,normal,open,SG0383,Simulated
+SA0948,S182,2027-01-17,Missed follow-up,normal,open,SG0384,Simulated
+SA0949,S182,2027-01-20,Missed follow-up,normal,open,SG0384,Simulated
+SA0950,S182,2027-01-25,Missed follow-up,normal,open,SG0384,Simulated
+SA0951,S182,2027-01-29,Missed follow-up,normal,open,SG0384,Simulated
+SA0952,S183,2027-01-01,Missed follow-up,normal,open,SG0385,Simulated
+SA0953,S183,2027-01-07,Missed follow-up,normal,open,SG0385,Simulated
+SA0954,S183,2027-01-20,Missed follow-up,normal,open,SG0385,Simulated
+SA0955,S183,2027-01-26,Missed follow-up,normal,open,SG0385,Simulated
+SA0956,S183,2027-01-30,Missed follow-up,normal,open,SG0385,Simulated
+SA0957,S184,2027-01-04,Missed follow-up,normal,open,SG0386,Simulated
+SA0958,S184,2027-01-08,Missed follow-up,normal,open,SG0386,Simulated
+SA0959,S184,2027-01-24,Missed follow-up,normal,open,SG0386,Simulated
+SA0960,S184,2027-01-27,Missed follow-up,normal,open,SG0386,Simulated
+SA0961,S185,2027-01-04,Missed follow-up,normal,open,SG0387,Simulated
+SA0962,S185,2027-01-09,Missed follow-up,normal,open,SG0387,Simulated
+SA0963,S185,2027-01-14,Frustration,normal,open,SG0388,Simulated
+SA0964,S185,2027-01-14,Distress / escalation,high,open,SG0389,Simulated
+SA0965,S185,2027-01-18,Missed follow-up,normal,open,SG0387,Simulated
+SA0966,S185,2027-01-26,Missed follow-up,normal,open,SG0387,Simulated
+SA0967,S185,2027-01-29,Missed follow-up,normal,open,SG0387,Simulated
+SA0968,S186,2027-01-02,Missed follow-up,normal,open,SG0390,Simulated
+SA0969,S186,2027-01-06,Missed follow-up,normal,open,SG0390,Simulated
+SA0970,S186,2027-01-10,Missed follow-up,normal,open,SG0390,Simulated
+SA0971,S186,2027-01-13,Missed follow-up,normal,open,SG0390,Simulated
+SA0972,S186,2027-01-25,Pain reported,high,open,SG0391,Simulated
+SA0973,S186,2027-01-29,Missed follow-up,normal,open,SG0390,Simulated
+SA0974,S187,2027-01-06,Missed follow-up,normal,open,SG0392,Simulated
+SA0975,S187,2027-01-15,Missed follow-up,normal,open,SG0392,Simulated
+SA0976,S187,2027-01-19,Missed follow-up,normal,open,SG0392,Simulated
+SA0977,S187,2027-01-23,Missed follow-up,normal,open,SG0392,Simulated
+SA0978,S187,2027-01-28,Missed follow-up,normal,open,SG0392,Simulated
+SA0979,S188,2027-01-01,Missed follow-up,normal,open,SG0393,Simulated
+SA0980,S188,2027-01-05,Distress / escalation,high,open,SG0394,Simulated
+SA0981,S188,2027-01-08,Missed follow-up,normal,open,SG0393,Simulated
+SA0982,S188,2027-01-13,Missed follow-up,normal,open,SG0393,Simulated
+SA0983,S188,2027-01-16,Missed follow-up,normal,open,SG0393,Simulated
+SA0984,S188,2027-01-20,Missed follow-up,normal,open,SG0393,Simulated
+SA0985,S188,2027-01-23,Pain reported,high,open,SG0395,Simulated
+SA0986,S188,2027-01-27,Pain reported,high,open,SG0395,Simulated
+SA0987,S188,2027-01-31,Missed follow-up,normal,open,SG0393,Simulated
+SA0988,S189,2027-01-08,Missed follow-up,normal,open,SG0396,Simulated
+SA0989,S189,2027-01-11,Missed follow-up,normal,open,SG0396,Simulated
+SA0990,S189,2027-01-16,Missed follow-up,normal,open,SG0396,Simulated
+SA0991,S189,2027-01-20,Missed follow-up,normal,open,SG0396,Simulated
+SA0992,S189,2027-01-29,Missed follow-up,normal,open,SG0396,Simulated
+SA0993,S190,2027-01-02,Missed follow-up,normal,open,SG0397,Simulated
+SA0994,S190,2027-01-09,Missed follow-up,normal,open,SG0397,Simulated
+SA0995,S190,2027-01-14,Missed follow-up,normal,open,SG0397,Simulated
+SA0996,S190,2027-01-17,Distress / escalation,high,open,SG0398,Simulated
+SA0997,S190,2027-01-30,Missed follow-up,normal,open,SG0397,Simulated
+SA0998,S191,2027-01-11,Missed follow-up,normal,open,SG0399,Simulated
+SA0999,S191,2027-01-20,Missed follow-up,normal,open,SG0399,Simulated
+SA1000,S191,2027-01-23,Missed follow-up,normal,open,SG0399,Simulated
+SA1001,S191,2027-01-26,Missed follow-up,normal,open,SG0399,Simulated
+SA1002,S192,2027-01-04,Pain reported,high,open,SG0400,Simulated
+SA1003,S192,2027-01-09,Missed follow-up,normal,open,SG0401,Simulated
+SA1004,S192,2027-01-20,Missed follow-up,normal,open,SG0401,Simulated
+SA1005,S192,2027-01-24,Frustration,normal,open,SG0402,Simulated
+SA1006,S192,2027-01-27,Missed follow-up,normal,open,SG0401,Simulated
+SA1007,S193,2027-01-02,Missed follow-up,normal,open,SG0403,Simulated
+SA1008,S193,2027-01-07,Missed follow-up,normal,open,SG0403,Simulated
+SA1009,S193,2027-01-12,Missed follow-up,normal,open,SG0403,Simulated
+SA1010,S193,2027-01-25,Missed follow-up,normal,open,SG0403,Simulated
+SA1011,S194,2027-01-13,Pain reported,high,open,SG0404,Simulated
+SA1012,S194,2027-01-17,Frustration,normal,open,SG0405,Simulated
+SA1013,S194,2027-01-22,Pain reported,high,open,SG0404,Simulated
+SA1014,S194,2027-01-26,Missed follow-up,normal,open,SG0406,Simulated
+SA1015,S195,2027-01-04,Missed follow-up,normal,open,SG0407,Simulated
+SA1016,S195,2027-01-12,Missed follow-up,normal,open,SG0407,Simulated
+SA1017,S195,2027-01-15,Missed follow-up,normal,open,SG0407,Simulated
+SA1018,S195,2027-01-23,Missed follow-up,normal,open,SG0407,Simulated
+SA1019,S195,2027-01-27,Pain reported,high,open,SG0408,Simulated
+SA1020,S196,2027-01-07,Missed follow-up,normal,open,SG0409,Simulated
+SA1021,S196,2027-01-19,Missed follow-up,normal,open,SG0409,Simulated
+SA1022,S196,2027-01-22,Missed follow-up,normal,open,SG0409,Simulated
+SA1023,S196,2027-01-28,Pain reported,high,open,SG0410,Simulated
+SA1024,S197,2027-01-05,Missed follow-up,normal,open,SG0411,Simulated
+SA1025,S197,2027-01-12,Missed follow-up,normal,open,SG0411,Simulated
+SA1026,S197,2027-01-23,Distress / escalation,high,open,SG0412,Simulated
+SA1027,S197,2027-01-28,Missed follow-up,normal,open,SG0411,Simulated
+SA1028,S198,2027-01-03,Missed follow-up,normal,open,SG0413,Simulated
+SA1029,S198,2027-01-11,Pain reported,high,open,SG0414,Simulated
+SA1030,S198,2027-01-16,Missed follow-up,normal,open,SG0413,Simulated
+SA1031,S198,2027-01-20,Missed follow-up,normal,open,SG0413,Simulated
+SA1032,S199,2027-01-03,Missed follow-up,normal,open,SG0415,Simulated
+SA1033,S199,2027-01-09,Missed follow-up,normal,open,SG0415,Simulated
+SA1034,S199,2027-01-14,Missed follow-up,normal,open,SG0415,Simulated
+SA1035,S199,2027-01-26,Missed follow-up,normal,open,SG0415,Simulated
+SA1036,S199,2027-01-30,Missed follow-up,normal,open,SG0415,Simulated
+SA1037,S200,2027-01-03,Missed follow-up,normal,open,SG0416,Simulated
+SA1038,S200,2027-01-11,Missed follow-up,normal,open,SG0416,Simulated
+SA1039,S200,2027-01-16,Missed follow-up,normal,open,SG0416,Simulated
+SA1040,S200,2027-01-24,Missed follow-up,normal,open,SG0416,Simulated
+SA1041,S201,2027-01-10,Missed follow-up,normal,open,SG0417,Simulated
+SA1042,S201,2027-01-14,Frustration,normal,open,SG0418,Simulated
+SA1043,S201,2027-01-17,Missed follow-up,normal,open,SG0417,Simulated
+SA1044,S201,2027-01-22,Pain reported,high,open,SG0419,Simulated
+SA1045,S201,2027-01-30,Missed follow-up,normal,open,SG0417,Simulated
+SA1046,S202,2027-01-01,Missed follow-up,normal,open,SG0420,Simulated
+SA1047,S202,2027-01-04,Missed follow-up,normal,open,SG0420,Simulated
+SA1048,S202,2027-01-16,Missed follow-up,normal,open,SG0420,Simulated
+SA1049,S202,2027-01-19,Missed follow-up,normal,open,SG0420,Simulated
+SA1050,S202,2027-01-24,Missed follow-up,normal,open,SG0420,Simulated
+SA1051,S203,2027-01-09,Pain reported,high,open,SG0421,Simulated
+SA1052,S203,2027-01-28,Missed follow-up,normal,open,SG0422,Simulated
+SA1053,S203,2027-01-31,Pain reported,high,open,SG0421,Simulated
+SA1054,S204,2027-01-02,Missed follow-up,normal,open,SG0423,Simulated
+SA1055,S204,2027-01-11,Distress / escalation,high,open,SG0424,Simulated
+SA1056,S204,2027-01-18,Missed follow-up,normal,open,SG0423,Simulated
+SA1057,S204,2027-01-21,Missed follow-up,normal,open,SG0423,Simulated
+SA1058,S204,2027-01-26,Pain reported,high,open,SG0425,Simulated
+SA1059,S204,2027-01-30,Missed follow-up,normal,open,SG0423,Simulated
+SA1060,S205,2027-01-06,Missed follow-up,normal,open,SG0426,Simulated
+SA1061,S205,2027-01-12,Missed follow-up,normal,open,SG0426,Simulated
+SA1062,S205,2027-01-15,Missed follow-up,normal,open,SG0426,Simulated
+SA1063,S205,2027-01-21,Missed follow-up,normal,open,SG0426,Simulated
+SA1064,S205,2027-01-25,Missed follow-up,normal,open,SG0426,Simulated
+SA1065,S206,2027-01-01,Missed follow-up,normal,open,SG0427,Simulated
+SA1066,S206,2027-01-11,Missed follow-up,normal,open,SG0427,Simulated
+SA1067,S206,2027-01-28,Missed follow-up,normal,open,SG0427,Simulated
+SA1068,S207,2027-01-01,Missed follow-up,normal,open,SG0428,Simulated
+SA1069,S207,2027-01-04,Missed follow-up,normal,open,SG0428,Simulated
+SA1070,S207,2027-01-19,Missed follow-up,normal,open,SG0428,Simulated
+SA1071,S207,2027-01-29,Missed follow-up,normal,open,SG0428,Simulated
+SA1072,S208,2027-01-07,Pain reported,high,open,SG0429,Simulated
+SA1073,S208,2027-01-10,Pain reported,high,open,SG0429,Simulated
+SA1074,S208,2027-01-14,Missed follow-up,normal,open,SG0430,Simulated
+SA1075,S208,2027-01-17,Missed follow-up,normal,open,SG0430,Simulated
+SA1076,S208,2027-01-22,Missed follow-up,normal,open,SG0430,Simulated
+SA1077,S208,2027-01-26,Missed follow-up,normal,open,SG0430,Simulated
+SA1078,S209,2027-01-10,Missed follow-up,normal,open,SG0431,Simulated
+SA1079,S209,2027-01-14,Missed follow-up,normal,open,SG0431,Simulated
+SA1080,S209,2027-01-18,Missed follow-up,normal,open,SG0431,Simulated
+SA1081,S209,2027-01-31,Missed follow-up,normal,open,SG0431,Simulated
+SA1082,S210,2027-01-01,Missed follow-up,normal,open,SG0432,Simulated
+SA1083,S210,2027-01-06,Missed follow-up,normal,open,SG0432,Simulated
+SA1084,S210,2027-01-10,Pain reported,high,open,SG0433,Simulated
+SA1085,S210,2027-01-15,Pain reported,high,open,SG0433,Simulated
+SA1086,S210,2027-01-15,Distress / escalation,high,open,SG0434,Simulated
+SA1087,S210,2027-01-22,Missed follow-up,normal,open,SG0432,Simulated
+SA1088,S211,2027-01-04,Missed follow-up,normal,open,SG0435,Simulated
+SA1089,S211,2027-01-12,Missed follow-up,normal,open,SG0435,Simulated
+SA1090,S211,2027-01-17,Distress / escalation,high,open,SG0436,Simulated
+SA1091,S211,2027-01-20,Missed follow-up,normal,open,SG0435,Simulated
+SA1092,S211,2027-01-25,Missed follow-up,normal,open,SG0435,Simulated
+SA1093,S211,2027-01-28,Missed follow-up,normal,open,SG0435,Simulated
+SA1094,S212,2027-01-01,Missed follow-up,normal,open,SG0437,Simulated
+SA1095,S212,2027-01-05,Missed follow-up,normal,open,SG0437,Simulated
+SA1096,S212,2027-01-08,Missed follow-up,normal,open,SG0437,Simulated
+SA1097,S212,2027-01-13,Missed follow-up,normal,open,SG0437,Simulated
+SA1098,S212,2027-01-18,Missed follow-up,normal,open,SG0437,Simulated
+SA1099,S212,2027-01-28,Missed follow-up,normal,open,SG0437,Simulated
+SA1100,S213,2027-01-06,Pain reported,high,open,SG0438,Simulated
+SA1101,S213,2027-01-14,Pain reported,high,open,SG0438,Simulated
+SA1102,S213,2027-01-18,Missed follow-up,normal,open,SG0439,Simulated
+SA1103,S213,2027-01-23,Distress / escalation,high,open,SG0440,Simulated
+SA1104,S213,2027-01-28,Missed follow-up,normal,open,SG0439,Simulated
+SA1105,S214,2027-01-01,Missed follow-up,normal,open,SG0441,Simulated
+SA1106,S214,2027-01-11,Pain reported,high,open,SG0442,Simulated
+SA1107,S214,2027-01-22,Missed follow-up,normal,open,SG0441,Simulated
+SA1108,S214,2027-01-27,Missed follow-up,normal,open,SG0441,Simulated
+SA1109,S214,2027-01-31,Missed follow-up,normal,open,SG0441,Simulated
+SA1110,S215,2027-01-01,Missed follow-up,normal,open,SG0443,Simulated
+SA1111,S215,2027-01-05,Missed follow-up,normal,open,SG0443,Simulated
+SA1112,S215,2027-01-09,Missed follow-up,normal,open,SG0443,Simulated
+SA1113,S215,2027-01-21,Missed follow-up,normal,open,SG0443,Simulated
+SA1114,S215,2027-01-28,Pain reported,high,open,SG0444,Simulated
+SA1115,S216,2027-01-01,Missed follow-up,normal,open,SG0445,Simulated
+SA1116,S216,2027-01-10,Missed follow-up,normal,open,SG0445,Simulated
+SA1117,S216,2027-01-15,Frustration,normal,open,SG0446,Simulated
+SA1118,S216,2027-01-19,Missed follow-up,normal,open,SG0445,Simulated
+SA1119,S216,2027-01-24,Pain reported,high,open,SG0447,Simulated
+SA1120,S217,2027-01-01,Missed follow-up,normal,open,SG0448,Simulated
+SA1121,S217,2027-01-05,Missed follow-up,normal,open,SG0448,Simulated
+SA1122,S217,2027-01-08,Missed follow-up,normal,open,SG0448,Simulated
+SA1123,S217,2027-01-22,Pain reported,high,open,SG0449,Simulated
+SA1124,S217,2027-01-22,Frustration,normal,open,SG0450,Simulated
+SA1125,S217,2027-01-27,Frustration,normal,open,SG0450,Simulated
+SA1126,S218,2027-01-06,Missed follow-up,normal,open,SG0451,Simulated
+SA1127,S218,2027-01-12,Missed follow-up,normal,open,SG0451,Simulated
+SA1128,S218,2027-01-24,Pain reported,high,open,SG0452,Simulated
+SA1129,S218,2027-01-27,Missed follow-up,normal,open,SG0451,Simulated
+SA1130,S218,2027-01-30,Missed follow-up,normal,open,SG0451,Simulated
+SA1131,S219,2027-01-03,Missed follow-up,normal,open,SG0453,Simulated
+SA1132,S219,2027-01-08,Pain reported,high,open,SG0454,Simulated
+SA1133,S219,2027-01-13,Pain reported,high,open,SG0454,Simulated
+SA1134,S219,2027-01-13,Frustration,normal,open,SG0455,Simulated
+SA1135,S219,2027-01-20,Missed follow-up,normal,open,SG0453,Simulated
+SA1136,S219,2027-01-23,Missed follow-up,normal,open,SG0453,Simulated
+SA1137,S219,2027-01-28,Missed follow-up,normal,open,SG0453,Simulated
+SA1138,S220,2027-01-04,Missed follow-up,normal,open,SG0456,Simulated
+SA1139,S220,2027-01-08,Pain reported,high,open,SG0457,Simulated
+SA1140,S220,2027-01-13,Pain reported,high,open,SG0457,Simulated
+SA1141,S220,2027-01-13,Frustration,normal,open,SG0458,Simulated
+SA1142,S220,2027-01-22,Missed follow-up,normal,open,SG0456,Simulated
+SA1143,S220,2027-01-29,Missed follow-up,normal,open,SG0456,Simulated
+SA1144,S221,2027-01-03,Missed follow-up,normal,open,SG0459,Simulated
+SA1145,S221,2027-01-12,Missed follow-up,normal,open,SG0459,Simulated
+SA1146,S221,2027-01-17,Pain reported,high,open,SG0460,Simulated
+SA1147,S221,2027-01-22,Missed follow-up,normal,open,SG0459,Simulated
+SA1148,S221,2027-01-26,Missed follow-up,normal,open,SG0459,Simulated
+SA1149,S221,2027-01-30,Missed follow-up,normal,open,SG0459,Simulated
+SA1150,S222,2027-01-06,Pain reported,high,open,SG0461,Simulated
+SA1151,S222,2027-01-09,Missed follow-up,normal,open,SG0462,Simulated
+SA1152,S222,2027-01-23,Pain reported,high,open,SG0461,Simulated
+SA1153,S222,2027-01-28,Missed follow-up,normal,open,SG0462,Simulated
+SA1154,S223,2027-01-04,Missed follow-up,normal,open,SG0463,Simulated
+SA1155,S223,2027-01-09,Missed follow-up,normal,open,SG0463,Simulated
+SA1156,S223,2027-01-14,Missed follow-up,normal,open,SG0463,Simulated
+SA1157,S223,2027-01-17,Missed follow-up,normal,open,SG0463,Simulated
+SA1158,S223,2027-01-22,Distress / escalation,high,open,SG0464,Simulated
+SA1159,S223,2027-01-26,Missed follow-up,normal,open,SG0463,Simulated
+SA1160,S223,2027-01-30,Missed follow-up,normal,open,SG0463,Simulated
+SA1161,S224,2027-01-02,Missed follow-up,normal,open,SG0465,Simulated
+SA1162,S224,2027-01-06,Missed follow-up,normal,open,SG0465,Simulated
+SA1163,S224,2027-01-10,Pain reported,high,open,SG0466,Simulated
+SA1164,S224,2027-01-17,Missed follow-up,normal,open,SG0465,Simulated
+SA1165,S224,2027-01-30,Missed follow-up,normal,open,SG0465,Simulated
+SA1166,S225,2027-01-04,Missed follow-up,normal,open,SG0467,Simulated
+SA1167,S225,2027-01-13,Missed follow-up,normal,open,SG0467,Simulated
+SA1168,S225,2027-01-19,Missed follow-up,normal,open,SG0467,Simulated
+SA1169,S225,2027-01-23,Missed follow-up,normal,open,SG0467,Simulated
+SA1170,S225,2027-01-27,Pain reported,high,open,SG0468,Simulated
+SA1171,S225,2027-01-31,Pain reported,high,open,SG0469,Simulated
+SA1172,S226,2027-01-04,Missed follow-up,normal,open,SG0469,Simulated
+SA1173,S226,2027-01-09,Missed follow-up,normal,open,SG0469,Simulated
+SA1174,S226,2027-01-13,Missed follow-up,normal,open,SG0469,Simulated
+SA1175,S226,2027-01-18,Missed follow-up,normal,open,SG0469,Simulated
+SA1176,S226,2027-01-26,Missed follow-up,normal,open,SG0469,Simulated
+SA1177,S226,2027-01-31,Missed follow-up,normal,open,SG0469,Simulated
+SA1178,S227,2027-01-04,Missed follow-up,normal,open,SG0470,Simulated
+SA1179,S227,2027-01-09,Missed follow-up,normal,open,SG0470,Simulated
+SA1180,S227,2027-01-12,Missed follow-up,normal,open,SG0470,Simulated
+SA1181,S227,2027-01-18,Missed follow-up,normal,open,SG0470,Simulated
+SA1182,S227,2027-01-25,Missed follow-up,normal,open,SG0470,Simulated
+SA1183,S227,2027-01-30,Missed follow-up,normal,open,SG0470,Simulated
+SA1184,S228,2027-01-01,Missed follow-up,normal,open,SG0471,Simulated
+SA1185,S228,2027-01-04,Missed follow-up,normal,open,SG0471,Simulated
+SA1186,S228,2027-01-09,Missed follow-up,normal,open,SG0471,Simulated
+SA1187,S228,2027-01-19,Missed follow-up,normal,open,SG0471,Simulated
+SA1188,S228,2027-01-23,Missed follow-up,normal,open,SG0471,Simulated
+SA1189,S228,2027-01-26,Missed follow-up,normal,open,SG0471,Simulated
+SA1190,S228,2027-01-30,Missed follow-up,normal,open,SG0471,Simulated
+SA1191,S229,2027-01-08,Pain reported,high,open,SG0472,Simulated
+SA1192,S229,2027-01-13,Missed follow-up,normal,open,SG0473,Simulated
+SA1193,S229,2027-01-17,Missed follow-up,normal,open,SG0473,Simulated
+SA1194,S229,2027-01-31,Missed follow-up,normal,open,SG0473,Simulated
+SA1195,S230,2027-01-01,Missed follow-up,normal,open,SG0474,Simulated
+SA1196,S230,2027-01-10,Pain reported,high,open,SG0475,Simulated
+SA1197,S230,2027-01-14,Pain reported,high,open,SG0475,Simulated
+SA1198,S230,2027-01-19,Missed follow-up,normal,open,SG0474,Simulated
+SA1199,S230,2027-01-22,Missed follow-up,normal,open,SG0474,Simulated
+SA1200,S231,2027-01-02,Missed follow-up,normal,open,SG0476,Simulated
+SA1201,S231,2027-01-06,Missed follow-up,normal,open,SG0476,Simulated
+SA1202,S231,2027-01-14,Missed follow-up,normal,open,SG0476,Simulated
+SA1203,S231,2027-01-18,Missed follow-up,normal,open,SG0476,Simulated
+SA1204,S231,2027-01-21,Distress / escalation,high,open,SG0477,Simulated
+SA1205,S232,2027-01-07,Missed follow-up,normal,open,SG0478,Simulated
+SA1206,S232,2027-01-12,Missed follow-up,normal,open,SG0478,Simulated
+SA1207,S232,2027-01-17,Missed follow-up,normal,open,SG0478,Simulated
+SA1208,S232,2027-01-22,Missed follow-up,normal,open,SG0478,Simulated
+SA1209,S232,2027-01-30,Missed follow-up,normal,open,SG0478,Simulated
+SA1210,S233,2027-01-04,Pain reported,high,open,SG0479,Simulated
+SA1211,S233,2027-01-07,Pain reported,high,open,SG0480,Simulated
+SA1212,S233,2027-01-10,Missed follow-up,normal,open,SG0480,Simulated
+SA1213,S233,2027-01-15,Missed follow-up,normal,open,SG0480,Simulated
+SA1214,S233,2027-01-19,Missed follow-up,normal,open,SG0480,Simulated
+SA1215,S233,2027-01-23,Missed follow-up,normal,open,SG0480,Simulated
+SA1216,S233,2027-01-27,Missed follow-up,normal,open,SG0480,Simulated
+SA1217,S233,2027-01-31,Missed follow-up,normal,open,SG0480,Simulated
+SA1218,S234,2027-01-03,Missed follow-up,normal,open,SG0481,Simulated
+SA1219,S234,2027-01-13,Missed follow-up,normal,open,SG0481,Simulated
+SA1220,S234,2027-01-18,Missed follow-up,normal,open,SG0481,Simulated
+SA1221,S234,2027-01-25,Frustration,normal,open,SG0482,Simulated
+SA1222,S235,2027-01-07,Pain reported,high,open,SG0483,Simulated
+SA1223,S235,2027-01-07,Distress / escalation,high,open,SG0484,Simulated
+SA1224,S235,2027-01-10,Missed follow-up,normal,open,SG0485,Simulated
+SA1225,S235,2027-01-15,Missed follow-up,normal,open,SG0485,Simulated
+SA1226,S235,2027-01-18,Missed follow-up,normal,open,SG0485,Simulated
+SA1227,S235,2027-01-21,Frustration,normal,open,SG0486,Simulated
+SA1228,S235,2027-01-24,Missed follow-up,normal,open,SG0485,Simulated
+SA1229,S235,2027-01-28,Missed follow-up,normal,open,SG0485,Simulated
+SA1230,S235,2027-01-31,Frustration,normal,open,SG0486,Simulated
+SA1231,S236,2027-01-08,Missed follow-up,normal,open,SG0487,Simulated
+SA1232,S236,2027-01-11,Pain reported,high,open,SG0488,Simulated
+SA1233,S236,2027-01-18,Pain reported,high,open,SG0489,Simulated
+SA1234,S236,2027-01-23,Missed follow-up,normal,open,SG0487,Simulated
+SA1235,S236,2027-01-26,Missed follow-up,normal,open,SG0487,Simulated
+SA1236,S237,2027-01-03,Missed follow-up,normal,open,SG0489,Simulated
+SA1237,S237,2027-01-07,Missed follow-up,normal,open,SG0489,Simulated
+SA1238,S237,2027-01-14,Frustration,normal,open,SG0490,Simulated
+SA1239,S237,2027-01-24,Pain reported,high,open,SG0491,Simulated
+SA1240,S237,2027-01-24,Frustration,normal,open,SG0492,Simulated
+SA1241,S237,2027-01-27,Missed follow-up,normal,open,SG0489,Simulated
+SA1242,S238,2027-01-07,Missed follow-up,normal,open,SG0492,Simulated
+SA1243,S238,2027-01-10,Missed follow-up,normal,open,SG0492,Simulated
+SA1244,S238,2027-01-14,Pain reported,high,open,SG0493,Simulated
+SA1245,S238,2027-01-21,Missed follow-up,normal,open,SG0492,Simulated
+SA1246,S238,2027-01-25,Missed follow-up,normal,open,SG0492,Simulated
+SA1247,S238,2027-01-28,Pain reported,high,open,SG0493,Simulated
+SA1248,S239,2027-01-11,Missed follow-up,normal,open,SG0494,Simulated
+SA1249,S239,2027-01-16,Missed follow-up,normal,open,SG0494,Simulated
+SA1250,S239,2027-01-20,Missed follow-up,normal,open,SG0494,Simulated
+SA1251,S239,2027-01-26,Distress / escalation,high,open,SG0495,Simulated
+SA1252,S239,2027-01-29,Missed follow-up,normal,open,SG0494,Simulated
+SA1253,S240,2027-01-03,Missed follow-up,normal,open,SG0496,Simulated
+SA1254,S240,2027-01-08,Pain reported,high,open,SG0497,Simulated
+SA1255,S240,2027-01-12,Missed follow-up,normal,open,SG0496,Simulated
+SA1256,S240,2027-01-15,Frustration,normal,open,SG0498,Simulated
+SA1257,S240,2027-01-20,Missed follow-up,normal,open,SG0496,Simulated
+SA1258,S240,2027-01-24,Missed follow-up,normal,open,SG0496,Simulated
+SA1259,S240,2027-01-28,Missed follow-up,normal,open,SG0496,Simulated
+SA1260,S240,2027-01-31,Missed follow-up,normal,open,SG0496,Simulated
+SA1261,S241,2027-01-16,Pain reported,high,open,SG0499,Simulated
+SA1262,S241,2027-01-24,Missed follow-up,normal,open,SG0500,Simulated
+SA1263,S242,2027-01-08,Missed follow-up,normal,open,SG0501,Simulated
+SA1264,S242,2027-01-12,Missed follow-up,normal,open,SG0501,Simulated
+SA1265,S242,2027-01-15,Missed follow-up,normal,open,SG0501,Simulated
+SA1266,S242,2027-01-18,Missed follow-up,normal,open,SG0501,Simulated
+SA1267,S242,2027-01-25,Missed follow-up,normal,open,SG0501,Simulated
+SA1268,S242,2027-01-28,Missed follow-up,normal,open,SG0501,Simulated
+SA1269,S243,2027-01-04,Missed follow-up,normal,open,SG0502,Simulated
+SA1270,S243,2027-01-14,Missed follow-up,normal,open,SG0502,Simulated
+SA1271,S243,2027-01-25,Frustration,normal,open,SG0503,Simulated
+SA1272,S243,2027-01-29,Missed follow-up,normal,open,SG0502,Simulated
+SA1273,S244,2027-01-01,Missed follow-up,normal,open,SG0504,Simulated
+SA1274,S244,2027-01-06,Missed follow-up,normal,open,SG0504,Simulated
+SA1275,S244,2027-01-09,Missed follow-up,normal,open,SG0504,Simulated
+SA1276,S244,2027-01-24,Missed follow-up,normal,open,SG0504,Simulated
+SA1277,S245,2027-01-10,Missed follow-up,normal,open,SG0505,Simulated
+SA1278,S245,2027-01-15,Missed follow-up,normal,open,SG0505,Simulated
+SA1279,S245,2027-01-20,Pain reported,high,open,SG0506,Simulated
+SA1280,S246,2027-01-06,Missed follow-up,normal,open,SG0507,Simulated
+SA1281,S246,2027-01-11,Missed follow-up,normal,open,SG0507,Simulated
+SA1282,S246,2027-01-15,Missed follow-up,normal,open,SG0507,Simulated
+SA1283,S246,2027-01-20,Missed follow-up,normal,open,SG0507,Simulated
+SA1284,S246,2027-01-23,Missed follow-up,normal,open,SG0507,Simulated
+SA1285,S246,2027-01-27,Missed follow-up,normal,open,SG0507,Simulated
+SA1286,S247,2027-01-06,Missed follow-up,normal,open,SG0508,Simulated
+SA1287,S247,2027-01-11,Missed follow-up,normal,open,SG0508,Simulated
+SA1288,S247,2027-01-19,Missed follow-up,normal,open,SG0508,Simulated
+SA1289,S247,2027-01-27,Missed follow-up,normal,open,SG0508,Simulated
+SA1290,S248,2027-01-02,Pain reported,high,open,SG0509,Simulated
+SA1291,S248,2027-01-05,Frustration,normal,open,SG0510,Simulated
+SA1292,S248,2027-01-08,Missed follow-up,normal,open,SG0511,Simulated
+SA1293,S248,2027-01-12,Missed follow-up,normal,open,SG0511,Simulated
+SA1294,S248,2027-01-16,Missed follow-up,normal,open,SG0511,Simulated
+SA1295,S248,2027-01-19,Missed follow-up,normal,open,SG0511,Simulated
+SA1296,S248,2027-01-27,Pain reported,high,open,SG0509,Simulated
+SA1297,S249,2027-01-07,Missed follow-up,normal,open,SG0512,Simulated
+SA1298,S249,2027-01-11,Missed follow-up,normal,open,SG0512,Simulated
+SA1299,S249,2027-01-14,Missed follow-up,normal,open,SG0512,Simulated
+SA1300,S249,2027-01-17,Missed follow-up,normal,open,SG0512,Simulated
+SA1301,S249,2027-01-27,Missed follow-up,normal,open,SG0512,Simulated
+SA1302,S250,2027-01-08,Pain reported,high,open,SG0513,Simulated
+SA1303,S250,2027-01-08,Frustration,normal,open,SG0514,Simulated
+SA1304,S250,2027-01-13,Distress / escalation,high,open,SG0515,Simulated
+SA1305,S250,2027-01-16,Pain reported,high,open,SG0516,Simulated
+SA1306,S250,2027-01-24,Missed follow-up,normal,open,SG0516,Simulated
+SA1307,S250,2027-01-29,Missed follow-up,normal,open,SG0516,Simulated
+SA1308,S251,2027-01-03,Pain reported,high,open,SG0517,Simulated
+SA1309,S251,2027-01-07,Missed follow-up,normal,open,SG0518,Simulated
+SA1310,S251,2027-01-10,Missed follow-up,normal,open,SG0518,Simulated
+SA1311,S251,2027-01-18,Missed follow-up,normal,open,SG0518,Simulated
+SA1312,S251,2027-01-23,Distress / escalation,high,open,SG0519,Simulated
+SA1313,S251,2027-01-27,Frustration,normal,open,SG0520,Simulated
+SA1314,S251,2027-01-31,Missed follow-up,normal,open,SG0518,Simulated
+SA1315,S252,2027-01-05,Missed follow-up,normal,open,SG0521,Simulated
+SA1316,S252,2027-01-09,Missed follow-up,normal,open,SG0521,Simulated
+SA1317,S252,2027-01-20,Missed follow-up,normal,open,SG0521,Simulated
+SA1318,S252,2027-01-23,Missed follow-up,normal,open,SG0521,Simulated
+SA1319,S253,2027-01-01,Missed follow-up,normal,open,SG0522,Simulated
+SA1320,S253,2027-01-14,Missed follow-up,normal,open,SG0522,Simulated
+SA1321,S253,2027-01-18,Distress / escalation,high,open,SG0523,Simulated
+SA1322,S253,2027-01-31,Missed follow-up,normal,open,SG0522,Simulated
+SA1323,S254,2027-01-03,Pain reported,high,open,SG0524,Simulated
+SA1324,S254,2027-01-06,Frustration,normal,open,SG0525,Simulated
+SA1325,S254,2027-01-14,Missed follow-up,normal,open,SG0526,Simulated
+SA1326,S254,2027-01-17,Missed follow-up,normal,open,SG0526,Simulated
+SA1327,S254,2027-01-20,Missed follow-up,normal,open,SG0526,Simulated
+SA1328,S254,2027-01-23,Missed follow-up,normal,open,SG0526,Simulated
+SA1329,S254,2027-01-28,Pain reported,high,open,SG0524,Simulated
+SA1330,S255,2027-01-01,Missed follow-up,normal,open,SG0527,Simulated
+SA1331,S255,2027-01-06,Missed follow-up,normal,open,SG0527,Simulated
+SA1332,S255,2027-01-14,Missed follow-up,normal,open,SG0527,Simulated
+SA1333,S255,2027-01-19,Missed follow-up,normal,open,SG0527,Simulated
+SA1334,S255,2027-01-24,Pain reported,high,open,SG0528,Simulated
+SA1335,S256,2027-01-04,Missed follow-up,normal,open,SG0529,Simulated
+SA1336,S256,2027-01-10,Missed follow-up,normal,open,SG0529,Simulated
+SA1337,S256,2027-01-13,Pain reported,high,open,SG0530,Simulated
+SA1338,S256,2027-01-21,Missed follow-up,normal,open,SG0529,Simulated
+SA1339,S256,2027-01-25,Pain reported,high,open,SG0531,Simulated
+SA1340,S256,2027-01-28,Missed follow-up,normal,open,SG0529,Simulated
+SA1341,S257,2027-01-03,Frustration,normal,open,SG0531,Simulated
+SA1342,S257,2027-01-11,Missed follow-up,normal,open,SG0532,Simulated
+SA1343,S257,2027-01-14,Missed follow-up,normal,open,SG0532,Simulated
+SA1344,S257,2027-01-23,Missed follow-up,normal,open,SG0532,Simulated
+SA1345,S257,2027-01-27,Missed follow-up,normal,open,SG0532,Simulated
+SA1346,S257,2027-01-31,Pain reported,high,open,SG0533,Simulated
+SA1347,S258,2027-01-06,Missed follow-up,normal,open,SG0534,Simulated
+SA1348,S258,2027-01-09,Pain reported,high,open,SG0535,Simulated
+SA1349,S258,2027-01-14,Missed follow-up,normal,open,SG0534,Simulated
+SA1350,S258,2027-01-22,Missed follow-up,normal,open,SG0534,Simulated
+SA1351,S258,2027-01-25,Missed follow-up,normal,open,SG0534,Simulated
+SA1352,S258,2027-01-30,Missed follow-up,normal,open,SG0534,Simulated
+SA1353,S259,2027-01-06,Missed follow-up,normal,open,SG0536,Simulated
+SA1354,S259,2027-01-14,Missed follow-up,normal,open,SG0536,Simulated
+SA1355,S259,2027-01-17,Pain reported,high,open,SG0537,Simulated
+SA1356,S259,2027-01-22,Missed follow-up,normal,open,SG0536,Simulated
+SA1357,S259,2027-01-27,Missed follow-up,normal,open,SG0536,Simulated
+SA1358,S259,2027-01-31,Distress / escalation,high,open,SG0538,Simulated
+SA1359,S260,2027-01-06,Missed follow-up,normal,open,SG0539,Simulated
+SA1360,S260,2027-01-10,Pain reported,high,open,SG0540,Simulated
+SA1361,S260,2027-01-13,Pain reported,high,open,SG0541,Simulated
+SA1362,S260,2027-01-19,Missed follow-up,normal,open,SG0539,Simulated
+SA1363,S260,2027-01-24,Distress / escalation,high,open,SG0541,Simulated
+SA1364,S261,2027-01-03,Missed follow-up,normal,open,SG0542,Simulated
+SA1365,S261,2027-01-06,Missed follow-up,normal,open,SG0542,Simulated
+SA1366,S261,2027-01-25,Missed follow-up,normal,open,SG0542,Simulated
+SA1367,S261,2027-01-30,Frustration,normal,open,SG0543,Simulated
+SA1368,S262,2027-01-04,Pain reported,high,open,SG0544,Simulated
+SA1369,S262,2027-01-15,Missed follow-up,normal,open,SG0545,Simulated
+SA1370,S262,2027-01-26,Missed follow-up,normal,open,SG0545,Simulated
+SA1371,S263,2027-01-09,Missed follow-up,normal,open,SG0546,Simulated
+SA1372,S263,2027-01-17,Missed follow-up,normal,open,SG0546,Simulated
+SA1373,S263,2027-01-31,Missed follow-up,normal,open,SG0546,Simulated
+SA1374,S264,2027-01-03,Missed follow-up,normal,open,SG0547,Simulated
+SA1375,S264,2027-01-07,Missed follow-up,normal,open,SG0547,Simulated
+SA1376,S264,2027-01-21,Pain reported,high,open,SG0548,Simulated
+SA1377,S264,2027-01-26,Frustration,normal,open,SG0549,Simulated
+SA1378,S264,2027-01-31,Missed follow-up,normal,open,SG0547,Simulated
+SA1379,S265,2027-01-01,Missed follow-up,normal,open,SG0550,Simulated
+SA1380,S265,2027-01-05,Pain reported,high,open,SG0551,Simulated
+SA1381,S265,2027-01-05,Frustration,normal,open,SG0552,Simulated
+SA1382,S265,2027-01-14,Missed follow-up,normal,open,SG0550,Simulated
+SA1383,S265,2027-01-18,Missed follow-up,normal,open,SG0550,Simulated
+SA1384,S265,2027-01-25,Missed follow-up,normal,open,SG0550,Simulated
+SA1385,S266,2027-01-07,Missed follow-up,normal,open,SG0553,Simulated
+SA1386,S266,2027-01-12,Missed follow-up,normal,open,SG0553,Simulated
+SA1387,S266,2027-01-15,Missed follow-up,normal,open,SG0553,Simulated
+SA1388,S266,2027-01-24,Pain reported,high,open,SG0554,Simulated
+SA1389,S267,2027-01-02,Pain reported,high,open,SG0555,Simulated
+SA1390,S267,2027-01-02,Distress / escalation,high,open,SG0556,Simulated
+SA1391,S267,2027-01-05,Missed follow-up,normal,open,SG0557,Simulated
+SA1392,S267,2027-01-13,Missed follow-up,normal,open,SG0557,Simulated
+SA1393,S267,2027-01-17,Pain reported,high,open,SG0558,Simulated
+SA1394,S267,2027-01-17,Frustration,normal,open,SG0558,Simulated
+SA1395,S267,2027-01-31,Missed follow-up,normal,open,SG0557,Simulated
+SA1396,S268,2027-01-10,Missed follow-up,normal,open,SG0559,Simulated
+SA1397,S268,2027-01-18,Missed follow-up,normal,open,SG0559,Simulated
+SA1398,S268,2027-01-22,Missed follow-up,normal,open,SG0559,Simulated
+SA1399,S268,2027-01-26,Missed follow-up,normal,open,SG0559,Simulated
+SA1400,S268,2027-01-30,Missed follow-up,normal,open,SG0559,Simulated
+SA1401,S269,2027-01-03,Missed follow-up,normal,open,SG0560,Simulated
+SA1402,S269,2027-01-09,Pain reported,high,open,SG0561,Simulated
+SA1403,S269,2027-01-14,Pain reported,high,open,SG0562,Simulated
+SA1404,S269,2027-01-17,Missed follow-up,normal,open,SG0560,Simulated
+SA1405,S269,2027-01-22,Missed follow-up,normal,open,SG0560,Simulated
+SA1406,S269,2027-01-27,Missed follow-up,normal,open,SG0560,Simulated
+SA1407,S270,2027-01-09,Pain reported,high,open,SG0562,Simulated
+SA1408,S270,2027-01-12,Missed follow-up,normal,open,SG0563,Simulated
+SA1409,S270,2027-01-17,Missed follow-up,normal,open,SG0563,Simulated
+SA1410,S270,2027-01-21,Missed follow-up,normal,open,SG0563,Simulated
+SA1411,S270,2027-01-26,Frustration,normal,open,SG0564,Simulated
+SA1412,S271,2027-01-03,Pain reported,high,open,SG0565,Simulated
+SA1413,S271,2027-01-08,Missed follow-up,normal,open,SG0566,Simulated
+SA1414,S271,2027-01-11,Pain reported,high,open,SG0565,Simulated
+SA1415,S271,2027-01-11,Frustration,normal,open,SG0567,Simulated
+SA1416,S271,2027-01-22,Missed follow-up,normal,open,SG0566,Simulated
+SA1417,S272,2027-01-01,Missed follow-up,normal,open,SG0568,Simulated
+SA1418,S272,2027-01-05,Frustration,normal,open,SG0569,Simulated
+SA1419,S272,2027-01-05,Distress / escalation,high,open,SG0570,Simulated
+SA1420,S272,2027-01-10,Missed follow-up,normal,open,SG0568,Simulated
+SA1421,S272,2027-01-15,Missed follow-up,normal,open,SG0568,Simulated
+SA1422,S272,2027-01-27,Missed follow-up,normal,open,SG0568,Simulated
+SA1423,S273,2027-01-07,Missed follow-up,normal,open,SG0571,Simulated
+SA1424,S273,2027-01-14,Distress / escalation,high,open,SG0572,Simulated
+SA1425,S273,2027-01-18,Missed follow-up,normal,open,SG0571,Simulated
+SA1426,S273,2027-01-22,Pain reported,high,open,SG0573,Simulated
+SA1427,S273,2027-01-26,Missed follow-up,normal,open,SG0571,Simulated
+SA1428,S274,2027-01-03,Missed follow-up,normal,open,SG0574,Simulated
+SA1429,S274,2027-01-12,Distress / escalation,high,open,SG0575,Simulated
+SA1430,S274,2027-01-16,Pain reported,high,open,SG0576,Simulated
+SA1431,S274,2027-01-24,Missed follow-up,normal,open,SG0574,Simulated
+SA1432,S275,2027-01-06,Missed follow-up,normal,open,SG0577,Simulated
+SA1433,S275,2027-01-10,Missed follow-up,normal,open,SG0577,Simulated
+SA1434,S275,2027-01-13,Missed follow-up,normal,open,SG0577,Simulated
+SA1435,S275,2027-01-16,Missed follow-up,normal,open,SG0577,Simulated
+SA1436,S275,2027-01-22,Missed follow-up,normal,open,SG0577,Simulated
+SA1437,S275,2027-01-26,Missed follow-up,normal,open,SG0577,Simulated
+SA1438,S275,2027-01-31,Missed follow-up,normal,open,SG0577,Simulated
+SA1439,S276,2027-01-08,Missed follow-up,normal,open,SG0578,Simulated
+SA1440,S276,2027-01-12,Missed follow-up,normal,open,SG0578,Simulated
+SA1441,S276,2027-01-24,Missed follow-up,normal,open,SG0578,Simulated
+SA1442,S276,2027-01-28,Missed follow-up,normal,open,SG0578,Simulated
+SA1443,S277,2027-01-05,Missed follow-up,normal,open,SG0579,Simulated
+SA1444,S277,2027-01-08,Missed follow-up,normal,open,SG0579,Simulated
+SA1445,S277,2027-01-18,Missed follow-up,normal,open,SG0579,Simulated
+SA1446,S277,2027-01-22,Missed follow-up,normal,open,SG0579,Simulated
+SA1447,S277,2027-01-27,Missed follow-up,normal,open,SG0579,Simulated
+SA1448,S277,2027-01-30,Missed follow-up,normal,open,SG0579,Simulated
+SA1449,S278,2027-01-04,Pain reported,high,open,SG0580,Simulated
+SA1450,S278,2027-01-07,Pain reported,high,open,SG0580,Simulated
+SA1451,S278,2027-01-11,Missed follow-up,normal,open,SG0581,Simulated
+SA1452,S278,2027-01-24,Missed follow-up,normal,open,SG0581,Simulated
+SA1453,S278,2027-01-29,Missed follow-up,normal,open,SG0581,Simulated
+SA1454,S279,2027-01-04,Frustration,normal,open,SG0582,Simulated
+SA1455,S279,2027-01-12,Missed follow-up,normal,open,SG0583,Simulated
+SA1456,S279,2027-01-20,Missed follow-up,normal,open,SG0583,Simulated
+SA1457,S279,2027-01-25,Missed follow-up,normal,open,SG0583,Simulated
+SA1458,S279,2027-01-29,Missed follow-up,normal,open,SG0583,Simulated
+SA1459,S280,2027-01-02,Missed follow-up,normal,open,SG0584,Simulated
+SA1460,S280,2027-01-09,Missed follow-up,normal,open,SG0584,Simulated
+SA1461,S280,2027-01-15,Missed follow-up,normal,open,SG0584,Simulated
+SA1462,S280,2027-01-18,Missed follow-up,normal,open,SG0584,Simulated
+SA1463,S280,2027-01-23,Missed follow-up,normal,open,SG0584,Simulated
+SA1464,S280,2027-01-29,Missed follow-up,normal,open,SG0584,Simulated
+SA1465,S281,2027-01-03,Missed follow-up,normal,open,SG0585,Simulated
+SA1466,S281,2027-01-09,Missed follow-up,normal,open,SG0585,Simulated
+SA1467,S281,2027-01-13,Missed follow-up,normal,open,SG0585,Simulated
+SA1468,S281,2027-01-18,Missed follow-up,normal,open,SG0585,Simulated
+SA1469,S281,2027-01-23,Frustration,normal,open,SG0586,Simulated
+SA1470,S281,2027-01-26,Missed follow-up,normal,open,SG0585,Simulated
+SA1471,S282,2027-01-01,Distress / escalation,high,open,SG0587,Simulated
+SA1472,S282,2027-01-05,Pain reported,high,open,SG0588,Simulated
+SA1473,S282,2027-01-21,Missed follow-up,normal,open,SG0589,Simulated
+SA1474,S283,2027-01-08,Missed follow-up,normal,open,SG0590,Simulated
+SA1475,S283,2027-01-11,Missed follow-up,normal,open,SG0590,Simulated
+SA1476,S283,2027-01-19,Missed follow-up,normal,open,SG0590,Simulated
+SA1477,S283,2027-01-23,Missed follow-up,normal,open,SG0590,Simulated
+SA1478,S283,2027-01-26,Missed follow-up,normal,open,SG0590,Simulated
+SA1479,S283,2027-01-29,Frustration,normal,open,SG0591,Simulated
+SA1480,S284,2027-01-04,Pain reported,high,open,SG0592,Simulated
+SA1481,S284,2027-01-07,Pain reported,high,open,SG0592,Simulated
+SA1482,S284,2027-01-11,Missed follow-up,normal,open,SG0593,Simulated
+SA1483,S284,2027-01-15,Pain reported,high,open,SG0592,Simulated
+SA1484,S284,2027-01-15,Frustration,normal,open,SG0594,Simulated
+SA1485,S284,2027-01-18,Missed follow-up,normal,open,SG0593,Simulated
+SA1486,S284,2027-01-26,Distress / escalation,high,open,SG0595,Simulated
+SA1487,S284,2027-01-29,Missed follow-up,normal,open,SG0593,Simulated
+SA1488,S285,2027-01-10,Missed follow-up,normal,open,SG0596,Simulated
+SA1489,S285,2027-01-21,Missed follow-up,normal,open,SG0596,Simulated
+SA1490,S285,2027-01-25,Missed follow-up,normal,open,SG0596,Simulated
+SA1491,S285,2027-01-29,Missed follow-up,normal,open,SG0596,Simulated
+SA1492,S286,2027-01-04,Distress / escalation,high,open,SG0597,Simulated
+SA1493,S286,2027-01-08,Missed follow-up,normal,open,SG0598,Simulated
+SA1494,S286,2027-01-15,Pain reported,high,open,SG0599,Simulated
+SA1495,S286,2027-01-28,Distress / escalation,high,open,SG0600,Simulated
+SA1496,S287,2027-01-07,Missed follow-up,normal,open,SG0600,Simulated
+SA1497,S287,2027-01-24,Missed follow-up,normal,open,SG0600,Simulated
+SA1498,S288,2027-01-01,Missed follow-up,normal,open,SG0601,Simulated
+SA1499,S288,2027-01-11,Missed follow-up,normal,open,SG0601,Simulated
+SA1500,S288,2027-01-23,Missed follow-up,normal,open,SG0601,Simulated
+SA1501,S288,2027-01-27,Missed follow-up,normal,open,SG0601,Simulated
+SA1502,S288,2027-01-30,Missed follow-up,normal,open,SG0601,Simulated
+SA1503,S289,2027-01-21,Missed follow-up,normal,open,SG0602,Simulated
+SA1504,S289,2027-01-25,Missed follow-up,normal,open,SG0602,Simulated
+SA1505,S289,2027-01-29,Missed follow-up,normal,open,SG0602,Simulated
+SA1506,S290,2027-01-05,Missed follow-up,normal,open,SG0603,Simulated
+SA1507,S290,2027-01-08,Pain reported,high,open,SG0604,Simulated
+SA1508,S290,2027-01-08,Frustration,normal,open,SG0605,Simulated
+SA1509,S290,2027-01-11,Missed follow-up,normal,open,SG0603,Simulated
+SA1510,S290,2027-01-16,Missed follow-up,normal,open,SG0603,Simulated
+SA1511,S290,2027-01-19,Missed follow-up,normal,open,SG0603,Simulated
+SA1512,S290,2027-01-24,Missed follow-up,normal,open,SG0603,Simulated
+SA1513,S290,2027-01-27,Missed follow-up,normal,open,SG0603,Simulated
+SA1514,S290,2027-01-30,Frustration,normal,open,SG0605,Simulated
+SA1515,S291,2027-01-08,Missed follow-up,normal,open,SG0606,Simulated
+SA1516,S291,2027-01-11,Pain reported,high,open,SG0607,Simulated
+SA1517,S291,2027-01-22,Missed follow-up,normal,open,SG0606,Simulated
+SA1518,S291,2027-01-25,Pain reported,high,open,SG0608,Simulated
+SA1519,S291,2027-01-25,Frustration,normal,open,SG0608,Simulated
+SA1520,S292,2027-01-03,Missed follow-up,normal,open,SG0609,Simulated
+SA1521,S292,2027-01-07,Missed follow-up,normal,open,SG0609,Simulated
+SA1522,S292,2027-01-11,Pain reported,high,open,SG0610,Simulated
+SA1523,S292,2027-01-11,Frustration,normal,open,SG0611,Simulated
+SA1524,S292,2027-01-27,Missed follow-up,normal,open,SG0609,Simulated
+SA1525,S293,2027-01-11,Missed follow-up,normal,open,SG0612,Simulated
+SA1526,S293,2027-01-14,Missed follow-up,normal,open,SG0612,Simulated
+SA1527,S293,2027-01-18,Missed follow-up,normal,open,SG0612,Simulated
+SA1528,S293,2027-01-28,Missed follow-up,normal,open,SG0612,Simulated
+SA1529,S294,2027-01-01,Distress / escalation,high,open,SG0613,Simulated
+SA1530,S294,2027-01-06,Missed follow-up,normal,open,SG0614,Simulated
+SA1531,S294,2027-01-13,Missed follow-up,normal,open,SG0614,Simulated
+SA1532,S294,2027-01-20,Pain reported,high,open,SG0615,Simulated
+SA1533,S294,2027-01-23,Missed follow-up,normal,open,SG0614,Simulated
+SA1534,S294,2027-01-26,Missed follow-up,normal,open,SG0614,Simulated
+SA1535,S294,2027-01-31,Missed follow-up,normal,open,SG0614,Simulated
+SA1536,S295,2027-01-01,Missed follow-up,normal,open,SG0616,Simulated
+SA1537,S295,2027-01-08,Missed follow-up,normal,open,SG0616,Simulated
+SA1538,S295,2027-01-16,Missed follow-up,normal,open,SG0616,Simulated
+SA1539,S295,2027-01-20,Missed follow-up,normal,open,SG0616,Simulated
+SA1540,S295,2027-01-25,Missed follow-up,normal,open,SG0616,Simulated
+SA1541,S296,2027-01-08,Missed follow-up,normal,open,SG0617,Simulated
+SA1542,S296,2027-01-16,Missed follow-up,normal,open,SG0617,Simulated
+SA1543,S296,2027-01-24,Missed follow-up,normal,open,SG0617,Simulated
+SA1544,S297,2027-01-02,Pain reported,high,open,SG0618,Simulated
+SA1545,S297,2027-01-07,Distress / escalation,high,open,SG0619,Simulated
+SA1546,S297,2027-01-14,Pain reported,high,open,SG0618,Simulated
+SA1547,S297,2027-01-14,Frustration,normal,open,SG0620,Simulated
+SA1548,S297,2027-01-19,Missed follow-up,normal,open,SG0621,Simulated
+SA1549,S297,2027-01-25,Pain reported,high,open,SG0622,Simulated
+SA1550,S297,2027-01-28,Missed follow-up,normal,open,SG0621,Simulated
+SA1551,S298,2027-01-02,Missed follow-up,normal,open,SG0622,Simulated
+SA1552,S298,2027-01-05,Pain reported,high,open,SG0623,Simulated
+SA1553,S298,2027-01-05,Frustration,normal,open,SG0624,Simulated
+SA1554,S298,2027-01-05,Distress / escalation,high,open,SG0625,Simulated
+SA1555,S298,2027-01-09,Missed follow-up,normal,open,SG0622,Simulated
+SA1556,S298,2027-01-13,Missed follow-up,normal,open,SG0622,Simulated
+SA1557,S298,2027-01-17,Pain reported,high,open,SG0623,Simulated
+SA1558,S298,2027-01-21,Missed follow-up,normal,open,SG0622,Simulated
+SA1559,S298,2027-01-26,Missed follow-up,normal,open,SG0622,Simulated
+SA1560,S298,2027-01-30,Missed follow-up,normal,open,SG0622,Simulated
+SA1561,S299,2027-01-04,Missed follow-up,normal,open,SG0626,Simulated
+SA1562,S299,2027-01-08,Missed follow-up,normal,open,SG0626,Simulated
+SA1563,S299,2027-01-18,Missed follow-up,normal,open,SG0626,Simulated
+SA1564,S299,2027-01-21,Missed follow-up,normal,open,SG0626,Simulated
+SA1565,S299,2027-01-24,Missed follow-up,normal,open,SG0626,Simulated
+SA1566,S299,2027-01-29,Missed follow-up,normal,open,SG0626,Simulated
+SA1567,S300,2027-01-01,Pain reported,high,open,SG0627,Simulated
+SA1568,S300,2027-01-06,Missed follow-up,normal,open,SG0628,Simulated
+SA1569,S300,2027-01-10,Pain reported,high,open,SG0627,Simulated
+SA1570,S300,2027-01-10,Frustration,normal,open,SG0629,Simulated
+SA1571,S300,2027-01-18,Missed follow-up,normal,open,SG0628,Simulated
+SA1572,S300,2027-01-23,Missed follow-up,normal,open,SG0628,Simulated
+SA1573,S300,2027-01-28,Missed follow-up,normal,open,SG0628,Simulated
+SA1574,S300,2027-01-31,Frustration,normal,open,SG0629,Simulated
+SA1575,S301,2027-01-04,Missed follow-up,normal,open,SG0630,Simulated
+SA1576,S301,2027-01-11,Missed follow-up,normal,open,SG0630,Simulated
+SA1577,S301,2027-01-15,Missed follow-up,normal,open,SG0630,Simulated
+SA1578,S301,2027-01-20,Distress / escalation,high,open,SG0631,Simulated
+SA1579,S302,2027-01-01,Missed follow-up,normal,open,SG0632,Simulated
+SA1580,S302,2027-01-09,Distress / escalation,high,open,SG0633,Simulated
+SA1581,S302,2027-01-13,Missed follow-up,normal,open,SG0632,Simulated
+SA1582,S302,2027-01-16,Missed follow-up,normal,open,SG0632,Simulated
+SA1583,S302,2027-01-24,Missed follow-up,normal,open,SG0632,Simulated
+SA1584,S302,2027-01-31,Missed follow-up,normal,open,SG0632,Simulated
+SA1585,S303,2027-01-07,Pain reported,high,open,SG0634,Simulated
+SA1586,S303,2027-01-07,Frustration,normal,open,SG0635,Simulated
+SA1587,S303,2027-01-11,Missed follow-up,normal,open,SG0636,Simulated
+SA1588,S303,2027-01-21,Missed follow-up,normal,open,SG0636,Simulated
+SA1589,S303,2027-01-26,Missed follow-up,normal,open,SG0636,Simulated
+SA1590,S304,2027-01-01,Frustration,normal,open,SG0637,Simulated
+SA1591,S304,2027-01-06,Missed follow-up,normal,open,SG0638,Simulated
+SA1592,S304,2027-01-11,Missed follow-up,normal,open,SG0638,Simulated
+SA1593,S304,2027-01-14,Pain reported,high,open,SG0639,Simulated
+SA1594,S304,2027-01-18,Pain reported,high,open,SG0639,Simulated
+SA1595,S304,2027-01-26,Frustration,normal,open,SG0637,Simulated
+SA1596,S304,2027-01-30,Missed follow-up,normal,open,SG0638,Simulated
+SA1597,S305,2027-01-02,Missed follow-up,normal,open,SG0640,Simulated
+SA1598,S305,2027-01-07,Pain reported,high,open,SG0641,Simulated
+SA1599,S305,2027-01-11,Missed follow-up,normal,open,SG0640,Simulated
+SA1600,S305,2027-01-28,Pain reported,high,open,SG0641,Simulated
+SA1601,S306,2027-01-01,Missed follow-up,normal,open,SG0642,Simulated
+SA1602,S306,2027-01-08,Missed follow-up,normal,open,SG0642,Simulated
+SA1603,S306,2027-01-13,Pain reported,high,open,SG0643,Simulated
+SA1604,S306,2027-01-18,Missed follow-up,normal,open,SG0642,Simulated
+SA1605,S306,2027-01-21,Missed follow-up,normal,open,SG0642,Simulated
+SA1606,S307,2027-01-03,Missed follow-up,normal,open,SG0644,Simulated
+SA1607,S307,2027-01-06,Missed follow-up,normal,open,SG0644,Simulated
+SA1608,S307,2027-01-11,Missed follow-up,normal,open,SG0644,Simulated
+SA1609,S307,2027-01-18,Missed follow-up,normal,open,SG0644,Simulated
+SA1610,S308,2027-01-05,Pain reported,high,open,SG0645,Simulated
+SA1611,S308,2027-01-15,Missed follow-up,normal,open,SG0646,Simulated
+SA1612,S308,2027-01-23,Missed follow-up,normal,open,SG0646,Simulated
+SA1613,S308,2027-01-26,Missed follow-up,normal,open,SG0646,Simulated
+SA1614,S309,2027-01-02,Pain reported,high,open,SG0647,Simulated
+SA1615,S309,2027-01-10,Distress / escalation,high,open,SG0648,Simulated
+SA1616,S309,2027-01-13,Missed follow-up,normal,open,SG0649,Simulated
+SA1617,S309,2027-01-17,Missed follow-up,normal,open,SG0649,Simulated
+SA1618,S309,2027-01-29,Pain reported,high,open,SG0647,Simulated
+SA1619,S309,2027-01-29,Frustration,normal,open,SG0650,Simulated
+SA1620,S310,2027-01-04,Missed follow-up,normal,open,SG0651,Simulated
+SA1621,S310,2027-01-08,Frustration,normal,open,SG0652,Simulated
+SA1622,S310,2027-01-17,Missed follow-up,normal,open,SG0651,Simulated
+SA1623,S310,2027-01-22,Pain reported,high,open,SG0653,Simulated
+SA1624,S310,2027-01-26,Missed follow-up,normal,open,SG0651,Simulated
+SA1625,S310,2027-01-30,Missed follow-up,normal,open,SG0651,Simulated
+SA1626,S311,2027-01-05,Missed follow-up,normal,open,SG0654,Simulated
+SA1627,S311,2027-01-20,Missed follow-up,normal,open,SG0654,Simulated
+SA1628,S311,2027-01-23,Missed follow-up,normal,open,SG0654,Simulated
+SA1629,S311,2027-01-27,Missed follow-up,normal,open,SG0654,Simulated
+SA1630,S311,2027-01-30,Missed follow-up,normal,open,SG0654,Simulated
+SA1631,S312,2027-01-03,Missed follow-up,normal,open,SG0655,Simulated
+SA1632,S312,2027-01-06,Missed follow-up,normal,open,SG0655,Simulated
+SA1633,S312,2027-01-13,Missed follow-up,normal,open,SG0655,Simulated
+SA1634,S312,2027-01-17,Missed follow-up,normal,open,SG0655,Simulated
+SA1635,S312,2027-01-25,Missed follow-up,normal,open,SG0655,Simulated
+SA1636,S312,2027-01-30,Missed follow-up,normal,open,SG0655,Simulated
+SA1637,S313,2027-01-02,Missed follow-up,normal,open,SG0656,Simulated
+SA1638,S313,2027-01-05,Missed follow-up,normal,open,SG0656,Simulated
+SA1639,S313,2027-01-10,Missed follow-up,normal,open,SG0656,Simulated
+SA1640,S313,2027-01-15,Pain reported,high,open,SG0657,Simulated
+SA1641,S313,2027-01-18,Missed follow-up,normal,open,SG0656,Simulated
+SA1642,S313,2027-01-24,Missed follow-up,normal,open,SG0656,Simulated
+SA1643,S313,2027-01-27,Missed follow-up,normal,open,SG0656,Simulated
+SA1644,S314,2027-01-02,Missed follow-up,normal,open,SG0658,Simulated
+SA1645,S314,2027-01-06,Missed follow-up,normal,open,SG0658,Simulated
+SA1646,S314,2027-01-09,Missed follow-up,normal,open,SG0658,Simulated
+SA1647,S314,2027-01-17,Pain reported,high,open,SG0659,Simulated
+SA1648,S314,2027-01-17,Frustration,normal,open,SG0660,Simulated
+SA1649,S314,2027-01-21,Missed follow-up,normal,open,SG0658,Simulated
+SA1650,S314,2027-01-24,Pain reported,high,open,SG0661,Simulated
+SA1651,S314,2027-01-24,Frustration,normal,open,SG0661,Simulated
+SA1652,S314,2027-01-30,Missed follow-up,normal,open,SG0658,Simulated
+SA1653,S315,2027-01-01,Missed follow-up,normal,open,SG0661,Simulated
+SA1654,S315,2027-01-04,Missed follow-up,normal,open,SG0661,Simulated
+SA1655,S315,2027-01-08,Missed follow-up,normal,open,SG0661,Simulated
+SA1656,S315,2027-01-13,Missed follow-up,normal,open,SG0661,Simulated
+SA1657,S315,2027-01-21,Missed follow-up,normal,open,SG0661,Simulated
+SA1658,S315,2027-01-28,Frustration,normal,open,SG0662,Simulated
+SA1659,S316,2027-01-01,Missed follow-up,normal,open,SG0663,Simulated
+SA1660,S316,2027-01-06,Missed follow-up,normal,open,SG0663,Simulated
+SA1661,S316,2027-01-15,Pain reported,high,open,SG0664,Simulated
+SA1662,S316,2027-01-15,Frustration,normal,open,SG0665,Simulated
+SA1663,S316,2027-01-21,Missed follow-up,normal,open,SG0663,Simulated
+SA1664,S316,2027-01-25,Missed follow-up,normal,open,SG0663,Simulated
+SA1665,S316,2027-01-28,Missed follow-up,normal,open,SG0663,Simulated
+SA1666,S317,2027-01-03,Missed follow-up,normal,open,SG0666,Simulated
+SA1667,S317,2027-01-12,Missed follow-up,normal,open,SG0666,Simulated
+SA1668,S317,2027-01-19,Distress / escalation,high,open,SG0667,Simulated
+SA1669,S317,2027-01-23,Missed follow-up,normal,open,SG0666,Simulated
+SA1670,S317,2027-01-28,Missed follow-up,normal,open,SG0666,Simulated
+SA1671,S318,2027-01-01,Pain reported,high,open,SG0668,Simulated
+SA1672,S318,2027-01-14,Pain reported,high,open,SG0668,Simulated
+SA1673,S318,2027-01-24,Missed follow-up,normal,open,SG0669,Simulated
+SA1674,S318,2027-01-29,Missed follow-up,normal,open,SG0669,Simulated
+SA1675,S319,2027-01-04,Pain reported,high,open,SG0670,Simulated
+SA1676,S319,2027-01-12,Missed follow-up,normal,open,SG0671,Simulated
+SA1677,S319,2027-01-15,Missed follow-up,normal,open,SG0671,Simulated
+SA1678,S319,2027-01-18,Missed follow-up,normal,open,SG0671,Simulated
+SA1679,S319,2027-01-29,Missed follow-up,normal,open,SG0671,Simulated
+SA1680,S320,2027-01-04,Pain reported,high,open,SG0672,Simulated
+SA1681,S320,2027-01-10,Missed follow-up,normal,open,SG0673,Simulated
+SA1682,S320,2027-01-14,Missed follow-up,normal,open,SG0673,Simulated
+SA1683,S320,2027-01-18,Missed follow-up,normal,open,SG0673,Simulated
+SA1684,S320,2027-01-21,Distress / escalation,high,open,SG0674,Simulated
+SA1685,S320,2027-01-25,Missed follow-up,normal,open,SG0673,Simulated
+SA1686,S321,2027-01-04,Missed follow-up,normal,open,SG0675,Simulated
+SA1687,S321,2027-01-09,Pain reported,high,open,SG0676,Simulated
+SA1688,S321,2027-01-14,Missed follow-up,normal,open,SG0675,Simulated
+SA1689,S321,2027-01-19,Missed follow-up,normal,open,SG0675,Simulated
+SA1690,S321,2027-01-27,Missed follow-up,normal,open,SG0675,Simulated
+SA1691,S322,2027-01-07,Frustration,normal,open,SG0677,Simulated
+SA1692,S322,2027-01-11,Missed follow-up,normal,open,SG0678,Simulated
+SA1693,S322,2027-01-15,Missed follow-up,normal,open,SG0678,Simulated
+SA1694,S322,2027-01-20,Pain reported,high,open,SG0679,Simulated
+SA1695,S322,2027-01-28,Pain reported,high,open,SG0680,Simulated
+SA1696,S323,2027-01-07,Missed follow-up,normal,open,SG0680,Simulated
+SA1697,S323,2027-01-12,Missed follow-up,normal,open,SG0680,Simulated
+SA1698,S323,2027-01-26,Missed follow-up,normal,open,SG0680,Simulated
+SA1699,S324,2027-01-02,Missed follow-up,normal,open,SG0681,Simulated
+SA1700,S324,2027-01-05,Missed follow-up,normal,open,SG0681,Simulated
+SA1701,S324,2027-01-17,Missed follow-up,normal,open,SG0681,Simulated
+SA1702,S324,2027-01-26,Missed follow-up,normal,open,SG0681,Simulated
+SA1703,S324,2027-01-29,Pain reported,high,open,SG0682,Simulated
+SA1704,S325,2027-01-01,Missed follow-up,normal,open,SG0683,Simulated
+SA1705,S325,2027-01-10,Distress / escalation,high,open,SG0684,Simulated
+SA1706,S325,2027-01-13,Missed follow-up,normal,open,SG0683,Simulated
+SA1707,S325,2027-01-19,Missed follow-up,normal,open,SG0683,Simulated
+SA1708,S325,2027-01-22,Missed follow-up,normal,open,SG0683,Simulated
+SA1709,S325,2027-01-26,Missed follow-up,normal,open,SG0683,Simulated
+SA1710,S325,2027-01-29,Missed follow-up,normal,open,SG0683,Simulated
+SA1711,S326,2027-01-02,Pain reported,high,open,SG0685,Simulated
+SA1712,S326,2027-01-07,Missed follow-up,normal,open,SG0686,Simulated
+SA1713,S326,2027-01-14,Missed follow-up,normal,open,SG0686,Simulated
+SA1714,S326,2027-01-17,Frustration,normal,open,SG0687,Simulated
+SA1715,S326,2027-01-17,Distress / escalation,high,open,SG0688,Simulated
+SA1716,S326,2027-01-27,Missed follow-up,normal,open,SG0686,Simulated
+SA1717,S327,2027-01-05,Frustration,normal,open,SG0689,Simulated
+SA1718,S327,2027-01-05,Distress / escalation,high,open,SG0690,Simulated
+SA1719,S327,2027-01-09,Missed follow-up,normal,open,SG0691,Simulated
+SA1720,S327,2027-01-14,Distress / escalation,high,open,SG0692,Simulated
+SA1721,S327,2027-01-18,Missed follow-up,normal,open,SG0691,Simulated
+SA1722,S327,2027-01-28,Missed follow-up,normal,open,SG0691,Simulated
+SA1723,S328,2027-01-04,Pain reported,high,open,SG0692,Simulated
+SA1724,S328,2027-01-07,Missed follow-up,normal,open,SG0693,Simulated
+SA1725,S328,2027-01-21,Missed follow-up,normal,open,SG0693,Simulated
+SA1726,S328,2027-01-29,Missed follow-up,normal,open,SG0693,Simulated
+SA1727,S329,2027-01-03,Missed follow-up,normal,open,SG0694,Simulated
+SA1728,S329,2027-01-06,Missed follow-up,normal,open,SG0694,Simulated
+SA1729,S329,2027-01-10,Missed follow-up,normal,open,SG0694,Simulated
+SA1730,S329,2027-01-18,Distress / escalation,high,open,SG0695,Simulated
+SA1731,S329,2027-01-21,Missed follow-up,normal,open,SG0694,Simulated
+SA1732,S329,2027-01-24,Missed follow-up,normal,open,SG0694,Simulated
+SA1733,S329,2027-01-27,Missed follow-up,normal,open,SG0694,Simulated
+SA1734,S329,2027-01-30,Missed follow-up,normal,open,SG0694,Simulated
+SA1735,S330,2027-01-04,Missed follow-up,normal,open,SG0696,Simulated
+SA1736,S330,2027-01-09,Missed follow-up,normal,open,SG0696,Simulated
+SA1737,S330,2027-01-13,Missed follow-up,normal,open,SG0696,Simulated
+SA1738,S331,2027-01-04,Missed follow-up,normal,open,SG0697,Simulated
+SA1739,S331,2027-01-07,Missed follow-up,normal,open,SG0697,Simulated
+SA1740,S331,2027-01-10,Missed follow-up,normal,open,SG0697,Simulated
+SA1741,S331,2027-01-18,Missed follow-up,normal,open,SG0697,Simulated
+SA1742,S331,2027-01-23,Missed follow-up,normal,open,SG0697,Simulated
+SA1743,S331,2027-01-30,Missed follow-up,normal,open,SG0697,Simulated
+SA1744,S332,2027-01-10,Missed follow-up,normal,open,SG0698,Simulated
+SA1745,S332,2027-01-20,Missed follow-up,normal,open,SG0698,Simulated
+SA1746,S332,2027-01-25,Missed follow-up,normal,open,SG0698,Simulated
+SA1747,S332,2027-01-28,Missed follow-up,normal,open,SG0698,Simulated
+SA1748,S333,2027-01-03,Missed follow-up,normal,open,SG0699,Simulated
+SA1749,S333,2027-01-08,Missed follow-up,normal,open,SG0699,Simulated
+SA1750,S333,2027-01-15,Missed follow-up,normal,open,SG0699,Simulated
+SA1751,S333,2027-01-26,Missed follow-up,normal,open,SG0699,Simulated
+SA1752,S333,2027-01-29,Missed follow-up,normal,open,SG0699,Simulated
+SA1753,S334,2027-01-25,Missed follow-up,normal,open,SG0700,Simulated
+SA1754,S334,2027-01-28,Pain reported,high,open,SG0701,Simulated
+SA1755,S334,2027-01-28,Distress / escalation,high,open,SG0702,Simulated
+SA1756,S334,2027-01-31,Pain reported,high,open,SG0703,Simulated
+SA1757,S334,2027-01-31,Distress / escalation,high,open,SG0703,Simulated
+SA1758,S335,2027-01-08,Missed follow-up,normal,open,SG0703,Simulated
+SA1759,S335,2027-01-15,Missed follow-up,normal,open,SG0703,Simulated
+SA1760,S335,2027-01-19,Missed follow-up,normal,open,SG0703,Simulated
+SA1761,S335,2027-01-22,Missed follow-up,normal,open,SG0703,Simulated
+SA1762,S335,2027-01-27,Missed follow-up,normal,open,SG0703,Simulated
+SA1763,S335,2027-01-30,Missed follow-up,normal,open,SG0703,Simulated
+SA1764,S336,2027-01-01,Missed follow-up,normal,open,SG0704,Simulated
+SA1765,S336,2027-01-05,Missed follow-up,normal,open,SG0704,Simulated
+SA1766,S336,2027-01-10,Frustration,normal,open,SG0705,Simulated
+SA1767,S336,2027-01-19,Missed follow-up,normal,open,SG0704,Simulated
+SA1768,S336,2027-01-22,Missed follow-up,normal,open,SG0704,Simulated
+SA1769,S336,2027-01-27,Missed follow-up,normal,open,SG0704,Simulated
+SA1770,S336,2027-01-30,Missed follow-up,normal,open,SG0704,Simulated
+SA1771,S337,2027-01-02,Missed follow-up,normal,open,SG0706,Simulated
+SA1772,S337,2027-01-06,Missed follow-up,normal,open,SG0706,Simulated
+SA1773,S337,2027-01-10,Missed follow-up,normal,open,SG0706,Simulated
+SA1774,S337,2027-01-14,Missed follow-up,normal,open,SG0706,Simulated
+SA1775,S337,2027-01-17,Missed follow-up,normal,open,SG0706,Simulated
+SA1776,S337,2027-01-25,Missed follow-up,normal,open,SG0706,Simulated
+SA1777,S337,2027-01-28,Missed follow-up,normal,open,SG0706,Simulated
+SA1778,S338,2027-01-08,Missed follow-up,normal,open,SG0707,Simulated
+SA1779,S338,2027-01-11,Missed follow-up,normal,open,SG0707,Simulated
+SA1780,S338,2027-01-18,Missed follow-up,normal,open,SG0707,Simulated
+SA1781,S338,2027-01-23,Pain reported,high,open,SG0708,Simulated
+SA1782,S338,2027-01-27,Missed follow-up,normal,open,SG0707,Simulated
+SA1783,S339,2027-01-01,Missed follow-up,normal,open,SG0709,Simulated
+SA1784,S339,2027-01-06,Missed follow-up,normal,open,SG0709,Simulated
+SA1785,S339,2027-01-10,Missed follow-up,normal,open,SG0709,Simulated
+SA1786,S339,2027-01-18,Missed follow-up,normal,open,SG0709,Simulated
+SA1787,S339,2027-01-21,Pain reported,high,open,SG0710,Simulated
+SA1788,S340,2027-01-09,Missed follow-up,normal,open,SG0711,Simulated
+SA1789,S340,2027-01-12,Missed follow-up,normal,open,SG0711,Simulated
+SA1790,S340,2027-01-15,Missed follow-up,normal,open,SG0711,Simulated
+SA1791,S340,2027-01-25,Missed follow-up,normal,open,SG0711,Simulated
+SA1792,S341,2027-01-16,Missed follow-up,normal,open,SG0712,Simulated
+SA1793,S341,2027-01-21,Missed follow-up,normal,open,SG0712,Simulated
+SA1794,S341,2027-01-26,Missed follow-up,normal,open,SG0712,Simulated
+SA1795,S342,2027-01-03,Pain reported,high,open,SG0713,Simulated
+SA1796,S342,2027-01-08,Frustration,normal,open,SG0714,Simulated
+SA1797,S342,2027-01-13,Missed follow-up,normal,open,SG0715,Simulated
+SA1798,S342,2027-01-17,Missed follow-up,normal,open,SG0715,Simulated
+SA1799,S342,2027-01-20,Missed follow-up,normal,open,SG0715,Simulated
+SA1800,S342,2027-01-24,Missed follow-up,normal,open,SG0715,Simulated
+SA1801,S343,2027-01-04,Missed follow-up,normal,open,SG0716,Simulated
+SA1802,S343,2027-01-09,Missed follow-up,normal,open,SG0716,Simulated
+SA1803,S343,2027-01-13,Missed follow-up,normal,open,SG0716,Simulated
+SA1804,S343,2027-01-17,Missed follow-up,normal,open,SG0716,Simulated
+SA1805,S343,2027-01-21,Missed follow-up,normal,open,SG0716,Simulated
+SA1806,S343,2027-01-24,Missed follow-up,normal,open,SG0716,Simulated
+SA1807,S343,2027-01-28,Missed follow-up,normal,open,SG0716,Simulated
+SA1808,S344,2027-01-04,Missed follow-up,normal,open,SG0717,Simulated
+SA1809,S344,2027-01-08,Missed follow-up,normal,open,SG0717,Simulated
+SA1810,S344,2027-01-12,Pain reported,high,open,SG0718,Simulated
+SA1811,S344,2027-01-16,Distress / escalation,high,open,SG0719,Simulated
+SA1812,S345,2027-01-04,Missed follow-up,normal,open,SG0720,Simulated
+SA1813,S345,2027-01-08,Missed follow-up,normal,open,SG0720,Simulated
+SA1814,S345,2027-01-11,Pain reported,high,open,SG0721,Simulated
+SA1815,S345,2027-01-21,Missed follow-up,normal,open,SG0720,Simulated
+SA1816,S345,2027-01-25,Missed follow-up,normal,open,SG0720,Simulated
+SA1817,S345,2027-01-30,Missed follow-up,normal,open,SG0720,Simulated
+SA1818,S346,2027-01-02,Missed follow-up,normal,open,SG0722,Simulated
+SA1819,S346,2027-01-07,Frustration,normal,open,SG0723,Simulated
+SA1820,S346,2027-01-15,Missed follow-up,normal,open,SG0722,Simulated
+SA1821,S346,2027-01-20,Missed follow-up,normal,open,SG0722,Simulated
+SA1822,S346,2027-01-23,Missed follow-up,normal,open,SG0722,Simulated
+SA1823,S346,2027-01-27,Missed follow-up,normal,open,SG0722,Simulated
+SA1824,S346,2027-01-30,Missed follow-up,normal,open,SG0722,Simulated
+SA1825,S347,2027-01-02,Missed follow-up,normal,open,SG0724,Simulated
+SA1826,S347,2027-01-05,Pain reported,high,open,SG0725,Simulated
+SA1827,S347,2027-01-09,Missed follow-up,normal,open,SG0724,Simulated
+SA1828,S347,2027-01-12,Missed follow-up,normal,open,SG0724,Simulated
+SA1829,S347,2027-01-20,Pain reported,high,open,SG0725,Simulated
+SA1830,S347,2027-01-26,Pain reported,high,open,SG0726,Simulated
+SA1831,S347,2027-01-31,Missed follow-up,normal,open,SG0724,Simulated
+SA1832,S348,2027-01-02,Missed follow-up,normal,open,SG0726,Simulated
+SA1833,S348,2027-01-06,Frustration,normal,open,SG0727,Simulated
+SA1834,S348,2027-01-10,Missed follow-up,normal,open,SG0726,Simulated
+SA1835,S348,2027-01-15,Frustration,normal,open,SG0728,Simulated
+SA1836,S348,2027-01-19,Pain reported,high,open,SG0728,Simulated
+SA1837,S348,2027-01-19,Frustration,normal,open,SG0729,Simulated
+SA1838,S348,2027-01-19,Distress / escalation,high,open,SG0729,Simulated
+SA1839,S348,2027-01-22,Distress / escalation,high,open,SG0730,Simulated
+SA1840,S348,2027-01-25,Pain reported,high,open,SG0730,Simulated
+SA1841,S348,2027-01-28,Missed follow-up,normal,open,SG0726,Simulated
+SA1842,S349,2027-01-01,Missed follow-up,normal,open,SG0730,Simulated
+SA1843,S349,2027-01-06,Missed follow-up,normal,open,SG0730,Simulated
+SA1844,S349,2027-01-14,Frustration,normal,open,SG0731,Simulated
+SA1845,S349,2027-01-18,Missed follow-up,normal,open,SG0730,Simulated
+SA1846,S349,2027-01-23,Missed follow-up,normal,open,SG0730,Simulated
+SA1847,S349,2027-01-28,Pain reported,high,open,SG0732,Simulated
+SA1848,S350,2027-01-01,Missed follow-up,normal,open,SG0733,Simulated
+SA1849,S350,2027-01-09,Distress / escalation,high,open,SG0734,Simulated
+SA1850,S350,2027-01-12,Missed follow-up,normal,open,SG0733,Simulated
+SA1851,S350,2027-01-17,Missed follow-up,normal,open,SG0733,Simulated
+SA1852,S350,2027-01-24,Missed follow-up,normal,open,SG0733,Simulated
+SA1853,S350,2027-01-28,Missed follow-up,normal,open,SG0733,Simulated
+SA1854,S350,2027-01-31,Missed follow-up,normal,open,SG0733,Simulated
+SA1855,S351,2027-01-04,Distress / escalation,high,open,SG0735,Simulated
+SA1856,S351,2027-01-18,Frustration,normal,open,SG0736,Simulated
+SA1857,S351,2027-01-22,Missed follow-up,normal,open,SG0737,Simulated
+SA1858,S351,2027-01-26,Missed follow-up,normal,open,SG0737,Simulated
+SA1859,S351,2027-01-29,Distress / escalation,high,open,SG0735,Simulated
+SA1860,S352,2027-01-06,Missed follow-up,normal,open,SG0738,Simulated
+SA1861,S352,2027-01-10,Missed follow-up,normal,open,SG0738,Simulated
+SA1862,S352,2027-01-14,Pain reported,high,open,SG0739,Simulated
+SA1863,S352,2027-01-17,Missed follow-up,normal,open,SG0738,Simulated
+SA1864,S352,2027-01-26,Missed follow-up,normal,open,SG0738,Simulated
+SA1865,S352,2027-01-31,Distress / escalation,high,open,SG0740,Simulated
+SA1866,S353,2027-01-02,Missed follow-up,normal,open,SG0741,Simulated
+SA1867,S353,2027-01-06,Missed follow-up,normal,open,SG0741,Simulated
+SA1868,S353,2027-01-11,Pain reported,high,open,SG0742,Simulated
+SA1869,S353,2027-01-15,Missed follow-up,normal,open,SG0741,Simulated
+SA1870,S353,2027-01-19,Pain reported,high,open,SG0742,Simulated
+SA1871,S353,2027-01-19,Frustration,normal,open,SG0743,Simulated
+SA1872,S353,2027-01-23,Missed follow-up,normal,open,SG0741,Simulated
+SA1873,S354,2027-01-01,Pain reported,high,open,SG0744,Simulated
+SA1874,S354,2027-01-15,Missed follow-up,normal,open,SG0745,Simulated
+SA1875,S354,2027-01-20,Missed follow-up,normal,open,SG0745,Simulated
+SA1876,S354,2027-01-25,Missed follow-up,normal,open,SG0745,Simulated
+SA1877,S355,2027-01-03,Missed follow-up,normal,open,SG0746,Simulated
+SA1878,S355,2027-01-08,Pain reported,high,open,SG0747,Simulated
+SA1879,S355,2027-01-15,Missed follow-up,normal,open,SG0746,Simulated
+SA1880,S355,2027-01-18,Pain reported,high,open,SG0747,Simulated
+SA1881,S355,2027-01-22,Distress / escalation,high,open,SG0748,Simulated
+SA1882,S355,2027-01-26,Missed follow-up,normal,open,SG0746,Simulated
+SA1883,S355,2027-01-31,Pain reported,high,open,SG0747,Simulated
+SA1884,S356,2027-01-02,Missed follow-up,normal,open,SG0749,Simulated
+SA1885,S356,2027-01-06,Missed follow-up,normal,open,SG0749,Simulated
+SA1886,S356,2027-01-11,Missed follow-up,normal,open,SG0749,Simulated
+SA1887,S356,2027-01-14,Missed follow-up,normal,open,SG0749,Simulated
+SA1888,S356,2027-01-17,Distress / escalation,high,open,SG0750,Simulated
+SA1889,S356,2027-01-20,Missed follow-up,normal,open,SG0749,Simulated
+SA1890,S357,2027-01-01,Pain reported,high,open,SG0751,Simulated
+SA1891,S357,2027-01-05,Pain reported,high,open,SG0752,Simulated
+SA1892,S357,2027-01-10,Missed follow-up,normal,open,SG0752,Simulated
+SA1893,S357,2027-01-14,Missed follow-up,normal,open,SG0752,Simulated
+SA1894,S357,2027-01-21,Missed follow-up,normal,open,SG0752,Simulated
+SA1895,S357,2027-01-28,Missed follow-up,normal,open,SG0752,Simulated
+SA1896,S358,2027-01-03,Pain reported,high,open,SG0753,Simulated
+SA1897,S358,2027-01-07,Missed follow-up,normal,open,SG0754,Simulated
+SA1898,S358,2027-01-11,Missed follow-up,normal,open,SG0754,Simulated
+SA1899,S358,2027-01-16,Missed follow-up,normal,open,SG0754,Simulated
+SA1900,S358,2027-01-21,Missed follow-up,normal,open,SG0754,Simulated
+SA1901,S358,2027-01-24,Pain reported,high,open,SG0753,Simulated
+SA1902,S359,2027-01-02,Missed follow-up,normal,open,SG0755,Simulated
+SA1903,S359,2027-01-09,Missed follow-up,normal,open,SG0755,Simulated
+SA1904,S359,2027-01-14,Missed follow-up,normal,open,SG0755,Simulated
+SA1905,S359,2027-01-17,Pain reported,high,open,SG0756,Simulated
+SA1906,S359,2027-01-17,Frustration,normal,open,SG0757,Simulated
+SA1907,S359,2027-01-25,Missed follow-up,normal,open,SG0755,Simulated
+SA1908,S360,2027-01-04,Pain reported,high,open,SG0758,Simulated
+SA1909,S360,2027-01-04,Distress / escalation,high,open,SG0759,Simulated
+SA1910,S360,2027-01-08,Missed follow-up,normal,open,SG0760,Simulated
+SA1911,S360,2027-01-21,Pain reported,high,open,SG0758,Simulated
+SA1912,S360,2027-01-25,Missed follow-up,normal,open,SG0760,Simulated
+SA1913,S360,2027-01-29,Frustration,normal,open,SG0761,Simulated
+SA1914,S361,2027-01-02,Pain reported,high,open,SG0762,Simulated
+SA1915,S361,2027-01-06,Frustration,normal,open,SG0763,Simulated
+SA1916,S361,2027-01-15,Missed follow-up,normal,open,SG0764,Simulated
+SA1917,S361,2027-01-20,Missed follow-up,normal,open,SG0764,Simulated
+SA1918,S361,2027-01-25,Pain reported,high,open,SG0762,Simulated
+SA1919,S361,2027-01-30,Pain reported,high,open,SG0762,Simulated
+SA1920,S361,2027-01-30,Distress / escalation,high,open,SG0765,Simulated
+SA1921,S362,2027-01-01,Missed follow-up,normal,open,SG0766,Simulated
+SA1922,S362,2027-01-04,Missed follow-up,normal,open,SG0766,Simulated
+SA1923,S362,2027-01-13,Frustration,normal,open,SG0767,Simulated
+SA1924,S362,2027-01-17,Missed follow-up,normal,open,SG0766,Simulated
+SA1925,S362,2027-01-20,Pain reported,high,open,SG0768,Simulated
+SA1926,S362,2027-01-24,Missed follow-up,normal,open,SG0766,Simulated
+SA1927,S362,2027-01-27,Missed follow-up,normal,open,SG0766,Simulated
+SA1928,S362,2027-01-30,Missed follow-up,normal,open,SG0766,Simulated
+SA1929,S363,2027-01-03,Missed follow-up,normal,open,SG0769,Simulated
+SA1930,S363,2027-01-11,Frustration,normal,open,SG0770,Simulated
+SA1931,S363,2027-01-14,Frustration,normal,open,SG0770,Simulated
+SA1932,S363,2027-01-22,Frustration,normal,open,SG0771,Simulated
+SA1933,S363,2027-01-26,Missed follow-up,normal,open,SG0769,Simulated
+SA1934,S363,2027-01-31,Missed follow-up,normal,open,SG0769,Simulated
+SA1935,S364,2027-01-04,Frustration,normal,open,SG0771,Simulated
+SA1936,S364,2027-01-08,Pain reported,high,open,SG0772,Simulated
+SA1937,S364,2027-01-16,Missed follow-up,normal,open,SG0773,Simulated
+SA1938,S364,2027-01-26,Missed follow-up,normal,open,SG0773,Simulated
+SA1939,S365,2027-01-01,Missed follow-up,normal,open,SG0774,Simulated
+SA1940,S365,2027-01-05,Missed follow-up,normal,open,SG0774,Simulated
+SA1941,S365,2027-01-08,Distress / escalation,high,open,SG0775,Simulated
+SA1942,S365,2027-01-25,Missed follow-up,normal,open,SG0774,Simulated
+SA1943,S365,2027-01-28,Missed follow-up,normal,open,SG0774,Simulated
+SA1944,S365,2027-01-31,Missed follow-up,normal,open,SG0774,Simulated
+SA1945,S366,2027-01-04,Pain reported,high,open,SG0776,Simulated
+SA1946,S366,2027-01-15,Pain reported,high,open,SG0777,Simulated
+SA1947,S366,2027-01-27,Frustration,normal,open,SG0777,Simulated
+SA1948,S366,2027-01-31,Missed follow-up,normal,open,SG0778,Simulated
+SA1949,S367,2027-01-04,Missed follow-up,normal,open,SG0779,Simulated
+SA1950,S367,2027-01-16,Missed follow-up,normal,open,SG0779,Simulated
+SA1951,S367,2027-01-20,Missed follow-up,normal,open,SG0779,Simulated
+SA1952,S368,2027-01-01,Missed follow-up,normal,open,SG0780,Simulated
+SA1953,S368,2027-01-05,Missed follow-up,normal,open,SG0780,Simulated
+SA1954,S368,2027-01-16,Missed follow-up,normal,open,SG0780,Simulated
+SA1955,S368,2027-01-24,Pain reported,high,open,SG0781,Simulated
+SA1956,S369,2027-01-01,Missed follow-up,normal,open,SG0782,Simulated
+SA1957,S369,2027-01-04,Pain reported,high,open,SG0783,Simulated
+SA1958,S369,2027-01-04,Distress / escalation,high,open,SG0784,Simulated
+SA1959,S369,2027-01-08,Missed follow-up,normal,open,SG0782,Simulated
+SA1960,S369,2027-01-12,Missed follow-up,normal,open,SG0782,Simulated
+SA1961,S369,2027-01-17,Missed follow-up,normal,open,SG0782,Simulated
+SA1962,S369,2027-01-22,Frustration,normal,open,SG0785,Simulated
+SA1963,S369,2027-01-29,Missed follow-up,normal,open,SG0782,Simulated
+SA1964,S370,2027-01-02,Missed follow-up,normal,open,SG0786,Simulated
+SA1965,S370,2027-01-06,Missed follow-up,normal,open,SG0786,Simulated
+SA1966,S370,2027-01-09,Missed follow-up,normal,open,SG0786,Simulated
+SA1967,S370,2027-01-13,Missed follow-up,normal,open,SG0786,Simulated
+SA1968,S370,2027-01-18,Pain reported,high,open,SG0787,Simulated
+SA1969,S370,2027-01-21,Missed follow-up,normal,open,SG0786,Simulated
+SA1970,S370,2027-01-30,Missed follow-up,normal,open,SG0786,Simulated
+SA1971,S371,2027-01-06,Distress / escalation,high,open,SG0788,Simulated
+SA1972,S371,2027-01-09,Missed follow-up,normal,open,SG0789,Simulated
+SA1973,S371,2027-01-12,Missed follow-up,normal,open,SG0789,Simulated
+SA1974,S371,2027-01-17,Missed follow-up,normal,open,SG0789,Simulated
+SA1975,S372,2027-01-01,Frustration,normal,open,SG0790,Simulated
+SA1976,S372,2027-01-10,Missed follow-up,normal,open,SG0791,Simulated
+SA1977,S372,2027-01-18,Missed follow-up,normal,open,SG0791,Simulated
+SA1978,S372,2027-01-27,Missed follow-up,normal,open,SG0791,Simulated
+SA1979,S372,2027-01-31,Missed follow-up,normal,open,SG0791,Simulated
+SA1980,S373,2027-01-02,Missed follow-up,normal,open,SG0792,Simulated
+SA1981,S373,2027-01-07,Missed follow-up,normal,open,SG0792,Simulated
+SA1982,S373,2027-01-11,Pain reported,high,open,SG0793,Simulated
+SA1983,S373,2027-01-16,Missed follow-up,normal,open,SG0792,Simulated
+SA1984,S373,2027-01-25,Missed follow-up,normal,open,SG0792,Simulated
+SA1985,S373,2027-01-30,Missed follow-up,normal,open,SG0792,Simulated
+SA1986,S374,2027-01-04,Missed follow-up,normal,open,SG0794,Simulated
+SA1987,S374,2027-01-08,Missed follow-up,normal,open,SG0794,Simulated
+SA1988,S374,2027-01-18,Missed follow-up,normal,open,SG0794,Simulated
+SA1989,S374,2027-01-21,Missed follow-up,normal,open,SG0794,Simulated
+SA1990,S375,2027-01-01,Missed follow-up,normal,open,SG0795,Simulated
+SA1991,S375,2027-01-17,Frustration,normal,open,SG0796,Simulated
+SA1992,S375,2027-01-20,Missed follow-up,normal,open,SG0795,Simulated
+SA1993,S375,2027-01-23,Missed follow-up,normal,open,SG0795,Simulated
+SA1994,S375,2027-01-26,Pain reported,high,open,SG0797,Simulated
+SA1995,S375,2027-01-30,Missed follow-up,normal,open,SG0795,Simulated
+SA1996,S376,2027-01-03,Missed follow-up,normal,open,SG0798,Simulated
+SA1997,S376,2027-01-08,Missed follow-up,normal,open,SG0798,Simulated
+SA1998,S376,2027-01-12,Missed follow-up,normal,open,SG0798,Simulated
+SA1999,S376,2027-01-16,Pain reported,high,open,SG0799,Simulated
+SA2000,S376,2027-01-21,Pain reported,high,open,SG0800,Simulated
+SA2001,S377,2027-01-01,Pain reported,high,open,SG0800,Simulated
+SA2002,S377,2027-01-06,Missed follow-up,normal,open,SG0801,Simulated
+SA2003,S377,2027-01-18,Missed follow-up,normal,open,SG0801,Simulated
+SA2004,S377,2027-01-22,Missed follow-up,normal,open,SG0801,Simulated
+SA2005,S377,2027-01-25,Missed follow-up,normal,open,SG0801,Simulated
+SA2006,S377,2027-01-28,Missed follow-up,normal,open,SG0801,Simulated
+SA2007,S378,2027-01-09,Missed follow-up,normal,open,SG0802,Simulated
+SA2008,S378,2027-01-14,Missed follow-up,normal,open,SG0802,Simulated
+SA2009,S378,2027-01-19,Frustration,normal,open,SG0803,Simulated
+SA2010,S378,2027-01-23,Missed follow-up,normal,open,SG0802,Simulated
+SA2011,S378,2027-01-27,Missed follow-up,normal,open,SG0802,Simulated
+SA2012,S378,2027-01-30,Missed follow-up,normal,open,SG0802,Simulated
+SA2013,S379,2027-01-09,Missed follow-up,normal,open,SG0804,Simulated
+SA2014,S379,2027-01-13,Missed follow-up,normal,open,SG0804,Simulated
+SA2015,S379,2027-01-17,Missed follow-up,normal,open,SG0804,Simulated
+SA2016,S379,2027-01-22,Missed follow-up,normal,open,SG0804,Simulated
+SA2017,S379,2027-01-26,Frustration,normal,open,SG0805,Simulated
+SA2018,S379,2027-01-30,Missed follow-up,normal,open,SG0804,Simulated
+SA2019,S380,2027-01-17,Missed follow-up,normal,open,SG0806,Simulated
+SA2020,S380,2027-01-23,Missed follow-up,normal,open,SG0806,Simulated
+SA2021,S381,2027-01-02,Missed follow-up,normal,open,SG0807,Simulated
+SA2022,S381,2027-01-06,Pain reported,high,open,SG0808,Simulated
+SA2023,S381,2027-01-14,Missed follow-up,normal,open,SG0807,Simulated
+SA2024,S381,2027-01-22,Missed follow-up,normal,open,SG0807,Simulated
+SA2025,S381,2027-01-27,Missed follow-up,normal,open,SG0807,Simulated
+SA2026,S382,2027-01-10,Distress / escalation,high,open,SG0809,Simulated
+SA2027,S382,2027-01-18,Missed follow-up,normal,open,SG0810,Simulated
+SA2028,S382,2027-01-22,Missed follow-up,normal,open,SG0810,Simulated
+SA2029,S382,2027-01-27,Missed follow-up,normal,open,SG0810,Simulated
+SA2030,S383,2027-01-05,Missed follow-up,normal,open,SG0811,Simulated
+SA2031,S383,2027-01-10,Missed follow-up,normal,open,SG0811,Simulated
+SA2032,S383,2027-01-14,Missed follow-up,normal,open,SG0811,Simulated
+SA2033,S383,2027-01-19,Missed follow-up,normal,open,SG0811,Simulated
+SA2034,S384,2027-01-01,Missed follow-up,normal,open,SG0812,Simulated
+SA2035,S384,2027-01-17,Missed follow-up,normal,open,SG0812,Simulated
+SA2036,S384,2027-01-20,Missed follow-up,normal,open,SG0812,Simulated
+SA2037,S385,2027-01-01,Pain reported,high,open,SG0813,Simulated
+SA2038,S385,2027-01-04,Pain reported,high,open,SG0813,Simulated
+SA2039,S385,2027-01-08,Missed follow-up,normal,open,SG0814,Simulated
+SA2040,S385,2027-01-15,Pain reported,high,open,SG0815,Simulated
+SA2041,S385,2027-01-25,Missed follow-up,normal,open,SG0814,Simulated
+SA2042,S386,2027-01-03,Missed follow-up,normal,open,SG0815,Simulated
+SA2043,S386,2027-01-12,Missed follow-up,normal,open,SG0815,Simulated
+SA2044,S386,2027-01-16,Missed follow-up,normal,open,SG0815,Simulated
+SA2045,S386,2027-01-20,Pain reported,high,open,SG0816,Simulated
+SA2046,S386,2027-01-27,Pain reported,high,open,SG0817,Simulated
+SA2047,S386,2027-01-27,Distress / escalation,high,open,SG0817,Simulated
+SA2048,S386,2027-01-30,Missed follow-up,normal,open,SG0815,Simulated
+SA2049,S387,2027-01-03,Missed follow-up,normal,open,SG0818,Simulated
+SA2050,S387,2027-01-09,Missed follow-up,normal,open,SG0818,Simulated
+SA2051,S387,2027-01-12,Pain reported,high,open,SG0819,Simulated
+SA2052,S387,2027-01-21,Pain reported,high,open,SG0819,Simulated
+SA2053,S387,2027-01-30,Missed follow-up,normal,open,SG0818,Simulated
+SA2054,S388,2027-01-08,Missed follow-up,normal,open,SG0820,Simulated
+SA2055,S388,2027-01-12,Missed follow-up,normal,open,SG0820,Simulated
+SA2056,S388,2027-01-16,Frustration,normal,open,SG0821,Simulated
+SA2057,S388,2027-01-20,Missed follow-up,normal,open,SG0820,Simulated
+SA2058,S388,2027-01-25,Missed follow-up,normal,open,SG0820,Simulated
+SA2059,S389,2027-01-02,Distress / escalation,high,open,SG0822,Simulated
+SA2060,S389,2027-01-07,Missed follow-up,normal,open,SG0823,Simulated
+SA2061,S389,2027-01-10,Distress / escalation,high,open,SG0824,Simulated
+SA2062,S389,2027-01-17,Missed follow-up,normal,open,SG0823,Simulated
+SA2063,S389,2027-01-25,Missed follow-up,normal,open,SG0823,Simulated
+SA2064,S389,2027-01-28,Frustration,normal,open,SG0824,Simulated
+SA2065,S389,2027-01-31,Missed follow-up,normal,open,SG0823,Simulated
+SA2066,S390,2027-01-04,Missed follow-up,normal,open,SG0825,Simulated
+SA2067,S390,2027-01-11,Missed follow-up,normal,open,SG0825,Simulated
+SA2068,S390,2027-01-20,Frustration,normal,open,SG0826,Simulated
+SA2069,S390,2027-01-24,Missed follow-up,normal,open,SG0825,Simulated
+SA2070,S391,2027-01-02,Pain reported,high,open,SG0827,Simulated
+SA2071,S391,2027-01-02,Distress / escalation,high,open,SG0828,Simulated
+SA2072,S391,2027-01-06,Missed follow-up,normal,open,SG0829,Simulated
+SA2073,S391,2027-01-09,Pain reported,high,open,SG0830,Simulated
+SA2074,S391,2027-01-17,Pain reported,high,open,SG0830,Simulated
+SA2075,S391,2027-01-17,Frustration,normal,open,SG0830,Simulated
+SA2076,S391,2027-01-23,Missed follow-up,normal,open,SG0829,Simulated
+SA2077,S392,2027-01-02,Missed follow-up,normal,open,SG0831,Simulated
+SA2078,S392,2027-01-09,Missed follow-up,normal,open,SG0831,Simulated
+SA2079,S392,2027-01-16,Missed follow-up,normal,open,SG0831,Simulated
+SA2080,S393,2027-01-04,Missed follow-up,normal,open,SG0832,Simulated
+SA2081,S393,2027-01-09,Missed follow-up,normal,open,SG0832,Simulated
+SA2082,S393,2027-01-15,Frustration,normal,open,SG0833,Simulated
+SA2083,S393,2027-01-18,Missed follow-up,normal,open,SG0832,Simulated
+SA2084,S393,2027-01-25,Missed follow-up,normal,open,SG0832,Simulated
+SA2085,S393,2027-01-30,Pain reported,high,open,SG0834,Simulated
+SA2086,S394,2027-01-04,Missed follow-up,normal,open,SG0835,Simulated
+SA2087,S394,2027-01-07,Missed follow-up,normal,open,SG0835,Simulated
+SA2088,S394,2027-01-11,Frustration,normal,open,SG0836,Simulated
+SA2089,S394,2027-01-17,Pain reported,high,open,SG0837,Simulated
+SA2090,S394,2027-01-21,Missed follow-up,normal,open,SG0835,Simulated
+SA2091,S394,2027-01-28,Frustration,normal,open,SG0838,Simulated
+SA2092,S394,2027-01-31,Missed follow-up,normal,open,SG0835,Simulated
+SA2093,S395,2027-01-03,Pain reported,high,open,SG0838,Simulated
+SA2094,S395,2027-01-19,Distress / escalation,high,open,SG0839,Simulated
+SA2095,S395,2027-01-27,Missed follow-up,normal,open,SG0840,Simulated
+SA2096,S395,2027-01-30,Missed follow-up,normal,open,SG0840,Simulated
+SA2097,S396,2027-01-02,Missed follow-up,normal,open,SG0841,Simulated
+SA2098,S396,2027-01-05,Pain reported,high,open,SG0842,Simulated
+SA2099,S396,2027-01-10,Missed follow-up,normal,open,SG0841,Simulated
+SA2100,S396,2027-01-15,Missed follow-up,normal,open,SG0841,Simulated
+SA2101,S396,2027-01-19,Missed follow-up,normal,open,SG0841,Simulated
+SA2102,S396,2027-01-27,Missed follow-up,normal,open,SG0841,Simulated
+SA2103,S396,2027-01-30,Missed follow-up,normal,open,SG0841,Simulated
+SA2104,S397,2027-01-05,Missed follow-up,normal,open,SG0843,Simulated
+SA2105,S397,2027-01-12,Missed follow-up,normal,open,SG0843,Simulated
+SA2106,S397,2027-01-21,Pain reported,high,open,SG0844,Simulated
+SA2107,S397,2027-01-24,Frustration,normal,open,SG0845,Simulated
+SA2108,S397,2027-01-28,Pain reported,high,open,SG0844,Simulated
+SA2109,S397,2027-01-28,Frustration,normal,open,SG0845,Simulated
+SA2110,S398,2027-01-07,Pain reported,high,open,SG0846,Simulated
+SA2111,S398,2027-01-07,Distress / escalation,high,open,SG0847,Simulated
+SA2112,S398,2027-01-10,Missed follow-up,normal,open,SG0848,Simulated
+SA2113,S398,2027-01-14,Pain reported,high,open,SG0846,Simulated
+SA2114,S398,2027-01-14,Frustration,normal,open,SG0849,Simulated
+SA2115,S398,2027-01-19,Missed follow-up,normal,open,SG0848,Simulated
+SA2116,S398,2027-01-29,Missed follow-up,normal,open,SG0848,Simulated
+SA2117,S399,2027-01-09,Missed follow-up,normal,open,SG0850,Simulated
+SA2118,S399,2027-01-13,Missed follow-up,normal,open,SG0850,Simulated
+SA2119,S399,2027-01-17,Missed follow-up,normal,open,SG0850,Simulated
+SA2120,S399,2027-01-21,Missed follow-up,normal,open,SG0850,Simulated
+SA2121,S399,2027-01-31,Missed follow-up,normal,open,SG0850,Simulated
+SA2122,S400,2027-01-01,Missed follow-up,normal,open,SG0851,Simulated
+SA2123,S400,2027-01-18,Frustration,normal,open,SG0852,Simulated
+SA2124,S400,2027-01-31,Missed follow-up,normal,open,SG0851,Simulated

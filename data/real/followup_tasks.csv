@@ -1,0 +1,30 @@
+task_key,patient_key,status,max_attempts,attempts_used,last_outcome,scheduled_date,created_at,completed_at,reached_patient
+T15,P01,needs_review,3,3,silent_or_voicemail,2026-10-27,2026-10-27 01:40:56,,0
+T16,P01,needs_review,3,3,no_answer,2026-10-27,2026-10-27 01:47:49,,0
+T17,P01,completed,3,1,resolved,2026-10-27,2026-10-27 02:16:44,2026-10-27 02:19:20,1
+T19,P01,needs_review,3,3,no_answer,2026-10-27,2026-10-27 02:46:29,,0
+T20,P01,completed,3,1,resolved,2026-10-27,2026-10-27 02:56:42,2026-10-27 02:58:34,1
+T21,P01,needs_review,3,3,no_answer,2026-10-27,2026-10-27 19:42:33,,0
+T22,P01,needs_review,3,3,no_answer,2026-10-27,2026-10-27 20:08:22,,0
+T23,P01,needs_review,3,3,no_answer,2026-10-27,2026-10-27 21:53:32,,0
+T24,P01,needs_review,2,2,silent_or_voicemail,2026-11-01,2026-11-01 10:06:36,,0
+T25,P01,needs_review,2,2,no_answer,2026-11-01,2026-11-01 10:27:04,,0
+T28,P03,needs_review,3,3,no_answer,2026-11-25,2026-11-25 02:50:08,,0
+T29,P03,needs_review,2,2,no_answer,2026-11-25,2026-11-24 23:29:19,,0
+T42,P01,scheduled,3,0,not run yet,2026-11-25,2026-11-25 09:21:03,,0
+T43,P15,scheduled,2,0,not run yet,2026-11-25,2026-11-25 01:27:16,,0
+T30,P03,needs_review,2,2,silent_or_voicemail,2026-11-25,2026-11-25 00:29:50,,0
+T44,P15,scheduled,2,0,not run yet,2026-11-26,2026-11-25 01:27:16,,0
+T31,P03,needs_review,2,2,no_answer,2026-11-26,2026-11-25 00:29:51,,0
+T45,P15,scheduled,2,0,not run yet,2026-11-26,2026-11-25 22:53:45,,0
+T46,P15,scheduled,2,0,not run yet,2026-11-26,2026-11-25 23:36:46,,0
+T32,P03,needs_review,2,2,no_answer,2026-11-27,2026-11-26 16:05:35,,0
+T34,P16,needs_review,2,2,line_busy,2026-12-05,2026-12-05 05:19:08,,0
+T35,P16,needs_review,2,2,line_busy,2026-12-05,2026-12-04 16:20:12,,0
+T33,P16,needs_review,2,2,silent_or_voicemail,2026-12-05,2026-12-05 05:35:11,,0
+T36,P16,needs_review,2,2,no_answer,2026-12-05,2026-12-04 12:07:11,,0
+T37,P16,needs_review,2,2,no_answer,2026-12-06,2026-12-05 05:35:12,,0
+T38,P16,needs_review,2,2,no_answer,2026-12-06,2026-12-05 05:19:09,,0
+T39,P16,needs_review,2,2,no_answer,2026-12-06,2026-12-05 03:12:43,,0
+T40,P16,needs_review,2,2,no_answer,2026-12-07,2026-12-06 16:40:47,,0
+T41,P16,needs_review,2,2,no_answer,2026-12-07,2026-12-05 03:12:43,,0

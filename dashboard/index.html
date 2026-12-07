@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOXERA Operations Analytics</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f27; --muted:#5d6673; --line:#e3e6eb; --blue:#2F5BD3; --grey:#A3ACB9; --orange:#D9480F; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:22px 28px 6px; display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; justify-content:space-between; }
+  h1 { font-size:20px; margin:0; } .lede { color:var(--muted); font-size:13px; margin:4px 0 0; max-width:720px; }
+  .toggle { display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--card); }
+  .toggle button { border:0; background:none; padding:8px 14px; font-size:13px; cursor:pointer; color:var(--muted); }
+  .toggle button.on { background:var(--blue); color:#fff; }
+  .banner { margin:10px 28px 0; padding:8px 12px; border-radius:8px; font-size:12.5px; }
+  .banner.real { background:#eaf0fd; color:#1f3f99; } .banner.sim { background:#fff1e6; color:#8a2f05; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; padding:16px 28px 0; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .kpi .l { font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .kpi .v { font-size:26px; font-weight:700; margin-top:4px; } .kpi .s { font-size:12px; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(380px,1fr)); gap:14px; padding:14px 28px 28px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card h2 { font-size:14px; margin:0 0 2px; } .card p { font-size:12px; color:var(--muted); margin:0 0 8px; }
+  .chart { position:relative; height:240px; }
+  footer { padding:0 28px 24px; font-size:11.5px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>VOXERA Operations Analytics</h1>
+    <p class="lede">Is the AI follow-up operation reaching patients, and is the care team's alert queue showing what matters?</p>
+  </div>
+  <div class="toggle" role="tablist">
+    <button id="bReal" class="on" onclick="show('real')">Real data (Oct–Dec 2026)</button>
+    <button id="bSim" onclick="show('sim')">Simulated month (Jan 2027)</button>
+  </div>
+</header>
+<div id="banner" class="banner"></div>
+<section class="kpis" id="kpis"></section>
+<section class="grid">
+  <div class="card"><h2>Alerts vs distinct problems</h2><p>Repeats of the same patient's issue inflate the queue.</p><div class="chart"><canvas id="cCat"></canvas></div></div>
+  <div class="card"><h2>Connection rate by attempt</h2><p>Same-day retries rarely reach the patient.</p><div class="chart"><canvas id="cAtt"></canvas></div></div>
+  <div class="card"><h2>Call outcomes</h2><p>What happened on every call placed.</p><div class="chart"><canvas id="cOut"></canvas></div></div>
+  <div class="card" id="trendCard"><h2>Daily connection rate</h2><p>Share of calls that became a conversation, per day.</p><div class="chart"><canvas id="cTrend"></canvas></div></div>
+</section>
+<footer>Real data is anonymised (no names, numbers or call content) and small, because it was collected while VOXERA was being built and tested. The simulated month is generated from the real rates and is not real patient data.</footer>
+<script>
+const DATA = {"real": {"kpis": [{"label": "Open alerts", "value": "54", "sub": "only 18 distinct problems"}, {"label": "Alert repeats", "value": "67%", "sub": "same patient, same issue"}, {"label": "1st-call connect rate", "value": "46%", "sub": "vs 8% on the 3rd try"}, {"label": "Follow-ups that reached patient", "value": "2 / 29", "sub": "7% of scheduled follow-ups"}, {"label": "Reminder calls reached", "value": "0 / 17", "sub": "appointment reminders"}, {"label": "Duplicate bookings", "value": "5", "sub": "42% of AI-booked slots"}], "categories": {"labels": ["Missed follow-up", "Pain reported", "Frustration", "Distress / escalation", "Other", "Setup issue"], "alerts": [18, 17, 8, 6, 3, 2], "problems": [6, 5, 2, 2, 2, 1]}, "attempts": {"labels": ["Attempt 1", "Attempt 2", "Attempt 3"], "rates": [46.3, 13.3, 7.7], "counts": [41, 30, 13]}, "outcomes": {"labels": ["Conversation", "Failed to connect", "Picked up < 10 s", "Never completed"], "values": [65, 56, 46, 18]}, "trend": null}, "sim": {"kpis": [{"label": "Alerts raised", "value": "2124", "sub": "only 852 distinct problems"}, {"label": "Alert repeats", "value": "60%", "sub": "same patient, same issue"}, {"label": "1st-call connect rate", "value": "40%", "sub": "vs 7% on the 3rd try"}, {"label": "Follow-ups that reached patient", "value": "1601 / 3133", "sub": "51% of scheduled follow-ups"}, {"label": "Reminder calls reached", "value": "150 / 314", "sub": "appointment reminders"}, {"label": "Duplicate bookings", "value": "95", "sub": "30% of AI-booked slots"}], "categories": {"labels": ["Missed follow-up", "Pain reported", "Frustration", "Distress / escalation"], "alerts": [1532, 318, 158, 116], "problems": [398, 249, 141, 111]}, "attempts": {"labels": ["Attempt 1", "Attempt 2", "Attempt 3"], "rates": [40.3, 11.8, 7.1], "counts": [3133, 1870, 1649]}, "outcomes": {"labels": ["No answer", "Conversation", "Busy", "Voicemail"], "values": [2493, 1601, 1286, 1272]}, "trend": {"labels": ["01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-08", "01-09", "01-10", "01-11", "01-12", "01-13", "01-14", "01-15", "01-16", "01-17", "01-18", "01-19", "01-20", "01-21", "01-22", "01-23", "01-24", "01-25", "01-26", "01-27", "01-28", "01-29", "01-30", "01-31"], "values": [18.9, 28.8, 21.7, 27.7, 26.5, 22.9, 30.2, 23.7, 19.2, 24.3, 25.7, 18.6, 25.1, 29.9, 23.1, 29.2, 26.3, 20.9, 19.2, 26.1, 27.3, 25.8, 22.8, 29.0, 21.9, 16.8, 24.7, 26.0, 25.8, 16.9, 23.8]}}};
+const C = { blue:'#2F5BD3', grey:'#A3ACB9', orange:'#D9480F' };
+Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+Chart.defaults.color = '#5d6673';
+const charts = {};
+function bar(id, labels, sets, opts={}) {
+  charts[id]?.destroy();
+  charts[id] = new Chart(document.getElementById(id), { type: opts.line ? 'line' : 'bar',
+    data: { labels, datasets: sets.map(s => ({ borderRadius: 4, borderWidth: opts.line ? 2 : 0, pointRadius: opts.line ? 2 : 0, tension: .25, ...s })) },
+    options: { maintainAspectRatio:false, indexAxis: opts.horizontal ? 'y' : 'x', interaction:{ mode:'index', intersect:false },
+      plugins:{ legend:{ display: sets.length > 1, position:'bottom', labels:{ boxWidth:12 } },
+        tooltip:{ callbacks:{ label: c => `${c.dataset.label}: ${c.formattedValue}${opts.pct ? '%' : ''}` } } },
+      scales:{ x:{ grid:{ display: !!opts.horizontal, color:'#eef0f3' }, beginAtZero:true, ...(opts.pct && !opts.horizontal ? {} : {}) },
+               y:{ grid:{ display: !opts.horizontal, color:'#eef0f3' }, beginAtZero:true, ...(opts.pct ? { max: opts.max || 100, ticks:{ callback:v => v + '%' } } : {}) } } } });
+}
+function show(which) {
+  const d = DATA[which];
+  document.getElementById('bReal').classList.toggle('on', which === 'real');
+  document.getElementById('bSim').classList.toggle('on', which === 'sim');
+  const b = document.getElementById('banner');
+  b.className = 'banner ' + which;
+  b.textContent = which === 'real'
+    ? 'Real, anonymised VOXERA data: 185 calls, 182 alerts, 29 follow-ups, 12 AI-booked appointments (test-call alerts excluded from the alert figures).'
+    : 'SIMULATED DATA: one month for a 400-patient hospital, generated from the rates measured in the real data. Not real patients.';
+  document.getElementById('kpis').innerHTML = d.kpis.map(k => `<div class="kpi"><div class="l">${k.label}</div><div class="v">${k.value}</div><div class="s">${k.sub}</div></div>`).join('');
+  bar('cCat', d.categories.labels, [{ label:'Alerts', data:d.categories.alerts, backgroundColor:C.grey }, { label:'Distinct problems', data:d.categories.problems, backgroundColor:C.blue }], { horizontal:true });
+  bar('cAtt', d.attempts.labels, [{ label:'Connected', data:d.attempts.rates, backgroundColor:[C.blue, C.grey, C.grey] }], { pct:true, max:60 });
+  bar('cOut', d.outcomes.labels, [{ label:'Calls', data:d.outcomes.values, backgroundColor:C.blue }], { horizontal:true });
+  const tc = document.getElementById('trendCard');
+  if (d.trend) { tc.style.display = ''; bar('cTrend', d.trend.labels, [{ label:'Connected', data:d.trend.values, borderColor:C.blue, backgroundColor:C.blue }], { line:true, pct:true, max:60 }); }
+  else { tc.style.display = 'none'; }
+}
+show('real');
+</script>
+</body>
+</html>

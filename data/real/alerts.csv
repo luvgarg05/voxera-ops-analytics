@@ -1,0 +1,183 @@
+alert_key,patient_key,created_at,date,source,category,priority,status,is_test_call,resolved_at,hours_to_resolve,problem_group
+AL001,P18,2026-10-14 04:38:54,2026-10-14,Scheduler,Setup issue,normal,open,0,,,G001
+AL002,P17,2026-10-14 04:40:52,2026-10-14,Live call (legacy),Frustration,high,open,0,,,G002
+AL003,P18,2026-10-14 04:47:26,2026-10-14,Scheduler,Setup issue,normal,open,0,,,G001
+AL004,P17,2026-10-14 04:48:19,2026-10-14,Live call (legacy),Frustration,high,resolved,0,2026-10-14 07:45:11,2.9,G002
+AL005,P17,2026-10-14 04:50:27,2026-10-14,Scheduler,Missed follow-up,normal,resolved,0,2026-10-14 07:45:06,2.9,G003
+AL006,P18,2026-10-14 04:50:54,2026-10-14,Scheduler,Setup issue,normal,resolved,0,2026-10-14 07:45:03,2.9,G001
+AL007,P18,2026-10-14 06:03:55,2026-10-14,Scheduler,Setup issue,normal,resolved,0,2026-10-14 07:43:02,1.7,G001
+AL008,P18,2026-10-14 06:16:25,2026-10-14,Scheduler,Setup issue,normal,resolved,0,2026-10-14 07:43:01,1.4,G001
+AL009,P17,2026-10-14 07:05:24,2026-10-14,Scheduler,Missed follow-up,normal,resolved,0,2026-10-14 07:43:01,0.6,G003
+AL010,P18,2026-10-14 07:47:59,2026-10-14,Live call (legacy),Frustration,high,resolved,0,2026-10-14 08:35:45,0.8,G004
+AL011,P18,2026-10-14 08:33:28,2026-10-14,Scheduler,Other,normal,resolved,0,2026-10-14 08:35:40,0.0,G005
+AL012,P17,2026-10-14 08:38:00,2026-10-14,Scheduler,Missed follow-up,normal,open,0,,,G003
+AL013,P17,2026-10-26 21:38:27,2026-10-26,Scheduler,Other,normal,open,0,,,G006
+AL014,P18,2026-10-26 21:38:28,2026-10-26,Scheduler,Other,normal,open,0,,,G007
+AL015,P18,2026-10-26 21:38:28,2026-10-26,Scheduler,Other,normal,open,0,,,G007
+AL016,P17,2026-10-26 22:03:20,2026-10-26,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:18,5.1,G008
+AL017,P18,2026-10-26 22:07:22,2026-10-26,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:16,5.1,G005
+AL018,P18,2026-10-26 22:09:32,2026-10-26,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:15,5.0,G005
+AL019,P18,2026-10-26 22:42:35,2026-10-26,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:13,4.5,G005
+AL020,P18,2026-10-27 00:21:31,2026-10-27,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:12,2.8,G005
+AL021,P18,2026-10-27 00:28:18,2026-10-27,Scheduler,Other,normal,resolved,0,2026-10-27 03:12:09,2.7,G005
+AL022,P17,2026-10-27 01:16:34,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G009
+AL023,P01,2026-10-27 01:45:19,2026-10-27,Scheduler,Missed follow-up,normal,resolved,0,2026-10-27 03:12:04,1.4,G010
+AL024,P01,2026-10-27 01:55:48,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL025,P17,2026-10-27 02:30:14,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G009
+AL026,P01,2026-10-27 02:51:12,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL027,P01,2026-10-27 19:50:41,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL028,P01,2026-10-27 20:09:51,2026-10-27,Live call (legacy),Distress / escalation,high,open,0,,,G011
+AL029,P01,2026-10-27 20:10:38,2026-10-27,Live call (legacy),Distress / escalation,high,open,0,,,G011
+AL030,P01,2026-10-27 20:11:17,2026-10-27,Live call (legacy),Frustration,high,open,0,,,G012
+AL031,P01,2026-10-27 20:15:25,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL032,P01,2026-10-27 21:56:33,2026-10-27,Live call (legacy),Distress / escalation,high,open,0,,,G011
+AL033,P01,2026-10-27 21:58:03,2026-10-27,Live call (legacy),Frustration,high,open,0,,,G012
+AL034,P01,2026-10-27 21:58:33,2026-10-27,Live call (legacy),Frustration,high,open,0,,,G012
+AL035,P01,2026-10-27 21:58:36,2026-10-27,Live call (legacy),Frustration,high,open,0,,,G012
+AL036,P01,2026-10-27 22:03:03,2026-10-27,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL037,P17,2026-10-27 23:25:28,2026-10-27,Live call (legacy),Frustration,high,open,0,,,G002
+AL038,P01,2026-11-01 10:26:23,2026-11-01,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL039,P01,2026-11-01 10:29:45,2026-11-01,Live call (legacy),Frustration,high,open,0,,,G012
+AL040,P01,2026-11-01 10:29:52,2026-11-01,Live call (legacy),Distress / escalation,high,open,0,,,G011
+AL041,P01,2026-11-01 10:30:25,2026-11-01,Live call (legacy),Distress / escalation,high,open,0,,,G011
+AL042,P01,2026-11-01 10:30:40,2026-11-01,Live call (legacy),Frustration,high,open,0,,,G012
+AL043,P01,2026-11-01 10:33:10,2026-11-01,Scheduler,Missed follow-up,normal,open,0,,,G010
+AL044,Unknown,2026-11-05 17:33:41,2026-11-05,Live call (legacy),Frustration,high,open,1,,,G013
+AL045,Unknown,2026-11-05 17:34:12,2026-11-05,Live call (legacy),Frustration,high,open,1,,,G013
+AL046,Unknown,2026-11-05 17:34:31,2026-11-05,Live call (legacy),Frustration,high,open,1,,,G013
+AL047,Unknown,2026-11-05 21:51:23,2026-11-05,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL048,Unknown,2026-11-05 22:28:06,2026-11-05,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL049,Unknown,2026-11-05 22:30:53,2026-11-05,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL050,Unknown,2026-11-05 22:31:29,2026-11-05,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL051,P19,2026-11-11 18:20:18,2026-11-11,Scheduler,Missed follow-up,normal,open,0,,,G015
+AL052,P19,2026-11-12 16:20:17,2026-11-12,Scheduler,Missed follow-up,normal,open,0,,,G015
+AL053,Unknown,2026-11-20 18:55:45,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL054,Unknown,2026-11-20 18:57:47,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL055,Unknown,2026-11-20 19:00:12,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL056,Unknown,2026-11-20 19:02:16,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL057,Unknown,2026-11-20 19:03:57,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL058,Unknown,2026-11-20 19:06:48,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL059,Unknown,2026-11-20 19:10:32,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL060,Unknown,2026-11-20 19:12:26,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL061,Unknown,2026-11-20 19:21:05,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL062,Unknown,2026-11-20 19:21:33,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL063,Unknown,2026-11-20 19:29:58,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL064,Unknown,2026-11-20 19:36:00,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL065,Unknown,2026-11-20 19:36:39,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL066,Unknown,2026-11-20 19:38:24,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL067,Unknown,2026-11-20 19:43:30,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL068,Unknown,2026-11-20 19:46:23,2026-11-20,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL069,Unknown,2026-11-23 01:07:01,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL070,Unknown,2026-11-23 01:27:05,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL071,Unknown,2026-11-23 01:34:03,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL072,Unknown,2026-11-23 02:08:35,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL073,Unknown,2026-11-23 02:15:05,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL074,Unknown,2026-11-23 15:50:42,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL075,Unknown,2026-11-23 15:55:10,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL076,Unknown,2026-11-23 15:58:00,2026-11-23,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL077,Unknown,2026-11-24 20:06:32,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL078,Unknown,2026-11-24 20:17:27,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL079,Unknown,2026-11-24 22:32:25,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL080,Unknown,2026-11-24 22:38:35,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL081,P03,2026-11-24 22:49:28,2026-11-24,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,292.0,G016
+AL082,P03,2026-11-24 22:50:25,2026-11-24,Live call (legacy),Frustration,high,open,1,,,G017
+AL083,P03,2026-11-24 23:27:19,2026-11-24,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,291.4,G016
+AL084,P20,2026-11-24 23:42:32,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G018
+AL085,P21,2026-11-24 23:43:13,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G019
+AL086,P22,2026-11-24 23:43:37,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G020
+AL087,P23,2026-11-24 23:44:02,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G021
+AL088,P24,2026-11-24 23:44:27,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G022
+AL089,P25,2026-11-24 23:45:11,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G023
+AL090,P26,2026-11-24 23:45:51,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G024
+AL091,P27,2026-11-24 23:46:25,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G025
+AL092,P28,2026-11-24 23:47:08,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G026
+AL093,P29,2026-11-24 23:47:31,2026-11-24,Live call (legacy),Distress / escalation,high,open,1,,,G027
+AL094,P30,2026-11-25 00:06:38,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G028
+AL095,P31,2026-11-25 00:06:55,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G029
+AL096,P32,2026-11-25 00:07:22,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G030
+AL097,P33,2026-11-25 00:07:37,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G031
+AL098,P34,2026-11-25 00:07:50,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G032
+AL099,P35,2026-11-25 00:21:39,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G033
+AL100,P03,2026-11-25 00:23:41,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,290.4,G016
+AL101,P03,2026-11-25 00:25:11,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,290.4,G016
+AL102,P03,2026-11-25 01:46:08,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,0,2026-12-07 02:49:05,289.0,G016
+AL103,P03,2026-11-25 01:46:41,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,0,2026-11-26 16:06:16,38.3,G016
+AL104,P03,2026-11-25 01:51:24,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,289.0,G016
+AL105,P03,2026-11-25 01:56:10,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.9,G016
+AL106,Unknown,2026-11-25 01:58:20,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL107,P03,2026-11-25 02:01:26,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.8,G016
+AL108,Unknown,2026-11-25 02:01:43,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G014
+AL109,P03,2026-11-25 02:03:38,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.8,G016
+AL110,P15,2026-11-25 02:05:00,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G034
+AL111,P15,2026-11-25 02:05:25,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G034
+AL112,P15,2026-11-25 02:05:30,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G034
+AL113,P15,2026-11-25 02:05:49,2026-11-25,Live call (legacy),Frustration,high,open,1,,,G035
+AL114,P15,2026-11-25 02:05:52,2026-11-25,Live call (legacy),Frustration,high,open,1,,,G035
+AL115,P03,2026-11-25 02:06:17,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.7,G016
+AL116,P03,2026-11-25 02:08:48,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.7,G016
+AL117,P03,2026-11-25 02:11:26,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.6,G016
+AL118,P03,2026-11-25 02:15:31,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.6,G016
+AL119,P03,2026-11-25 02:18:12,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:05,288.5,G016
+AL120,P03,2026-11-25 02:51:38,2026-11-25,Live call (legacy),Distress / escalation,high,resolved,0,2026-11-26 16:06:06,37.2,G016
+AL121,P03,2026-11-25 04:04:54,2026-11-25,Live call (legacy),Pain reported,high,open,1,,,G036
+AL122,P03,2026-11-25 04:04:54,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G037
+AL123,P03,2026-11-25 04:06:05,2026-11-25,Live call (legacy),Pain reported,high,open,1,,,G036
+AL124,P03,2026-11-25 04:07:12,2026-11-25,Live call (legacy),Pain reported,high,open,1,,,G036
+AL125,P03,2026-11-25 04:07:12,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G037
+AL126,P03,2026-11-25 04:20:40,2026-11-25,Scheduler,Missed follow-up,normal,open,0,,,G038
+AL127,P03,2026-11-25 07:50:40,2026-11-25,Scheduler,Missed follow-up,normal,open,0,,,G038
+AL128,Unknown,2026-11-25 08:56:28,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G039
+AL129,Unknown,2026-11-25 08:57:11,2026-11-25,Live call (legacy),Distress / escalation,high,open,1,,,G039
+AL130,P03,2026-11-25 10:50:36,2026-11-25,Scheduler,Missed follow-up,normal,open,0,,,G038
+AL131,P15,2026-11-25 22:51:18,2026-11-25,Live call,Pain reported,normal,open,1,,,G040
+AL132,P15,2026-11-25 23:35:20,2026-11-25,Live call,Pain reported,normal,open,1,,,G040
+AL133,P03,2026-11-26 09:05:39,2026-11-26,Scheduler,Missed follow-up,normal,open,0,,,G038
+AL134,P03,2026-11-26 16:03:13,2026-11-26,Live call,Pain reported,low,open,0,,,G036
+AL135,P03,2026-11-27 10:50:43,2026-11-27,Scheduler,Missed follow-up,normal,open,0,,,G038
+AL136,P15,2026-11-27 19:00:30,2026-11-27,Live call,Pain reported,normal,open,1,,,G040
+AL137,P16,2026-12-03 10:42:57,2026-12-03,Live call,Pain reported,normal,resolved,1,2026-12-07 02:48:58,88.1,G041
+AL138,Unknown,2026-12-03 10:44:41,2026-12-03,Live call,Pain reported,normal,open,1,,,G013
+AL139,P16,2026-12-03 11:02:08,2026-12-03,Live call,Distress / escalation,low,resolved,1,2026-12-07 02:49:02,87.8,G042
+AL140,P16,2026-12-04 02:38:38,2026-12-04,Live call (legacy),Pain reported,high,resolved,1,2026-12-07 02:48:58,72.2,G041
+AL141,Unknown,2026-12-04 02:45:21,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL142,Unknown,2026-12-04 02:46:33,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL143,Unknown,2026-12-04 02:47:48,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL144,Unknown,2026-12-04 02:48:59,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL145,Unknown,2026-12-04 02:50:17,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL146,Unknown,2026-12-04 02:51:30,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL147,Unknown,2026-12-04 03:13:19,2026-12-04,Live call,Pain reported,low,open,0,,,G043
+AL148,Unknown,2026-12-04 03:14:44,2026-12-04,Live call,Pain reported,low,open,0,,,G043
+AL149,Unknown,2026-12-04 03:16:05,2026-12-04,Live call,Pain reported,low,open,0,,,G043
+AL150,Unknown,2026-12-04 03:17:19,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL151,Unknown,2026-12-04 03:21:18,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL152,Unknown,2026-12-04 03:22:30,2026-12-04,Live call,Pain reported,normal,open,0,,,G043
+AL153,Unknown,2026-12-04 03:24:32,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL154,Unknown,2026-12-04 03:25:56,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL155,Unknown,2026-12-04 03:36:09,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL156,Unknown,2026-12-04 03:37:19,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL157,Unknown,2026-12-04 03:39:05,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL158,Unknown,2026-12-04 03:40:18,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL159,Unknown,2026-12-04 03:49:26,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL160,Unknown,2026-12-04 03:50:40,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL161,Unknown,2026-12-04 03:52:39,2026-12-04,Live call,Pain reported,low,open,1,,,G043
+AL162,Unknown,2026-12-04 03:53:53,2026-12-04,Live call,Pain reported,normal,open,0,,,G013
+AL163,P16,2026-12-04 04:42:41,2026-12-04,Live call,Frustration,low,resolved,1,2026-12-07 02:48:59,70.1,G044
+AL164,P16,2026-12-04 04:44:59,2026-12-04,Live call (legacy),Pain reported,high,resolved,1,2026-12-07 02:48:58,70.1,G041
+AL165,P16,2026-12-04 12:05:19,2026-12-04,Live call (legacy),Pain reported,high,resolved,1,2026-12-07 02:48:58,62.7,G041
+AL166,P16,2026-12-04 12:05:34,2026-12-04,Live call (legacy),Distress / escalation,high,resolved,1,2026-12-07 02:49:02,62.7,G042
+AL167,P03,2026-12-04 12:11:52,2026-12-04,Live call,Pain reported,normal,open,0,,,G036
+AL168,P16,2026-12-04 14:21:06,2026-12-04,Live call (legacy),Pain reported,high,resolved,1,2026-12-07 02:48:58,60.5,G041
+AL169,P16,2026-12-04 15:12:42,2026-12-04,Live call (legacy),Frustration,high,resolved,1,2026-12-07 02:48:59,59.6,G044
+AL170,P16,2026-12-04 15:13:48,2026-12-04,Live call (legacy),Frustration,high,resolved,1,2026-12-07 02:48:59,59.6,G044
+AL171,P16,2026-12-04 15:13:52,2026-12-04,Live call (legacy),Frustration,high,resolved,1,2026-12-07 02:48:59,59.6,G044
+AL172,P16,2026-12-04 15:50:18,2026-12-04,Live call (legacy),Pain reported,high,resolved,1,2026-12-07 02:48:58,59.0,G041
+AL173,P16,2026-12-05 03:11:52,2026-12-05,Live call (legacy),Fear / anger,high,open,1,,,G045
+AL174,Unknown,2026-12-06 16:16:06,2026-12-06,Live call,Pain reported,high,open,0,,,G043
+AL175,P16,2026-12-06 16:39:33,2026-12-06,Live call,Fear / anger,low,open,1,,,G046
+AL176,P16,2026-12-06 16:41:51,2026-12-06,Live call (legacy),Distress / escalation,high,open,0,,,G047
+AL177,P16,2026-12-06 16:42:25,2026-12-06,Live call (legacy),Distress / escalation,high,resolved,0,2026-12-07 02:49:02,10.1,G042
+AL178,P16,2026-12-06 17:54:45,2026-12-06,Live call (legacy),Frustration,high,resolved,0,2026-12-07 02:48:59,8.9,G044
+AL179,P16,2026-12-06 19:12:44,2026-12-06,Live call (legacy),Pain reported,high,resolved,0,2026-12-07 02:48:58,7.6,G041
+AL180,P16,2026-12-07 03:17:55,2026-12-07,Live call,Pain reported,normal,open,0,,,G041
+AL181,P16,2026-12-07 04:11:26,2026-12-07,Live call,Pain reported,normal,open,0,,,G042
+AL182,P16,2026-12-07 08:50:43,2026-12-07,Scheduler,Missed follow-up,normal,open,0,,,G048
