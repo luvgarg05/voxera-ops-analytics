@@ -37,7 +37,7 @@ The real data is small because it was collected while VOXERA was being built and
 | `data/voxera_ops.db` | SQLite database with every table (`real_*`, `sim_*`) |
 | `sql/analysis.sql` | 10 business questions answered in SQL (CTEs, joins, conditional aggregates) |
 | `notebooks/voxera_ops_analysis.ipynb` | Python (pandas, matplotlib) analysis with charts and recommendations |
-| `dashboard/index.html` | Interactive web dashboard (open in a browser; toggle Real / Simulated) |
+| `dashboard/index.html` | Interactive dashboard: Real / Simulated switch; filters for condition, risk level and dates; auto-written insights; alert-queue, follow-up funnel, attempt, weekday × hour heatmap, daily trend, risk and outcome charts; table of most-repeated problems |
 | `powerbi/` | DAX measures and a step-by-step Power BI build guide |
 | `scripts/` | Reproducible pipeline: anonymise → simulate → load SQLite → dashboard → Power BI tables |
 
